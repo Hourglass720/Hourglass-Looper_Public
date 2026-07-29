@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98065b94066184d45b56272a72b88a5c, type: 3}
+  m_Name: IceBlockData
+  m_EditorClassIdentifier: 
+  objectName: IceBlock
+  prefab: {fileID: 1922337670982654236, guid: 2720dd0b3bd16974a8307dee3c48d0eb, type: 3}
+  spawnWeight: 0
+  type: 0

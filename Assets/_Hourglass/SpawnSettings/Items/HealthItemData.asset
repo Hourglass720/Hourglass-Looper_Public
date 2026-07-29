@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98065b94066184d45b56272a72b88a5c, type: 3}
+  m_Name: HealthItemData
+  m_EditorClassIdentifier: 
+  objectName: HealthItem
+  prefab: {fileID: 7641432535047231794, guid: 71e30ed0c7e974c4683fe50767d8e2e3, type: 3}
+  spawnWeight: 2
+  type: 2
