@@ -29,7 +29,6 @@ namespace _Hourglass.Scripts.UI
                     OnNestedChanged(state);
                     if (state == NestedState.None)
                     {
-                        //_isPausing.Value = false;
                         if (inPauseCanvasGroup != null)
                         {
                             inPauseCanvasGroup.interactable = true;
@@ -38,7 +37,6 @@ namespace _Hourglass.Scripts.UI
                     }
                     else
                     {
-                        //_isPausing.Value = true; 
                         if (inPauseCanvasGroup != null)
                         {
                             inPauseCanvasGroup.interactable = false;
@@ -52,9 +50,6 @@ namespace _Hourglass.Scripts.UI
         // ネストが必要な時（例：言語選択ボタンが押された等）に呼ばれる
         public void OnNestedChanged(NestedState state)
         {
-            // 親（PauseFrame等）の直下に生成する実務
-            //Transform parent = PauseManager.Instance.MyRectTransform; // あるいは適切な親
-
             if (state == NestedState.None)
             {
                 if (_currentNestedFrame != null) Destroy(_currentNestedFrame);
@@ -140,7 +135,6 @@ namespace _Hourglass.Scripts.UI
             if(retry == null) return;
             retry.OnYesRequested.Subscribe(_ =>
             {
-                //ClosePauseMenu();
                 SceneTransitionManager.Instance.TransitionToAsync(SceneName.GameScene, true, 3.0f, true, true).Forget();
             }).AddTo(retry);
             retry.OnNoRequested.Subscribe(_ => PauseManager.Instance.CloseNested()).AddTo(retry);
@@ -156,7 +150,6 @@ namespace _Hourglass.Scripts.UI
             }).AddTo(retire);
             retire.OnTitleRequested.Subscribe(_ =>
             {
-                //ClosePauseMenu();
                 SceneTransitionManager.Instance.TransitionToAsync(SceneName.TitleScene, true, 3.0f, true, true).Forget();
             }).AddTo(retire);
         }

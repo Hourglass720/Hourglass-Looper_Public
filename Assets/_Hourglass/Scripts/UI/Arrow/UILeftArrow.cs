@@ -13,7 +13,6 @@ namespace _Hourglass.Scripts.UI.Arrow
     {
         private float _startRotationZ;
         private float _rotateDirection = -1.0f;
-        //[SerializeField] private GameObject arrowObject;
         private CancellationTokenSource _cts; // キャンセル信号の送信機
         [SerializeField] private AudioClip arrowSe;
         
@@ -72,9 +71,6 @@ namespace _Hourglass.Scripts.UI.Arrow
 
                     await UniTask.Delay(100, cancellationToken: token);
                 }
-            
-                // 正常終了時も消すなら
-                //gameObject.SetActive(false);
             }
             catch (System.OperationCanceledException)
             {

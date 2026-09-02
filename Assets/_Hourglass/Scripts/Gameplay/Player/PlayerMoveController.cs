@@ -60,10 +60,8 @@ namespace _Hourglass.Scripts.Gameplay.Player
         // 外部から読み取り専用のプロパティ
         public bool IsSunk => isSunk;
         // 現在のフレームで沼ブロックと接触したかどうかのフラグ
-        private bool _hitSwampThisFrame = false; 
+        private bool _hitSwampThisFrame = false;
 
-        //public string swampTagName = "SwampBlock";
-        
         // --- 氷上設定 ---
         [Header("Ice Settings")]
         // Lerp補間係数として使用 (高いほどレスポンスが速くなる)
@@ -74,7 +72,6 @@ namespace _Hourglass.Scripts.Gameplay.Player
         
         // --- 状態プロパティ (外部参照用) ---
         public bool IsGrounded { get; private set; }
-        //public string CurrentGroundTag { get; private set; } = "";
         public string HitTag { get; private set; } = "";
         
         // --- プライベート変数 ---
@@ -95,11 +92,9 @@ namespace _Hourglass.Scripts.Gameplay.Player
             movePowerUpFactor = 1.0f;
             jumpPowerUpFactor = 1.0f;
             _lastX = transform.position.x;
-            //_isInvincible = false;
             _rb = GetComponent<Rigidbody2D>();
             _animator = GetComponent<Animator>();
-            //playerRenderer = GetComponent<SpriteRenderer>();
-            
+
             itemStatusManager.IsSpeedUpItemActiveProperty.Subscribe(value =>
             {
                 _isSpeedUp = value ? true : false;
@@ -204,53 +199,6 @@ namespace _Hourglass.Scripts.Gameplay.Player
 
         private void HandleMovementAndFriction(float moveInput)
         {
-            // float targetX = moveInput * moveSpeed;
-            // float newVelocityY = _rb.linearVelocity.y * fallFactor;
-            //
-            // if (IsGrounded && isOnIce)
-            // {
-            //     // ★ 氷上ロジック (現状維持) ★
-            //     float factor;
-            //
-            //     // 補間係数 factor を決定
-            //     if (moveInput != 0)
-            //     {
-            //         factor = iceFactor; // 加速係数
-            //     }
-            //     else
-            //     {
-            //         factor = iceFactor / 2f; // 減速係数
-            //     }
-            //
-            //     // Lerpで速度を更新
-            //     float newVelocityX = Mathf.Lerp(
-            //         _rb.linearVelocity.x,
-            //         targetX,
-            //         factor
-            //     );
-            //
-            //     // 完全に停止させるための調整
-            //     if (Mathf.Abs(newVelocityX) < 0.1f && moveInput == 0)
-            //     {
-            //         newVelocityX = 0f;
-            //     }
-            //
-            //     _rb.linearVelocity = new Vector2(newVelocityX, newVelocityY);
-            // }
-            // else
-            // {
-            //     // ★ 通常の床・空中ロジック (現状維持) ★
-            //     if (moveInput != 0)
-            //     {
-            //         // 入力あり: 即座に加速/移動
-            //         _rb.linearVelocity = new Vector2(targetX * movementFactor, newVelocityY);
-            //     }
-            //     else
-            //     {
-            //         // 入力なし: 即座に停止
-            //         _rb.linearVelocity = new Vector2(0f, newVelocityY);
-            //     }
-            // }
             float targetX = moveInput * moveSpeed * movementFactor;
             float newVelocityY = _rb.linearVelocity.y * fallFactor;
             float currentX = _rb.linearVelocity.x;
@@ -317,13 +265,10 @@ namespace _Hourglass.Scripts.Gameplay.Player
             if (hitCollider != null)
             {
                 IsGrounded = true;
-                // CurrentGroundTag = hitCollider.gameObject.tag;
-                // // _isSunk = hitCollider.gameObject.CompareTag(swampTagName);
             }
             else
             {
                 IsGrounded = false;
-                // CurrentGroundTag = "";
             }
         }
 
@@ -362,38 +307,8 @@ namespace _Hourglass.Scripts.Gameplay.Player
             HitSwamp = otherObject.CompareTag("SwampBlock");
         }
 
-        // public void SetSunkStatus(bool isSunk)
-        // {
-        //     // 状態を保持するプライベートプロパティに値を設定
-        //     // IsSunk が get; private set; のプロパティであることを想定
-        //     if (isSunk)
-        //     {
-        //         IsSunk = isSunk;
-        //     }
-        //     else
-        //     {
-        //         if (IsGrounded)
-        //         {
-        //             IsSunk = isSunk;
-        //         }
-        //     }
-        //
-        //     // 沼にハマった/抜けた際に、ここでプレイヤーの速度係数や抵抗などを変更します
-        //     if (IsSunk)
-        //     {
-        //         movementFactor = 0.5f;
-        //         jumpFactor = 0.6f;
-        //     }
-        //     else
-        //     {
-        //         movementFactor = 1f;
-        //         jumpFactor = 1f;
-        //     }
-        // }
-        
         private void HandleMobilityFactor()
         {
-            //Debug.Log((isSink));
             movePowerUpFactor = _isSpeedUp ? 1.8f : 1.0f;
             jumpPowerUpFactor = _isSpeedUp ? 1.4f : 1.0f;
             

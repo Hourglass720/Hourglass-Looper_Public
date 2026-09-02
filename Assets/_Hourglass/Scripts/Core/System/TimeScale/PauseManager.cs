@@ -74,8 +74,6 @@ namespace _Hourglass.Scripts.Core.System.TimeScale
         public void SetNestedState(NestedState newState)
         {
             _nestedStatus.Value = newState;
-            // ロジックとしての仕事（時間停止）のみ実行
-            //Time.timeScale = (newState == PauseState.None) ? 1.0f : 0.0f;
         }
 
         public void ClosePause() => SetPauseState(PauseState.None);

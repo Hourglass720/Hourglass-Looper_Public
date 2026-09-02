@@ -18,7 +18,6 @@ namespace _Hourglass.Scripts.Core.System.Audio
         [SerializeField] private AudioSource bgmSource;
         [SerializeField] private AudioSource seSource;
         
-        //[SerializeField] private float masterSeVolume = 1.0f;
         [SerializeField] private float initialBGMSpeed = 0.9f;
         [SerializeField] private float bgmSpeedRate = 0.005f;
         
@@ -32,11 +31,7 @@ namespace _Hourglass.Scripts.Core.System.Audio
         [SerializeField] private AudioClip clickSe;
         [SerializeField] private AudioClip hoverSe;
         
-        //[SerializeField] private HpManager hpManager;
         private float _gameBpmSpeed;
-
-        // ゲームモードの管理
-        //public bool IsGameMode { get; set; } = false;
 
         void Awake()
         {
@@ -50,10 +45,6 @@ namespace _Hourglass.Scripts.Core.System.Audio
             {
                 Destroy(gameObject);
             }
-            // EventManager.Instance.OnGameEventObservable.Subscribe(_ =>
-            // {
-            //     SetBGMSpeed((HpManager.Instance.HpMax/HpManager.Instance.InitialDpsRate)/(HpManager.Instance.HpMax/HpManager.Instance.CurrentDpsRateProperty.Value));
-            // }).AddTo(this);
         }
         
         void Start()
@@ -81,8 +72,6 @@ namespace _Hourglass.Scripts.Core.System.Audio
         // --- BGM用のメソッド ---
         public void PlayBGM(AudioClip clip, bool loop = true)
         {
-            //if (bgmSource.clip == clip) return;
-        
             bgmSource.clip = clip;
             bgmSource.loop = loop;
             bgmSource.pitch = 1.0f; // 念のためピッチをリセット
@@ -108,19 +97,6 @@ namespace _Hourglass.Scripts.Core.System.Audio
             bgmSource.Play();
         }
 
-        // //BGMのピッチ（速度）変更
-        // public void SetBGMSpeed(float value)
-        // {
-        //     // if (SceneTransitionManager.Instance.CurrentScene == SceneName.GameScene)
-        //     // {
-        //         float speed = Mathf.Clamp(initialBGMSpeed + value * bgmSpeedRate, 0.5f, 2);
-        //         bgmSource.pitch = speed;
-        //     //}
-        //     float reversePitch = 1.0f / speed;
-        //     // 先ほど名前をつけたパラメータに値を送る
-        //     mainMixer.SetFloat("BGMPitchShift", reversePitch);
-        // }
-        
         public void StopBGM(float duration = 1.0f)
         {
             bgmSource.DOKill();
@@ -140,14 +116,7 @@ namespace _Hourglass.Scripts.Core.System.Audio
         {
             if (clip != null)
             {
-                // 1. スピーカーの回転数を指定された速さにセット
-                //seSource.pitch = speed;
-
-                // 2. 鳴らす（PlayOneShotは呼んだ瞬間のピッチで固定される）
                 seSource.PlayOneShot(clip, volumeScale);
-
-                // 3. 次に鳴らすSEのために、速さを標準(1.0)に戻しておく
-                //seSource.pitch = 1.0f;
             }
         }
         //GameSe

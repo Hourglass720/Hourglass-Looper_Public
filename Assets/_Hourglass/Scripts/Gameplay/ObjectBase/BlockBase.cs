@@ -10,16 +10,11 @@ namespace _Hourglass.Scripts.Gameplay.ObjectBase
 {
     public class BlockBase : DestructibleObjectBase
     {
-        // protected int CurrentHealth;
-        // public int healthMax=1;
-        // public GameObject luckyMark;
-        // // Start is called once before the first execution of Update after the MonoBehaviour is created
         [SerializeField] private GameObject luckyMark;
 
         [SerializeField] private float luckyChance = 10;
         private bool _isLucky = false;
-        //public Transform parentTransform; // 親にしたいオブジェクトのTransform
-        
+
         protected override void Start()
         {
             SetupLuckyMode(luckyChance);
@@ -30,12 +25,6 @@ namespace _Hourglass.Scripts.Gameplay.ObjectBase
                 })
             .AddTo(this);
         }
-        
-        // Update is called once per frame
-        // protected virtual void Update()
-        // {
-        //     
-        // }
 
         public void SetupLuckyMode(float chance)
         {
@@ -63,43 +52,6 @@ namespace _Hourglass.Scripts.Gameplay.ObjectBase
                 }
         }
 
-        //
-        // public virtual void FixedUpdate()
-        // {
-        //     
-        // }
-        //
-        // public virtual void OnTriggerEnter2D(Collider2D other) // 2Dの場合は OnTriggerEnter2D
-        // {
-        //     if (other.CompareTag("PlayerAttack"))
-        //     {
-        //         // (1) 衝突相手のタグが「PlayerAttack」であるかを確認
-        //         AttackBase attackBase = other.GetComponent<AttackBase>();
-        //
-        //         if (attackBase != null)
-        //         {
-        //             // --- ダメージ処理 ---
-        //             int damageAmount = attackBase.GetDamageValue();
-        //             TakeDamage(damageAmount);
-        //
-        //             // (2) ★★★ 最重要: 攻撃オブジェクトのヒット後処理を呼び出す ★★★
-        //             // これにより、攻撃の種類（パンチか魔法弾か）に応じた処理が実行される
-        //             attackBase.OnHitObject();
-        //         }
-        //     }
-        // }
-        //
-        // // ダメージ処理の関数（前の回答で定義したもの）
-        // protected virtual void TakeDamage(int amount)
-        // {
-        //     CurrentHealth -= amount;
-        //     //Debug.Log(gameObject.name + " がダメージを受けました。残りHP: " + currentHealth);
-        //
-        //     if (CurrentHealth <= 0)
-        //     {
-        //         DestroySelf();
-        //     }
-        // }
         protected override void DestroySelf()
         {
             base.DestroySelf();

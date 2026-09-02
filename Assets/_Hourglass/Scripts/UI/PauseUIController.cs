@@ -20,26 +20,6 @@ namespace _Hourglass.Scripts.UI
 
         void Start()
         {
-            // GameFlowManager.Instance.CurrentState.Subscribe(state =>
-            // {
-            //     if (state == GameFlowManager.GameState.Playing)
-            //     {
-            //         if (inMenuButtonsCanvasGroup != null)
-            //         {
-            //             inMenuButtonsCanvasGroup.interactable = true;
-            //             inMenuButtonsCanvasGroup.alpha = 1.0f;
-            //         }
-            //     }
-            //     else
-            //     {
-            //         if (inMenuButtonsCanvasGroup != null)
-            //         {
-            //             inMenuButtonsCanvasGroup.interactable = false;
-            //             inMenuButtonsCanvasGroup.alpha = 0.5f;
-            //         }
-            //     }
-            // }).AddTo(this);
-            
             // マネージャーの状態（PauseStatus）を監視
             // 1. 「ポーズボタン（CanvasGroup）を触れるかどうか」を判定する信号を作る
             // 条件：ゲーム中(Playing)であり、かつポーズメニューが開いていない(None)こと

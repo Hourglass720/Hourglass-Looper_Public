@@ -15,15 +15,9 @@ namespace _Hourglass.Scripts.UI
     {
         [SerializeField]　private UIHealthDisplay uIHealthDisplay;
         [SerializeField] private GameObject resultFramePrefab;
-        //[SerializeField] private GameObject buttonPrefabs;
-        //[SerializeField] CanvasGroup resultCanvasGroup;
-        //[SerializeField] private int pageMax = 6;
-        
-        private GameObject _currentResultFrame;
-        //private bool _isVisible = true;
 
-        // private readonly ReactiveProperty<int> _pageCount = new ReactiveProperty<int>(0);
-        // public IReadOnlyReactiveProperty<int> PageCountProperty => _pageCount;
+        private GameObject _currentResultFrame;
+
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
         {
@@ -76,36 +70,6 @@ namespace _Hourglass.Scripts.UI
             }).AddTo(frame);
             frame.CloseResultMenu.Subscribe(_ => frame.SetResultVisible()).AddTo(frame);
         }
-
-        // public void ApplyResultData(int value)
-        // {
-        //     foreach (var resultPrefab in resultPrefabs)
-        //     {
-        //         if (resultPrefab != null)  resultPrefab.SetActive(false);
-        //     }
-        //     if(resultPrefabs[value] != null) resultPrefabs[value].SetActive(true);
-        // }
-        //
-        // public bool TryChangeResultPageCount(int amount)
-        // {
-        //     // 1. まずは計算後の値を仮で作る
-        //     int nextHp = _pageCount.Value + amount;
-        //
-        //     // 2. 値が範囲内に収まるように「補正」する
-        //     // 0 から healthMax の間に収める
-        //     int clampedPage = Mathf.Clamp(nextHp, 0, pageMax-1);
-        //
-        //     // 3. もし現在の値と全く変わらない（既に満タンで回復、既に0でダメージなど）なら
-        //     // 処理失敗として返すこともできる
-        //     if (Mathf.Approximately( pageMax, clampedPage))
-        //     {
-        //         return false;
-        //     }
-        //
-        //     // 4. 反映させる
-        //     _pageCount.Value = clampedPage;
-        //     return true;
-        // }
 
         // Update is called once per frame
         void Update()

@@ -21,10 +21,6 @@ namespace _Hourglass.Scripts.UI.Arrow
                 {
                     EnableEventArrow();
                 }
-                // else
-                // {
-                //     DisableEventButton();
-                // }
             }).AddTo(this);
             
             eventManager.OnGamePreparingObservable.Subscribe(_ =>

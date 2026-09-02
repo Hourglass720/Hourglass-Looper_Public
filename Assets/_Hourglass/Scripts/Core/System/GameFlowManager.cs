@@ -16,7 +16,6 @@ namespace _Hourglass.Scripts.Core.System
             None,
             StartUp,  // 0 (自動)
             Playing,      // 1 (自動)
-            //Paused = 10,  // 10 (明示的に指定)
             Result,     // 11 (Pausedの次なので自動で10 + 1 = 11)
             Loading       // 12 (自動で11 + 1 = 12)
         }
@@ -42,8 +41,7 @@ namespace _Hourglass.Scripts.Core.System
             {
                 Destroy(gameObject);
             }
-            //_currentState.Value = GameState.Playing;
-            
+
             SceneTransitionManager.Instance.OnSceneTransitionCompleted.Where(sceneName => sceneName == SceneName.GameScene).Subscribe(sceneName =>
             {
                 _currentState.Value = GameState.StartUp;
@@ -70,8 +68,6 @@ namespace _Hourglass.Scripts.Core.System
         public void SetGameState(GameState newState)
         {
             _currentState.Value = newState;
-            // ロジックとしての仕事（時間停止）のみ実行
-            //Time.timeScale = (newState == PauseState.None) ? 1.0f : 0.0f;
         }
         
         public async UniTask StartGameSequenceAsync()

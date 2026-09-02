@@ -33,7 +33,6 @@ namespace _Hourglass.Scripts.Core.System.ObjectGripSystem
             if (Instance == null)
             {
                 Instance = this;
-                //InitializeGrid(); // グリッドの初期化（new GridCellなど）
             }
             else
             {
@@ -93,7 +92,6 @@ namespace _Hourglass.Scripts.Core.System.ObjectGripSystem
                     {
                         // タイルがあったら「設置不可」としてマーク
                         _grid[x, y].isPlacementDisabled = true;
-                        //Debug.Log($"TilePos: {tilePos}, grid: {x},{y}");
                     }
                 }
             }
@@ -124,7 +122,7 @@ namespace _Hourglass.Scripts.Core.System.ObjectGripSystem
             _grid[x, y].objectData = data;
             _grid[x, y].spawnedInstance = obj;
             _grid[x, y].isReserved = false;
-            /*if(data.type != ObjectType.Enemy)*/ _grid[x, y].isBlocked = true;
+            _grid[x, y].isBlocked = true;
         }
         public void ClearGrid(int x, int y)
         {   
@@ -175,9 +173,6 @@ namespace _Hourglass.Scripts.Core.System.ObjectGripSystem
                         if (CanPlaceObject(playerAreaPos.x, playerAreaPos.y))
                         {
                             _grid[playerAreaPos.x, playerAreaPos.y].isPlayerArea = true;
-                
-                            // もし「1マスずつパパパッと演出を入れたい」なら、ここで待てる
-                            // await UniTask.Delay(50); // 50ミリ秒待機
                         }
                     }
                 }
@@ -185,7 +180,6 @@ namespace _Hourglass.Scripts.Core.System.ObjectGripSystem
                 Debug.Log("プレイヤーエリアの指定が完了しました！");
             }
             // ループが終わったら自動的に「完了」として呼び出し元に戻る
-            //await UniTask.Yield(); // 1フレーム待つ（必要なければ消してもOK）
         }
 
         public void ClearPlayerArea()
@@ -214,30 +208,7 @@ namespace _Hourglass.Scripts.Core.System.ObjectGripSystem
             }
             return availableList; // スポナーに「封筒」を渡す
         }
-    
 
-        // --- デバッグ用：エディタ上にグリッド線を表示 ---
-        // private void OnDrawGizmos()
-        // {
-        //     // Awakeの前でもプレビューできるように計算
-        //     Vector2 previewOrigin = new Vector2(-(width * cellSize) / 2f, -(height * cellSize) / 2f);
-        //     //デバッグ用の補助表示
-        //     Gizmos.color = Color.cyan;
-        //
-        //     for (int x = 0; x <= width; x++)
-        //     {
-        //         Vector2 start = previewOrigin + new Vector2(x * cellSize, 0);
-        //         Vector2 end = start + new Vector2(0,height * cellSize);
-        //         Gizmos.DrawLine(start, end);
-        //     }
-        //     for (int y = 0; y <= height; y++)
-        //     {
-        //         Vector2 start = previewOrigin + new Vector2(0, y * cellSize);
-        //         Vector2 end = start + new Vector2(width * cellSize, 0);
-        //         Gizmos.DrawLine(start, end);
-        //     }
-        // }
-        
         private void OnDrawGizmos()
         {
             // 実行中（grid配列が生成された後）のみ描画する

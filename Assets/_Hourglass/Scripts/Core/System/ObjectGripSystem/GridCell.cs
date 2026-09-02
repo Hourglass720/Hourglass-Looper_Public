@@ -12,9 +12,8 @@ namespace _Hourglass.Scripts.Core.System.ObjectGripSystem
         public bool isReserved;
         public bool isBlocked;             // オブジェクトがなくても「通行・設置不可」ならtrue
         public bool isPlayerArea;
-        //public bool isItemDropMode;
 
         // 設置可能かどうかを判定する便利なプロパティ
-        public bool CanPlace => !isBlocked && !isReserved && !isPlacementDisabled && !isPlayerArea/* && installedObject == null*/;
+        public bool CanPlace => !isBlocked && !isReserved && !isPlacementDisabled && !isPlayerArea;
     }
 }

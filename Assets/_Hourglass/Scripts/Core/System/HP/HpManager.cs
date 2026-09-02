@@ -34,8 +34,7 @@ namespace _Hourglass.Scripts.Core.System.HP
         
         public IReadOnlyReactiveProperty<float> HpCountProperty => _hpCount;
         public IReadOnlyReactiveProperty<float> CurrentDpsRateProperty => _currentDpsRate;
-        //private float _damageAccumulator = 0f;
-        
+
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Awake()
         {
@@ -62,8 +61,6 @@ namespace _Hourglass.Scripts.Core.System.HP
             eventManager.OnGameEventObservable.Subscribe(_ =>
                 {
                     RestartHp();
-                    //AudioManager.Instance.SetBGMSpeed(_currentDpsRate.Value - initialDpsRate);
-                    //Debug.Log("Do you know");
                 })
                 .AddTo(this);
         }
@@ -100,12 +97,8 @@ namespace _Hourglass.Scripts.Core.System.HP
             if (amount <= 0) return; // マイナスやゼロの値を無効化するロジックを内部に持つ
 
             _currentDpsRate.Value += amount;
-        
-            // ここに、キル数が増えたときに必要なロジックを集約する
-            //Debug.Log($"[Core] キル数が {amount} 追加されました。合計: {_walkingEnemyKillCount}");
 
-            // (例: UIマネージャーにイベントで通知するロジックなどをここに書く)
-            // onCoinUpdated.OnNext(totalCoins); 
+            // ここに、キル数が増えたときに必要なロジックを集約する
         }
 
         // ----------------------------------------------------------------------
@@ -119,8 +112,7 @@ namespace _Hourglass.Scripts.Core.System.HP
         {
             // 既存のDOT購読をキャンセルし、初期ダメージレートを設定
             _dotDisposable.Disposable = Disposable.Empty;
-            //_currentDpsRate.Value = initialDps;
-    
+
             // 【連続的な減算ロジックの核】
             IDisposable continuousDamage = Observable.EveryUpdate()
         
@@ -148,7 +140,6 @@ namespace _Hourglass.Scripts.Core.System.HP
                 .AddTo(this);
 
             _dotDisposable.Disposable = continuousDamage;
-            //Debug.Log($"永続DOTが {initialDps} DPS で開始されました。");
         }
         
         public void StopHpMethod()
@@ -164,13 +155,5 @@ namespace _Hourglass.Scripts.Core.System.HP
             _hpCount.Value = HpMax;
             DecreaseHpMethod();
         }
-        
-        // IEnumerator RestartHpStep()
-        // {
-        //     yield return new WaitForFixedUpdate();
-        //     
-        //     _hpCount.Value = hpMax;
-        //     DecreaseHpMethod();
-        // }
     }
 }

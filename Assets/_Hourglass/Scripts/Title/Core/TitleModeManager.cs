@@ -6,7 +6,6 @@ namespace _Hourglass.Scripts.Title.Core
     public enum TitleState
     {
         None,       // ポーズしていない（IsNotPausing）
-        //Home,       // ホーム画面
         Settings,   // 設定画面
         HowTo       // 説明画面
     }
@@ -73,8 +72,6 @@ namespace _Hourglass.Scripts.Title.Core
         public void SetTitleNestedState(TitleNestedState newState)
         {
             _titleNestedStatus.Value = newState;
-            // ロジックとしての仕事（時間停止）のみ実行
-            //Time.timeScale = (newState == PauseState.None) ? 1.0f : 0.0f;
         }
 
         public void ClosePause() => SetTitleState(TitleState.None);

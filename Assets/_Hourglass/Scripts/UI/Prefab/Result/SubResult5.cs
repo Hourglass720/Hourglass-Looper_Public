@@ -6,11 +6,9 @@ namespace _Hourglass.Scripts.UI.Prefab.Result
 {
     public class SubResult5 : MonoBehaviour
     {
-        // Start is called once before the first execution of Update after the MonoBehaviour is created
         [SerializeField] private TextMeshProUGUI normalCoinValueText;
         [SerializeField] private TextMeshProUGUI manyCoinValueText;
         [SerializeField] private TextMeshProUGUI abundantCoinValueText;
-       // [SerializeField] private TextMeshProUGUI totalCoinValueText;
         [SerializeField] private TextMeshProUGUI removeValueText;
         [SerializeField] private TextMeshProUGUI timeValueText;
         [SerializeField] private TextMeshProUGUI speedUpValueText;
@@ -27,7 +25,6 @@ namespace _Hourglass.Scripts.UI.Prefab.Result
             int normalCoin = ItemGetCounter.Instance.NormalCoinItemGetCountProperty.Value;
             int manyCoin = ItemGetCounter.Instance.ManyCoinItemGetCountProperty.Value;
             int abundantCoin = ItemGetCounter.Instance.AbundantCoinItemGetCountProperty.Value;
-            //int totalCoin = normalCoin + manyCoin + abundantCoin;
             int remove = ItemGetCounter.Instance.RemoveObjectItemGetCountProperty.Value;
             int time = ItemGetCounter.Instance.TimeItemGetCountProperty.Value;
             int speedUp = ItemGetCounter.Instance.SpeedUpItemGetCountProperty.Value;
@@ -39,7 +36,6 @@ namespace _Hourglass.Scripts.UI.Prefab.Result
             normalCoinValueText.text = normalCoin.ToString();
             manyCoinValueText.text = manyCoin.ToString();
             abundantCoinValueText.text = abundantCoin.ToString();
-           // totalCoinValueText.text = totalCoin.ToString();
             removeValueText.text = remove.ToString();
             timeValueText.text = time.ToString();
             speedUpValueText.text = speedUp.ToString();

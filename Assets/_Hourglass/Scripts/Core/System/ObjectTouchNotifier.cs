@@ -10,10 +10,8 @@ namespace _Hourglass.Scripts.Core.System
         
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         private readonly Subject<GameObject> _onObjectTouched = new Subject<GameObject>();
-       // private readonly Subject<GameObject> _onBottomButtonTouched = new Subject<GameObject>();
-        
+
         public IObservable<GameObject> OnObjectTouched => _onObjectTouched;
-       // public IObservable<Unit> OnBottomButtonTouched => _onBottomButtonTouched;
         void Start()
         {
             // 既に他にInstanceが存在していないか確認する

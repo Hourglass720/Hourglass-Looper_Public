@@ -15,7 +15,6 @@ namespace _Hourglass.Scripts.Core.System.Counter
         private readonly ReactiveProperty<int> _timeItemGetCount = new ReactiveProperty<int>(0);
         private readonly ReactiveProperty<int> _healthItemGetCount = new ReactiveProperty<int>(0);
         private readonly ReactiveProperty<int> _powerUpItemGetCount = new ReactiveProperty<int>(0);
-        // private readonly ReactiveProperty<int> _jumpUpItemGetCount = new ReactiveProperty<int>(0);
         private readonly ReactiveProperty<int> _speedUpItemGetCount = new ReactiveProperty<int>(0);
         private readonly ReactiveProperty<int> _scoreBonusItemGetCount = new ReactiveProperty<int>(0);
         private readonly ReactiveProperty<int> _bombItemGetCount = new ReactiveProperty<int>(0);
@@ -29,7 +28,6 @@ namespace _Hourglass.Scripts.Core.System.Counter
         public IReadOnlyReactiveProperty<int> TimeItemGetCountProperty => _timeItemGetCount;
         public IReadOnlyReactiveProperty<int> HealthItemGetCountProperty => _healthItemGetCount;
         public IReadOnlyReactiveProperty<int> PowerUpItemGetCountProperty => _powerUpItemGetCount;
-        // public IReadOnlyReactiveProperty<int> JumpUpItemGetCountProperty => _jumpUpItemGetCount;
         public IReadOnlyReactiveProperty<int> SpeedUpItemGetCountProperty => _speedUpItemGetCount;
         public IReadOnlyReactiveProperty<int> ScoreBonusItemGetCountProperty => _scoreBonusItemGetCount;
         public IReadOnlyReactiveProperty<int> BombItemGetCountProperty => _bombItemGetCount;
@@ -45,12 +43,10 @@ namespace _Hourglass.Scripts.Core.System.Counter
             if (amount <= 0) return; // マイナスやゼロの値を無効化するロジックを内部に持つ
 
             _normalCoinItemGetCount.Value += amount;
-        
+
             // ここに、数が増えたときに必要なロジックを集約する
-            //Debug.Log($"[Core] 数が {amount} 追加されました。合計: {_GetCoinItemCount}");
 
             // (例: UIマネージャーにイベントで通知するロジックなどをここに書く)
-            // onCoinUpdated.OnNext(totalCoins); 
         }
         
         public void AddManyCoinItemGetCount(int amount = 1)
@@ -58,12 +54,10 @@ namespace _Hourglass.Scripts.Core.System.Counter
             if (amount <= 0) return; // マイナスやゼロの値を無効化するロジックを内部に持つ
 
             _manyCoinItemGetCount.Value += amount;
-        
+
             // ここに、数が増えたときに必要なロジックを集約する
-            //Debug.Log($"[Core] 数が {amount} 追加されました。合計: {_GetCoinItemCount}");
 
             // (例: UIマネージャーにイベントで通知するロジックなどをここに書く)
-            // onCoinUpdated.OnNext(totalCoins); 
         }
         
         public void AddAbundantCoinItemGetCount(int amount = 1)
@@ -71,12 +65,10 @@ namespace _Hourglass.Scripts.Core.System.Counter
             if (amount <= 0) return; // マイナスやゼロの値を無効化するロジックを内部に持つ
 
             _abundantCoinItemGetCount.Value += amount;
-        
+
             // ここに、数が増えたときに必要なロジックを集約する
-            //Debug.Log($"[Core] 数が {amount} 追加されました。合計: {_GetCoinItemCount}");
 
             // (例: UIマネージャーにイベントで通知するロジックなどをここに書く)
-            // onCoinUpdated.OnNext(totalCoins); 
         }
         
         public void AddRemoveObjectItemGetCount(int amount = 1)
@@ -113,17 +105,6 @@ namespace _Hourglass.Scripts.Core.System.Counter
             _powerUpItemGetCount.Value += amount;
         }
         
-        // public void AddJumpUpItemGetCount(int amount = 1)
-        // {
-        //     if (amount <= 0) return; // マイナスやゼロの値を無効化するロジックを内部に持つ
-        //
-        //     _jumpUpItemGetCount.Value += amount;
-        //
-        //     // ここに、数が増えたときに必要なロジックを集約する
-        //
-        //     // (例: UIマネージャーにイベントで通知するロジックなどをここに書く)
-        // }
-        //
         public void AddSpeedUpItemGetCount(int amount = 1)
         {
             if (amount <= 0) return; // マイナスやゼロの値を無効化するロジックを内部に持つ
@@ -134,7 +115,7 @@ namespace _Hourglass.Scripts.Core.System.Counter
         
             // (例: UIマネージャーにイベントで通知するロジックなどをここに書く)
         }
-        //
+
         public void AddScoreBonusItemGetCount(int amount = 1)
         {
             if (amount <= 0) return; // マイナスやゼロの値を無効化するロジックを内部に持つ
@@ -155,8 +136,7 @@ namespace _Hourglass.Scripts.Core.System.Counter
             // ここに、数が増えたときに必要なロジックを集約する
 
             // (例: UIマネージャーにイベントで通知するロジックなどをここに書く)
-        }        
-        // Start is called once before the first execution of Update after the MonoBehaviour is created
+        }
 
         // Update is called once per frame
         void Update()

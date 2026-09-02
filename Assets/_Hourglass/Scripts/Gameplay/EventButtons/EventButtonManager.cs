@@ -13,8 +13,6 @@ namespace _Hourglass.Scripts.Gameplay.EventButtons
         public bool CanExecuteButton => _canExecuteButton;
         [SerializeField] TopEventButton topEventButton;
         [SerializeField] BottomEventButton bottomEventButton;
-        // [SerializeField] GameObject topEventButton;
-        // [SerializeField] GameObject bottomEventButton;
         private SpriteRenderer _topEventButtonSpriteRenderer;
         private SpriteRenderer _bottomEventButtonSpriteRenderer;
         
@@ -45,10 +43,6 @@ namespace _Hourglass.Scripts.Gameplay.EventButtons
                 {
                     EnableEventButton();
                 }
-                // else
-                // {
-                //     DisableEventButton();
-                // }
             }).AddTo(this);
         }
 

@@ -35,9 +35,6 @@ namespace _Hourglass.Scripts.UI
         
                     // 1. 色（透明度）で制御する場合
                     flagImageList[i].color = isActive ? Color.white : new Color(1, 1, 1, 0.5f);
-
-                    // 2. もしくはSetActiveで制御する場合（おすすめ）
-                    // flagImageList[i].gameObject.SetActive(isActive);
                 }
             }).AddTo(this);
         }

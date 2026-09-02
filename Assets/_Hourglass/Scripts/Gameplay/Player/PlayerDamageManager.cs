@@ -51,17 +51,12 @@ namespace _Hourglass.Scripts.Gameplay.Player
                 if (damageBlock!= null)
                 {
                     TakeDamage(damageBlock.HpDamage,damageBlock.HealthReduction,damageBlock.CoinReward,damageBlock.objectName);
-                    // PlayerEnemyCollisionCount.Instance.AddDamageBlockCollisionCount();
-                    // PlayerDamageCount.Instance.AddDamageBlockDamageCount(damageBlock.HealthReduction);
-                    // 3. HealthManager（コア層）にアクセスしてダメージを伝える
-                    // シングルトンなどの場合は HealthManager.Instance.TakeDamage(damageAmount);
                 }
             }
         }
         
         private void OnTriggerStay2D(Collider2D other)
         {
-            //Debug.Log("OnTriggerEnter2D");
             // 1. 当たった相手が「敵」タグを持っているか確認
             if (other.gameObject.CompareTag("Enemy"))
             {
@@ -72,8 +67,6 @@ namespace _Hourglass.Scripts.Gameplay.Player
                 if (enemy!= null)
                 {
                     TakeDamage(enemy.HpDamage,enemy.HealthReduction,enemy.CoinPenalty,enemy.objectName);
-                    // 3. HealthManager（コア層）にアクセスしてダメージを伝える
-                    // シングルトンなどの場合は HealthManager.Instance.TakeDamage(damageAmount);
                 }
             }
         }
@@ -95,8 +88,6 @@ namespace _Hourglass.Scripts.Gameplay.Player
             PlayerEnemyCollisionCount.Instance.CollisionDict[objName] += 1;
             PlayerDamageCount.Instance.DamageDict[objName] += healthReduction;
             AudioManager.Instance.PlaySe(damageSe);
-            // HPを減らす処理（HealthManagerに任せるならそちらを呼ぶ）
-            //Debug.Log(damage + " のダメージを受けた！");
             // 無敵モード開始
             StartCoroutine(InvincibilityRoutine());
         }
@@ -108,12 +99,7 @@ namespace _Hourglass.Scripts.Gameplay.Player
             float timer = 0;
             while (timer < invincibilityDuration)
             {
-                // // SpriteRendererの表示・非表示を切り替える
-                // playerRenderer.enabled = !playerRenderer.enabled;
-                //
-                // // 指定した秒数だけ待機
-                //yield return new WaitForSeconds(flickerInterval);
-                playerRenderer.color = new Color(1, 1, 1, 0.5f); 
+                playerRenderer.color = new Color(1, 1, 1, 0.5f);
                 yield return CoroutineHelper.PauseAwareWait(flickerInterval);
                 // 元に戻す
                 playerRenderer.color = new Color(1, 1, 1, 1f);
@@ -123,7 +109,6 @@ namespace _Hourglass.Scripts.Gameplay.Player
             
             // 最後に必ず表示状態にして、無敵を解除する
             playerRenderer.color = new Color(1, 1, 1, 1f);
-            //playerRenderer.enabled = true;
             _isInvincible = false;
         }
     }

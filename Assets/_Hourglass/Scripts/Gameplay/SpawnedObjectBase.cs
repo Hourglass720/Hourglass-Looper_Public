@@ -48,12 +48,7 @@ namespace _Hourglass.Scripts.Gameplay
         {
             // 将来的にドロップ数を返す処理を書く
         }
-        //
-        // // Update is called once per frame
-        // void Update()
-        // {
-        //
-        // }
+
         protected virtual void DestroySelf()
         { // ... 破壊処理 ...
             ScoreManager.Instance.TryChangeScoreCount(pointValue,objectName);

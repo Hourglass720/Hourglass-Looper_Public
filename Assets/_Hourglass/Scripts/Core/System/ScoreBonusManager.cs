@@ -16,7 +16,6 @@ namespace _Hourglass.Scripts.Core.System
         public IReadOnlyReactiveProperty<int> LapScoreBonusProperty => _lapScoreBonusCount;
 
         public ScoreManager scoreManager;
-        //public ItemStatusManager itemStatusManager;
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
         {

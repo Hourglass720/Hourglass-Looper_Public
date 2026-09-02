@@ -41,8 +41,6 @@ namespace _Hourglass.Scripts.Core.System
                 _changeScoreFactor = _isDoubleScoreActive ? 2 : 1;
             })
                 .AddTo(gameObject);
-
-            //_changeScoreFactor = 1;
         }
         
         public bool TryChangeScoreCount(int amount,string scoreType)
@@ -52,8 +50,7 @@ namespace _Hourglass.Scripts.Core.System
             if (_scoreCount.Value + amount < 0)
             {
                 // 処理をブロック：在庫不足または不正な減算
-                //Debug.LogWarning($"処理失敗：在庫不足。要求量: {amount}, 現在: {_flagItemStock.Value}");
-                return false; 
+                return false;
             }
             // (2) ゼロ未満チェックを通過した、または加算（amount > 0）の場合は実行
             int changeAmount = CalculateChangeAmount(amount);
@@ -81,25 +78,8 @@ namespace _Hourglass.Scripts.Core.System
             // 例：物理が落ち着くまで1秒待つ
             yield return new WaitForSeconds(1.0f);
 
-            // 例：HPバーの色が目標に届くまでループで待つ
-            // yield return StartCoroutine(WaitForColorChange());
-
             Debug.Log("スコア集計完了！");
         }
-
-        // 非同期で計算を行うAPI
-        // public async UniTask CalculateAsync()
-        // {
-        //     Debug.Log("計算中...");
-        //
-        //     // ここで「物理的な変化」や「演出」を待つ
-        //     // 例：1秒待機
-        //     await UniTask.Delay(1000); 
-        //
-        //     Debug.Log("計算が終わりました！");
-        // }
-        
-        // Start is called once before the first execution of Update after the MonoBehaviour is created
 
         // Update is called once per frame
         void Update()
