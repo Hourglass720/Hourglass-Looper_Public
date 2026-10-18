@@ -1,0 +1,456 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: UIText Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: UIText
+  m_TableCollectionNameGuidString: bf1576d0f0c326f4295d432207234eec
+  m_Entries:
+  - m_Id: 8562377736192
+    m_Key: title_tap_to_start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930496
+    m_Key: title_start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930497
+    m_Key: title_settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930498
+    m_Key: title_how_to_play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930499
+    m_Key: pause_retry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930500
+    m_Key: pause_quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930501
+    m_Key: pause_return
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930502
+    m_Key: settings_volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930503
+    m_Key: settings_language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930504
+    m_Key: volume_bgm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930505
+    m_Key: volume_se
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930506
+    m_Key: common_yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930507
+    m_Key: common_no
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930508
+    m_Key: common_back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930509
+    m_Key: common_next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930510
+    m_Key: common_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930511
+    m_Key: common_result
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930512
+    m_Key: confirm_retry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930513
+    m_Key: confirm_view_result
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930514
+    m_Key: confirm_tutorial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930515
+    m_Key: game_score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930516
+    m_Key: game_next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930517
+    m_Key: game_hp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930518
+    m_Key: game_go
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930519
+    m_Key: game_press_up_space
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930520
+    m_Key: game_press_down_space
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930521
+    m_Key: share_on_x
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930522
+    m_Key: share_text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930523
+    m_Key: result_your_result
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930524
+    m_Key: result_game_over
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930525
+    m_Key: result_score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930526
+    m_Key: result_laps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930527
+    m_Key: result_score_details
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930528
+    m_Key: result_player_actions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124800
+    m_Key: result_block_destroyed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124801
+    m_Key: result_block_spawned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124802
+    m_Key: result_enemy_spawned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124803
+    m_Key: result_enemy_kills
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124804
+    m_Key: result_enemy_collisions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124805
+    m_Key: result_damage_taken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124806
+    m_Key: result_item_spawned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124807
+    m_Key: result_item_dropped
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124808
+    m_Key: result_item_collected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124809
+    m_Key: result_total_score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124810
+    m_Key: result_total_block_score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124811
+    m_Key: result_total_enemy_score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124812
+    m_Key: result_total_item_score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124813
+    m_Key: result_total_bonus_score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124814
+    m_Key: result_total_blocks_destroyed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124815
+    m_Key: result_total_blocks_spawned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124816
+    m_Key: result_total_enemies_spawned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124817
+    m_Key: result_total_enemy_kills
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124818
+    m_Key: result_total_enemy_collisions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124819
+    m_Key: result_total_damage_taken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124820
+    m_Key: result_total_item_dropped
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124821
+    m_Key: result_total_item_collected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124822
+    m_Key: result_total_punches
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124823
+    m_Key: result_normal_punches
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124824
+    m_Key: result_up_punches
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124825
+    m_Key: result_low_punches
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124826
+    m_Key: result_jumps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124827
+    m_Key: result_distance_traveled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124828
+    m_Key: name_desert_block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124829
+    m_Key: name_tough_block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124830
+    m_Key: name_swamp_block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124831
+    m_Key: name_lava_block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124832
+    m_Key: name_lucky_block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124833
+    m_Key: name_damage_block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124834
+    m_Key: name_slime
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124835
+    m_Key: name_vulture
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124836
+    m_Key: name_normal_coin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124837
+    m_Key: name_many_coin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124838
+    m_Key: name_abundant_coin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124839
+    m_Key: name_hourglass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124840
+    m_Key: name_health
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124841
+    m_Key: name_speed_up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124842
+    m_Key: name_power_up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124843
+    m_Key: name_bomb
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124844
+    m_Key: name_remove_block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124845
+    m_Key: name_score_bonus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124846
+    m_Key: name_time_bonus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124847
+    m_Key: name_coin_bonus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124848
+    m_Key: howto_rule_lap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124849
+    m_Key: howto_rule_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124850
+    m_Key: howto_rule_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124851
+    m_Key: howto_rule_3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124852
+    m_Key: howto_game_over
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124853
+    m_Key: howto_blocks_enemies
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124854
+    m_Key: howto_desc_desert
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124855
+    m_Key: howto_desc_tough
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124856
+    m_Key: howto_desc_swamp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124857
+    m_Key: howto_desc_lava
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124858
+    m_Key: howto_desc_lucky
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124859
+    m_Key: howto_desc_slime
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124860
+    m_Key: howto_desc_vulture
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124861
+    m_Key: howto_items
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124862
+    m_Key: howto_desc_normal_coin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124863
+    m_Key: howto_desc_many_coin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124864
+    m_Key: howto_desc_abundant_coin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124865
+    m_Key: howto_desc_remove_block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124866
+    m_Key: howto_desc_hourglass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124867
+    m_Key: howto_desc_speed_up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124868
+    m_Key: howto_desc_power_up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124869
+    m_Key: howto_desc_bomb
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124870
+    m_Key: howto_desc_score_bonus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124871
+    m_Key: howto_desc_health
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12921870204928
+    m_Key: New Entry
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 8078925958475939946
+  references:
+    version: 2
+    RefIds:
+    - rid: 8078925958475939946
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1792219062243

@@ -1,0 +1,108 @@
+﻿Key,Japanese(ja),English(en)
+title_tap_to_start,タップしてスタート,Tap To Start
+title_start,スタート,START
+title_settings,設定,Settings
+title_how_to_play,遊び方,How To Play
+pause_retry,リトライ,Retry
+pause_quit,やめる,Quit
+pause_return,戻る,Return
+settings_volume,音量,Volume
+settings_language,言語,Language
+language_title,言語の変更,Change Language
+volume_bgm,BGM,BGM
+volume_se,効果音,SE
+common_yes,はい,Yes
+common_no,いいえ,No
+common_back,戻る,Back
+common_next,次へ,Next
+common_title,タイトル,Title
+common_result,リザルト,Result
+confirm_retry,リトライしますか？,Retry?
+confirm_view_result,リザルト画面を表示しますか？,View results?
+confirm_tutorial,チュートリアルに進みますか？,Go to tutorial?
+game_score,スコア,Score
+game_next,ネクスト,Next
+game_hp,HP:,HP:
+game_go,スタート！,Go!
+game_press_up_space,↑ + Spaceキーを押そう,Press ↑ + Space Key
+game_press_down_space,↓ + Spaceキーを押そう,Press ↓ + Space Key
+share_on_x,Xでシェア →,Share on X →
+share_text,「Hourglass Looper」で {0} ラップし、スコア {1} 点を獲得しました！,Reached {0} Laps with a score of {1} in Hourglass Looper!
+result_your_result,リザルト,Your Result
+result_game_over,ゲームオーバー…,Game Over...
+result_score,スコア:,Score:
+result_laps,ラップ:,Laps:
+result_score_details,スコア詳細,Score Details
+result_player_actions,プレイヤーの行動,Player Actions
+result_block_destroyed,破壊したブロック,Block Destroyed
+result_block_spawned,出現したブロック,Block Spawned
+result_enemy_spawned,出現した敵,Enemy Spawned
+result_enemy_kills,倒した敵,Enemy Kills
+result_enemy_collisions,敵との接触,Enemy Collisions
+result_damage_taken,受けたダメージ,Damage Taken
+result_item_spawned,出現したアイテム,Item Spawned
+result_item_dropped,ドロップしたアイテム,Item Dropped
+result_item_collected,取得したアイテム,Item Collected
+result_total_score,合計スコア,Total Score
+result_total_block_score,ブロックスコア合計,Total Block Score
+result_total_enemy_score,敵スコア合計,Total Enemy Score
+result_total_item_score,アイテムスコア合計,Total Item Score
+result_total_bonus_score,ボーナススコア合計,Total Bonus Score
+result_total_blocks_destroyed,破壊したブロック合計,Total Blocks Destroyed
+result_total_blocks_spawned,出現したブロック合計,Total Blocks Spawned
+result_total_enemies_spawned,出現した敵合計,Total Enemies Spawned
+result_total_enemy_kills,倒した敵合計,Total Enemy Kills
+result_total_enemy_collisions,敵との接触合計,Total Enemy Collisions
+result_total_damage_taken,受けたダメージ合計,Total Damage Taken
+result_total_item_dropped,ドロップしたアイテム合計,Total Item Dropped
+result_total_item_collected,取得したアイテム合計,Total Item Collected
+result_total_punches,パンチ合計,Total Punches
+result_normal_punches,通常パンチ,Normal Punches
+result_up_punches,上パンチ,Up Punches
+result_low_punches,下パンチ,Low Punches
+result_jumps,ジャンプ,Jumps
+result_distance_traveled,移動距離,Distance Traveled
+name_desert_block,砂漠ブロック,Desert Block
+name_tough_block,硬いブロック,Tough Block
+name_swamp_block,沼ブロック,Swamp Block
+name_lava_block,溶岩ブロック,Lava Block
+name_lucky_block,ラッキーブロック,Lucky Block
+name_damage_block,ダメージブロック,Damage Block
+name_slime,スライム,Slime
+name_vulture,ハゲワシ,Vulture
+name_normal_coin,コイン（小）,Normal Coin
+name_many_coin,コイン（中）,Many Coin
+name_abundant_coin,コイン（大）,Abundant Coin
+name_hourglass,砂時計,Hourglass
+name_health,体力回復,Health
+name_speed_up,スピードアップ,SpeedUp
+name_power_up,パワーアップ,PowerUp
+name_bomb,ボム,Bomb
+name_remove_block,出現数ダウン,RemoveBlock
+name_score_bonus,スコアボーナス,ScoreBonus
+name_time_bonus,タイムボーナス,TimeBonus
+name_coin_bonus,コインボーナス,CoinBonus
+howto_rule_lap,制限時間に到達するか、旗を3つ集めて光るボタンをパンチすることでラップが加算される。,Laps are added by reaching the time limit or by collecting three flags and punching the glowing button.
+howto_rule_1,1.制限時間内に旗を獲得できないとダメージを受ける。,1.Taking damage if you fail to collect flags before time runs out.
+howto_rule_2,2.時間までに旗を取れたらダメージなし。,2.No damage if you collect flags before time runs out.
+howto_rule_3,3.時間までに旗を取ったうえでボタンを押すと、コインボーナスやタイムボーナスがスコアに加算される！,3.Collect flags and punch the button before time runs out to add coin and time bonuses to your score!
+howto_game_over,体力ゲージが0になるとゲームオーバー。終了時のLapとScoreがランキングに追加されるよ。,Game over if your health reaches 0. Your final lap and score will be added to the rankings.
+howto_blocks_enemies,道中のブロックや敵はパンチで破壊可能。壊すことでスコアが手に入る。,Blocks and enemies in your path can be destroyed with a punch. Breaking them earns you score points.
+howto_desc_desert,普通のブロック。,Normal blocks
+howto_desc_tough,3回パンチで叩くと破壊できる。,Can be destroyed with three punches.
+howto_desc_swamp,触れるとジャンプ力が低下し、移動が遅くなる。,Touching this reduces jump power and slows down movement.
+howto_desc_lava,一度触れると10のダメージを受ける。,Taking 10 damage upon contact.
+howto_desc_lucky,壊すと必ずアイテムが出現する。,Destroying this guaranteed an item spawn.
+howto_desc_slime,歩いている敵。一度触れると10のダメージを受ける。,Walking enemies. Taking 10 damage upon contact.
+howto_desc_vulture,飛んでいる敵。一度触れると20のダメージを受ける。,Flying enemies. Taking 20 damage upon contact.
+howto_items,通常はコインだが、プレイを助けるアイテムも出現。取ると強力な効果を発揮するものも！,"Usually coins, but helpful items also appear. Some grant powerful effects when collected!"
+howto_desc_normal_coin,取ると30コイン分が鞄にたまる。コインは1枚あたり10ポイント分。,Collecting this adds 30 coins to your bag. Each coin is worth 10 points.
+howto_desc_many_coin,取ると90コイン分が鞄にたまる。,Collecting this adds 90 coins to your bag.
+howto_desc_abundant_coin,取ると180コイン分が鞄にたまる。,Collecting this adds 180 coins to your bag.
+howto_desc_remove_block,取ると次に出現するオブジェクトの数が1個減る。,Collecting this reduces the number of next spawning objects by one.
+howto_desc_hourglass,取ると時間が回復する。,Collecting this restores your time.
+howto_desc_speed_up,取ると移動やパンチが素早くなり、ジャンプ力も上がる。,Collecting this boosts your movement and punch speed. It also increases your jump power.
+howto_desc_power_up,取るとパンチが大きくなり、硬いブロックを一発で破壊できる。,Collecting this enlarges your punch. You can then destroy Tough blocks in a single hit.
+howto_desc_bomb,取るとボムが手に入る。投げると広範囲を攻撃できる。,Collecting this gives you bombs. Throwing them allows for wide-range attacks.
+howto_desc_score_bonus,取るとスコアやコインが2倍で手に入る。,Collecting this doubles your score and coins.
+howto_desc_health,取ると体力が少し回復する。,Collecting this slightly restores your health.

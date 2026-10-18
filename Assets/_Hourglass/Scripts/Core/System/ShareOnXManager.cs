@@ -5,16 +5,11 @@ namespace _Hourglass.Scripts.Core.System
 {
     public class ShareOnXManager : MonoBehaviour
     {
-        [Header("Japanese (unityroom)")]
-        [SerializeField] private string jpText1 = "「Hourglass Looper」で ";
-        [SerializeField] private string jpText2 = " ラップし、スコア ";
-        [SerializeField] private string jpText3 = " 点を獲得しました！";
+        // 投稿文は UIText テーブルの share_text（選択中の言語）を使い、ハッシュタグは遊んでいるサイトで決める
+        [Header("unityroom")]
         [SerializeField] private string jpHashTags = "unityroom,HourglassLooper";
 
-        [Header("English (itch.io)")]
-        [SerializeField] private string enText1 = "Reached ";
-        [SerializeField] private string enText2 = " Laps with a score of ";
-        [SerializeField] private string enText3 = " in Hourglass Looper!";
+        [Header("itch.io")]
         [SerializeField] private string enHashTags = "indiedev,itchio,HourglassLooper";
 
         public void Tweet()
@@ -35,24 +30,13 @@ namespace _Hourglass.Scripts.Core.System
                 currentUrl = "https://unityroom.com";
             }
 
-            if (currentUrl.Contains("unityroom.com"))
-            {
-                // --- unityroom用 ---
-                string message = jpText1 + laps + jpText2 + score + jpText3;
+            string message = LanguageManager.GetText("share_text", laps, score);
+            string gameUrl = currentUrl.Split('?')[0];
 
-                string gameUrl = currentUrl.Split('?')[0];
+            // --- unityroom用 / itch.io・その他 ---
+            string hashTags = currentUrl.Contains("unityroom.com") ? jpHashTags : enHashTags;
 
-                OpenTwitterWebIntent(message, jpHashTags, gameUrl);
-            }
-            else
-            {
-                // --- itch.io / その他 ---
-                string message = enText1 + laps + enText2 + score + enText3;
-
-                string gameUrl = currentUrl.Split('?')[0];
-
-                OpenTwitterWebIntent(message, enHashTags, gameUrl);
-            }
+            OpenTwitterWebIntent(message, hashTags, gameUrl);
         }
 
         private void OpenTwitterWebIntent(string text, string tags, string url)

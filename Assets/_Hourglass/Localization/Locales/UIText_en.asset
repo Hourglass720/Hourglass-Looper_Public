@@ -1,0 +1,456 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UIText_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: bf1576d0f0c326f4295d432207234eec, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 8562377736192
+    m_Localized: Tap To Start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930496
+    m_Localized: START
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930497
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930498
+    m_Localized: How To Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930499
+    m_Localized: Retry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930500
+    m_Localized: Quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930501
+    m_Localized: Return
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930502
+    m_Localized: Volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930503
+    m_Localized: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930504
+    m_Localized: BGM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930505
+    m_Localized: SE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930506
+    m_Localized: Yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930507
+    m_Localized: No
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930508
+    m_Localized: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930509
+    m_Localized: Next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930510
+    m_Localized: Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930511
+    m_Localized: Result
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930512
+    m_Localized: Retry?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930513
+    m_Localized: View results?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930514
+    m_Localized: Go to tutorial?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930515
+    m_Localized: Score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930516
+    m_Localized: Next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930517
+    m_Localized: 'HP:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930518
+    m_Localized: Go!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930519
+    m_Localized: "Press \u2191 + Space Key"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930520
+    m_Localized: "Press \u2193 + Space Key"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930521
+    m_Localized: "Share on X \u2192"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930522
+    m_Localized: Reached {0} Laps with a score of {1} in Hourglass Looper!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930523
+    m_Localized: Your Result
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930524
+    m_Localized: Game Over...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930525
+    m_Localized: 'Score:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930526
+    m_Localized: 'Laps:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930527
+    m_Localized: Score Details
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562381930528
+    m_Localized: Player Actions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124800
+    m_Localized: Block Destroyed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124801
+    m_Localized: Block Spawned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124802
+    m_Localized: Enemy Spawned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124803
+    m_Localized: Enemy Kills
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124804
+    m_Localized: Enemy Collisions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124805
+    m_Localized: Damage Taken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124806
+    m_Localized: Item Spawned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124807
+    m_Localized: Item Dropped
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124808
+    m_Localized: Item Collected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124809
+    m_Localized: Total Score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124810
+    m_Localized: Total Block Score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124811
+    m_Localized: Total Enemy Score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124812
+    m_Localized: Total Item Score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124813
+    m_Localized: Total Bonus Score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124814
+    m_Localized: Total Blocks Destroyed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124815
+    m_Localized: Total Blocks Spawned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124816
+    m_Localized: Total Enemies Spawned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124817
+    m_Localized: Total Enemy Kills
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124818
+    m_Localized: Total Enemy Collisions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124819
+    m_Localized: Total Damage Taken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124820
+    m_Localized: Total Item Dropped
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124821
+    m_Localized: Total Item Collected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124822
+    m_Localized: Total Punches
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124823
+    m_Localized: Normal Punches
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124824
+    m_Localized: Up Punches
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124825
+    m_Localized: Low Punches
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124826
+    m_Localized: Jumps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124827
+    m_Localized: Distance Traveled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124828
+    m_Localized: Desert Block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124829
+    m_Localized: Tough Block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124830
+    m_Localized: Swamp Block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124831
+    m_Localized: Lava Block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124832
+    m_Localized: Lucky Block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124833
+    m_Localized: Damage Block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124834
+    m_Localized: Slime
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124835
+    m_Localized: Vulture
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124836
+    m_Localized: Normal Coin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124837
+    m_Localized: Many Coin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124838
+    m_Localized: Abundant Coin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124839
+    m_Localized: Hourglass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124840
+    m_Localized: Health
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124841
+    m_Localized: SpeedUp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124842
+    m_Localized: PowerUp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124843
+    m_Localized: Bomb
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124844
+    m_Localized: RemoveBlock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124845
+    m_Localized: ScoreBonus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124846
+    m_Localized: TimeBonus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124847
+    m_Localized: CoinBonus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124848
+    m_Localized: Laps are added by reaching the time limit or by collecting three
+      flags and punching the glowing button.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124849
+    m_Localized: 1.Taking damage if you fail to collect flags before time runs out.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124850
+    m_Localized: 2.No damage if you collect flags before time runs out.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124851
+    m_Localized: 3.Collect flags and punch the button before time runs out to add
+      coin and time bonuses to your score!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124852
+    m_Localized: Game over if your health reaches 0. Your final lap and score will
+      be added to the rankings.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124853
+    m_Localized: Blocks and enemies in your path can be destroyed with a punch. Breaking
+      them earns you score points.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124854
+    m_Localized: Normal blocks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124855
+    m_Localized: Can be destroyed with three punches.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124856
+    m_Localized: Touching this reduces jump power and slows down movement.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124857
+    m_Localized: Taking 10 damage upon contact.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124858
+    m_Localized: Destroying this guaranteed an item spawn.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124859
+    m_Localized: Walking enemies. Taking 10 damage upon contact.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124860
+    m_Localized: Flying enemies. Taking 20 damage upon contact.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124861
+    m_Localized: Usually coins, but helpful items also appear. Some grant powerful
+      effects when collected!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124862
+    m_Localized: Collecting this adds 30 coins to your bag. Each coin is worth 10
+      points.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124863
+    m_Localized: Collecting this adds 90 coins to your bag.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124864
+    m_Localized: Collecting this adds 180 coins to your bag.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124865
+    m_Localized: Collecting this reduces the number of next spawning objects by one.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124866
+    m_Localized: Collecting this restores your time.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124867
+    m_Localized: Collecting this boosts your movement and punch speed. It also increases
+      your jump power.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124868
+    m_Localized: Collecting this enlarges your punch. You can then destroy Tough
+      blocks in a single hit.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124869
+    m_Localized: Collecting this gives you bombs. Throwing them allows for wide-range
+      attacks.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124870
+    m_Localized: Collecting this doubles your score and coins.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8562386124871
+    m_Localized: Collecting this slightly restores your health.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

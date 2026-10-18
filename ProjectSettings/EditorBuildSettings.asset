@@ -15,5 +15,7 @@ EditorBuildSettings:
     path: Assets/_Hourglass/Scenes/GameScene.unity
     guid: 0c18609eadd51374eac376458f7f51ac
   m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: 5241666a4e6f05d4b9f797bd5ca12f3c, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+    com.unity.localization.settings: {fileID: 11400000, guid: 7b302149dbd93bc4fa11089015e345d2, type: 2}
   m_UseUCBPForAssetBundles: 0
