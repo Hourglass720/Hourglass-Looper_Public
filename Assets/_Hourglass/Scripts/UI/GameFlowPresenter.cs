@@ -29,7 +29,7 @@ namespace _Hourglass.Scripts.UI
             }
 
             // GO!
-            messageView.ShowMessage("Go!",Color.black, 1.0f);
+            messageView.ShowMessage(LanguageManager.GetText("game_go"),Color.black, 1.0f);
             AudioManager.Instance.PlaySe(countDownGo);
             
         

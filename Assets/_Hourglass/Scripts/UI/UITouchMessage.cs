@@ -59,7 +59,7 @@ namespace _Hourglass.Scripts.UI
             var messageScript = messageObj.GetComponent<UIMessagePrefab>();
             if (messageScript != null) 
             {
-                messageScript.ShowMessage("Press ↑ + Space Key", this.GetCancellationTokenOnDestroy()).Forget();
+                messageScript.ShowMessage(LanguageManager.GetText("game_press_up_space"),this.GetCancellationTokenOnDestroy()).Forget();
             }
         }
         
@@ -89,7 +89,7 @@ namespace _Hourglass.Scripts.UI
             var messageScript = messageObj.GetComponent<UIMessagePrefab>();
             if (messageScript != null)
             {
-                messageScript.ShowMessage("Press ↓ + Space Key", this.GetCancellationTokenOnDestroy()).Forget();
+                messageScript.ShowMessage(LanguageManager.GetText("game_press_down_space"),this.GetCancellationTokenOnDestroy()).Forget();
             }
         }
         

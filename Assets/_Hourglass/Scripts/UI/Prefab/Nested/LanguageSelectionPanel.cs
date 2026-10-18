@@ -1,19 +1,21 @@
+using System;
+using UniRx;
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace _Hourglass.Scripts.UI.Prefab.Nested
 {
     public class LanguageSelectionPanel : MonoBehaviour
     {
-        // Start is called once before the first execution of Update after the MonoBehaviour is created
-        void Start()
-        {
-        
-        }
+        [SerializeField] private Button japaneseButton;
+        [SerializeField] private Button englishButton;
 
-        // Update is called once per frame
-        void Update()
-        {
-        
-        }
+        public IObservable<Unit> OnJapaneseRequested => japaneseButton != null
+            ? japaneseButton.OnClickAsObservable()
+            : Observable.Empty<Unit>();
+
+        public IObservable<Unit> OnEnglishRequested => englishButton != null
+            ? englishButton.OnClickAsObservable()
+            : Observable.Empty<Unit>();
     }
 }
