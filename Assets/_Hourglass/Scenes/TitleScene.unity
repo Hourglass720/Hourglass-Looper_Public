@@ -607,6 +607,7 @@ GameObject:
   - component: {fileID: 516563676}
   - component: {fileID: 516563678}
   - component: {fileID: 516563677}
+  - component: {fileID: 516563679}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -732,6 +733,46 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 516563675}
   m_CullTransparentMesh: 1
+--- !u!114 &516563679
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 516563675}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_StringReference:
+    m_TableReference:
+      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
+    m_TableEntryReference:
+      m_KeyId: 8562381930497
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  m_FormatArguments: []
+  m_UpdateString:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 516563677}
+        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
+        m_MethodName: set_text
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 1
+  references:
+    version: 2
+    RefIds: []
 --- !u!1 &540352794
 GameObject:
   m_ObjectHideFlags: 0
@@ -787,10 +828,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.0947119
-    y: 0
-    width: 0.8105762
-    height: 1
+    x: 0
+    y: 0.11662948
+    width: 1
+    height: 0.76674104
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -1661,7 +1702,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.000006435589, y: 0.000048972634}
+  m_AnchoredPosition: {x: -0.000006435589, y: 0.00015390739}
   m_SizeDelta: {x: 0, y: 215.09}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &1107163370
@@ -1930,6 +1971,7 @@ GameObject:
   - component: {fileID: 1303132844}
   - component: {fileID: 1303132846}
   - component: {fileID: 1303132845}
+  - component: {fileID: 1303132847}
   m_Layer: 0
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -2055,6 +2097,46 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1303132843}
   m_CullTransparentMesh: 1
+--- !u!114 &1303132847
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1303132843}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_StringReference:
+    m_TableReference:
+      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
+    m_TableEntryReference:
+      m_KeyId: 8562381930498
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  m_FormatArguments: []
+  m_UpdateString:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1303132845}
+        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
+        m_MethodName: set_text
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 1
+  references:
+    version: 2
+    RefIds: []
 --- !u!1 &1379494134
 GameObject:
   m_ObjectHideFlags: 0
@@ -2641,7 +2723,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 1908737253}
   m_Direction: 2
   m_Value: 0
-  m_Size: 1
+  m_Size: 0.9999699
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
