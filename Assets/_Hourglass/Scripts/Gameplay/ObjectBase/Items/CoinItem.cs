@@ -8,11 +8,7 @@ namespace _Hourglass.Scripts.Gameplay.ObjectBase.Items
         [Header("CoinRewardValues")]
         [SerializeField] private int coinReward = 0;
         public int CoinReward => coinReward;
-        
-        // Start is called once before the first execution of Update after the MonoBehaviour is created
 
-        // Update is called once per frame
-        
         public override void GetSpawnedObjectCount()
         {
             if (objectName == "NormalCoin")

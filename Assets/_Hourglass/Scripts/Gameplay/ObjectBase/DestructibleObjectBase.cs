@@ -8,9 +8,6 @@ namespace _Hourglass.Scripts.Gameplay.ObjectBase
 {
     public class DestructibleObjectBase : SpawnedObjectBase
     {
-        //[SerializeField] protected LotteryHandler lotteryHandler;
-        
-        //[SerializeField] private int pointValue;
         protected float CurrentHealth;
         public float healthMax = 1;
 
@@ -21,8 +18,7 @@ namespace _Hourglass.Scripts.Gameplay.ObjectBase
         
         // これがONの時だけドロップ判定を行う
         // ドロップする確率
-        
-        //public GameObject luckyMark;
+
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         protected override void Start()
         {
@@ -65,8 +61,7 @@ namespace _Hourglass.Scripts.Gameplay.ObjectBase
         protected virtual void TakeDamage(float amount)
         {
             CurrentHealth -= amount;
-            //Debug.Log(gameObject.name + " がダメージを受けました。残りHP: " + currentHealth);
-        
+
             if (CurrentHealth <= 0)
             {
                 DestroySelf();
@@ -81,25 +76,7 @@ namespace _Hourglass.Scripts.Gameplay.ObjectBase
 
         protected virtual void DropItem()
         {
-            
+
         }
-        
-        // // スポナーから呼び出して、座標をセットしてもらう関数
-        // public void SetGridPosition(Vector2Int pos)
-        // {
-        //     _myGridPos = pos;
-        //     Debug.Log($"私は座標 {pos} に設置されました！");
-        // }
-        
-        
-        
-        // protected void SpawnItem()
-        // {
-        //     if (spawnPrefab != null)
-        //     {
-        //         Vector2 spawnPos = (Vector2)transform.position + spawnOffset;
-        //         Instantiate(spawnPrefab, spawnPos, Quaternion.identity);
-        //     }
-        // }
     }
 }

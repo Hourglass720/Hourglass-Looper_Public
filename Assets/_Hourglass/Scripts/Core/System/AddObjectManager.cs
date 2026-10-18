@@ -27,7 +27,6 @@ namespace _Hourglass.Scripts.Core.System
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Awake()
         {
-                //CalculateAddObjectCount();
         }
 
         // Update is called once per frame
@@ -43,8 +42,7 @@ namespace _Hourglass.Scripts.Core.System
             if (_addObjectCountCount.Value + amount < 0)
             {
                 // 処理をブロック：在庫不足または不正な減算
-                //Debug.LogWarning($"処理失敗：在庫不足。要求量: {amount}, 現在: {_flagItemStock.Value}");
-                return false; 
+                return false;
             }
             // (2) ゼロ未満チェックを通過した、または加算（amount > 0）の場合は実行
             _addObjectCountCount.Value += amount; 

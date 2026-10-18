@@ -120,10 +120,6 @@ public class SandClock : MonoBehaviour
                 .From(Vector3.zero)
                 .SetEase(Ease.InOutBack)
                 .ToUniTask(cancellationToken: ct);
-
-            // 必要であればここで次の処理
-            // hpManager.RestartHp(); 
-            // PlaySandFlowAnimation();
         }
         finally 
         {

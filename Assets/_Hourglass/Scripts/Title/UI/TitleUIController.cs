@@ -9,7 +9,6 @@ namespace _Hourglass.Scripts.Title.UI
     public class TitleUIController : MonoBehaviour
     {
         [SerializeField] private GameObject pauseFramePrefab;
-        //[SerializeField] private GameObject homePrefab;
         [SerializeField] private GameObject settingsPrefab;
         [SerializeField] private GameObject howToPrefab;
         
@@ -20,26 +19,6 @@ namespace _Hourglass.Scripts.Title.UI
 
         void Start()
         {
-            // GameFlowManager.Instance.CurrentState.Subscribe(state =>
-            // {
-            //     if (state == GameFlowManager.GameState.Playing)
-            //     {
-            //         if (inMenuButtonsCanvasGroup != null)
-            //         {
-            //             inMenuButtonsCanvasGroup.interactable = true;
-            //             inMenuButtonsCanvasGroup.alpha = 1.0f;
-            //         }
-            //     }
-            //     else
-            //     {
-            //         if (inMenuButtonsCanvasGroup != null)
-            //         {
-            //             inMenuButtonsCanvasGroup.interactable = false;
-            //             inMenuButtonsCanvasGroup.alpha = 0.5f;
-            //         }
-            //     }
-            // }).AddTo(this);
-            
             // マネージャーの状態（PauseStatus）を監視
             // 1. 「ポーズボタン（CanvasGroup）を触れるかどうか」を判定する信号を作る
             // 条件：ゲーム中(Playing)であり、かつポーズメニューが開いていない(None)こと
@@ -62,9 +41,7 @@ namespace _Hourglass.Scripts.Title.UI
             // ゲーム中じゃない時（Resultなど）は無視するガードを入れる
             TitleModeManager.Instance.TitleStatus
                 // 現在のゲーム進行が「開始演出中」か「プレイ中」の時だけ、ポーズ変更を許可する
-                // .Where(_ => GameFlowManager.Instance.CurrentState.Value == GameFlowManager.GameState.StartUp || 
-                //             GameFlowManager.Instance.CurrentState.Value == GameFlowManager.GameState.Playing)
-                .Subscribe(isPaused => 
+                .Subscribe(isPaused =>
                 {
                     // isPaused は bool値 (trueならポーズ中)
                     OnTitleChanged(isPaused);
@@ -74,7 +51,6 @@ namespace _Hourglass.Scripts.Title.UI
         
         public void ToHowTo()    => TitleModeManager.Instance.SetTitleState(TitleState.HowTo);
         public void ToSettings()    => TitleModeManager.Instance.SetTitleState(TitleState.Settings);
-        //public void ToHome()    => PauseManager.Instance.SetPauseState(PauseState.Home);
 
         private void OnTitleChanged(TitleState state)
         {
@@ -96,7 +72,6 @@ namespace _Hourglass.Scripts.Title.UI
             // 状態に応じたパネルを生成
             GameObject targetPrefab = state switch
             {
-                //PauseState.Home => homePrefab,
                 TitleState.Settings => settingsPrefab,
                 TitleState.HowTo => howToPrefab,
                 _ => null
@@ -109,9 +84,6 @@ namespace _Hourglass.Scripts.Title.UI
             {
                 switch (state)
                 {
-                    //case PauseState.Home:
-                        //BindHomeEvents(instance.GetComponent<HomePanel>());
-                        //break;
                     case TitleState.Settings:
                         BindSettingsEvents(instance.GetComponent<SettingsPanel>());
                         break;
@@ -138,20 +110,10 @@ namespace _Hourglass.Scripts.Title.UI
             // UIがボタン入力を受けて、コアに「状態変更」を依頼する形
             frame.OnHowToRequested.Subscribe(_ => ToHowTo()).AddTo(frame);
             frame.OnSettingsRequested.Subscribe(_ => ToSettings()).AddTo(frame);
-            //frame.OnHomeRequested.Subscribe(_ => ToHome()).AddTo(frame);
-            
             frame.OnClosePauseRequested.Subscribe(_ => TitleModeManager.Instance.ClosePause()).AddTo(frame);
             // ... 他のボタンも同様
         }
 
-        // private void BindHomeEvents(HomePanel home)
-        // {
-        //     home.OnReturnRequested.Subscribe(_ => PauseManager.Instance.ClosePause()).AddTo(home);
-        //     home.OnRetryRequested.Subscribe(_ => PauseManager.Instance.SetNestedState(NestedState.RetrySelection)).AddTo(home);
-        //     home.OnQuitRequested.Subscribe( _ => PauseManager.Instance.SetNestedState(NestedState.RetireSelection)).AddTo(home);
-        //     home.OnTutorialRequested.Subscribe(_ => PauseManager.Instance.SetNestedState(NestedState.TutorialSelection)).AddTo(home);
-        // }
-        
         private void BindSettingsEvents(SettingsPanel settings)
         {
             settings.OnDisplayLayoutRequested.Subscribe(_ => TitleModeManager.Instance.ClosePause()).AddTo(settings);

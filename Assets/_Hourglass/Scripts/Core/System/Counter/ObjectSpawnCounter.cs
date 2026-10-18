@@ -23,7 +23,6 @@ namespace _Hourglass.Scripts.Core.System.Counter
         private readonly ReactiveProperty<int> _timeItemSpawnCount = new ReactiveProperty<int>(0);
         private readonly ReactiveProperty<int> _healthItemSpawnCount = new ReactiveProperty<int>(0);
         private readonly ReactiveProperty<int> _powerUpItemSpawnCount = new ReactiveProperty<int>(0);
-        // private readonly ReactiveProperty<int> _jumpUpItemSpawnCount = new ReactiveProperty<int>(0);
         private readonly ReactiveProperty<int> _speedUpItemSpawnCount = new ReactiveProperty<int>(0);
         private readonly ReactiveProperty<int> _scoreBonusItemSpawnCount = new ReactiveProperty<int>(0);
         private readonly ReactiveProperty<int> _bombItemSpawnCount = new ReactiveProperty<int>(0);
@@ -45,7 +44,6 @@ namespace _Hourglass.Scripts.Core.System.Counter
         public IReadOnlyReactiveProperty<int> TimeBonusItemSpawnCountProperty => _timeItemSpawnCount;
         public IReadOnlyReactiveProperty<int> HealthItemSpawnCountProperty => _healthItemSpawnCount;
         public IReadOnlyReactiveProperty<int> PowerUpItemSpawnCountProperty => _powerUpItemSpawnCount;
-        // public IReadOnlyReactiveProperty<int> JumpUpItemSpawnCountProperty => _jumpUpItemSpawnCount;
         public IReadOnlyReactiveProperty<int> SpeedUpItemSpawnCountProperty => _speedUpItemSpawnCount;
         public IReadOnlyReactiveProperty<int> ScoreBonusItemSpawnCountProperty => _scoreBonusItemSpawnCount;
         public IReadOnlyReactiveProperty<int> BombItemSpawnCountProperty => _bombItemSpawnCount;
@@ -61,12 +59,10 @@ namespace _Hourglass.Scripts.Core.System.Counter
             if (amount <= 0) return; // マイナスやゼロの値を無効化するロジックを内部に持つ
 
             _destructibleBlockSpawnCount.Value += amount;
-        
+
             // ここに、キル数が増えたときに必要なロジックを集約する
-            //Debug.Log($"[Core] キル数が {amount} 追加されました。合計: {_walkingEnemyKillCount}");
 
             // (例: UIマネージャーにイベントで通知するロジックなどをここに書く)
-            // onCoinUpdated.OnNext(totalCoins); 
         }
 
         public void AddIceBlockSpawnCount(int amount = 1)
@@ -126,12 +122,10 @@ namespace _Hourglass.Scripts.Core.System.Counter
             if (amount <= 0) return; // マイナスやゼロの値を無効化するロジックを内部に持つ
 
             _normalCoinItemSpawnCount.Value += amount;
-        
+
             // ここに、数が増えたときに必要なロジックを集約する
-            //Debug.Log($"[Core] 数が {amount} 追加されました。合計: {_SpawnCoinItemCount}");
 
             // (例: UIマネージャーにイベントで通知するロジックなどをここに書く)
-            // onCoinUpdated.OnNext(totalCoins); 
         }
         
         public void AddManyCoinItemSpawnCount(int amount = 1)
@@ -139,12 +133,10 @@ namespace _Hourglass.Scripts.Core.System.Counter
             if (amount <= 0) return; // マイナスやゼロの値を無効化するロジックを内部に持つ
 
             _manyCoinItemSpawnCount.Value += amount;
-        
+
             // ここに、数が増えたときに必要なロジックを集約する
-            //Debug.Log($"[Core] 数が {amount} 追加されました。合計: {_SpawnCoinItemCount}");
 
             // (例: UIマネージャーにイベントで通知するロジックなどをここに書く)
-            // onCoinUpdated.OnNext(totalCoins); 
         }
         
         public void AddAbundantCoinItemSpawnCount(int amount = 1)
@@ -152,12 +144,10 @@ namespace _Hourglass.Scripts.Core.System.Counter
             if (amount <= 0) return; // マイナスやゼロの値を無効化するロジックを内部に持つ
 
             _abundantCoinItemSpawnCount.Value += amount;
-        
+
             // ここに、数が増えたときに必要なロジックを集約する
-            //Debug.Log($"[Core] 数が {amount} 追加されました。合計: {_SpawnCoinItemCount}");
 
             // (例: UIマネージャーにイベントで通知するロジックなどをここに書く)
-            // onCoinUpdated.OnNext(totalCoins); 
         }
         
         public void AddRemoveObjectItemSpawnCount(int amount = 1)
@@ -193,17 +183,6 @@ namespace _Hourglass.Scripts.Core.System.Counter
             if (amount <= 0) return;
             _powerUpItemSpawnCount.Value += amount;
         }
-        
-        // public void AddJumpUpItemSpawnCount(int amount = 1)
-        // {
-        //     if (amount <= 0) return; // マイナスやゼロの値を無効化するロジックを内部に持つ
-        //
-        //     _jumpUpItemSpawnCount.Value += amount;
-        //
-        //     // ここに、数が増えたときに必要なロジックを集約する
-        //
-        //     // (例: UIマネージャーにイベントで通知するロジックなどをここに書く)
-        // }
         
         public void AddSpeedUpItemSpawnCount(int amount = 1)
         {

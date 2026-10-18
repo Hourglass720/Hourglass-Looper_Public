@@ -6,7 +6,6 @@ namespace _Hourglass.Scripts.UI.Prefab.Result
 {
     public class SubResult3 : MonoBehaviour
     {
-        // Start is called once before the first execution of Update after the MonoBehaviour is created
         [SerializeField] private TextMeshProUGUI normalCoinValueText;
         [SerializeField] private TextMeshProUGUI manyCoinValueText;
         [SerializeField] private TextMeshProUGUI abundantCoinValueText;

@@ -9,7 +9,6 @@ namespace _Hourglass.Scripts.UI
 {
     public class UITouchMessage : MonoBehaviour
     {
-        //[SerializeField] private TextMeshProUGUI textElement;
         [SerializeField] private GameObject messagePrefab;
         [SerializeField] private ObjectTouchNotifier  objectTouchNotifier;
         [SerializeField] private GameObject topButton;

@@ -75,18 +75,6 @@ namespace _Hourglass.Scripts.Core.System
 
         void Start()
         {
-            // hpManager.HpCountProperty.Where(value => value <= 0).Subscribe(value =>
-            // {
-            //     _onGameEvent.OnNext(Unit.Default);
-            // })
-            // .AddTo(this);
-            
-            // OnGameEventObservable.Subscribe(_ =>
-            //     {
-            //     })
-            //     .AddTo(this);
-            
-            
             gameFlowManager.CurrentState.Where(value => value == GameFlowManager.GameState.Playing).Subscribe(_ =>
             {
                 Debug.Log("GameFlowManager.GameState.Playing");
@@ -131,42 +119,7 @@ namespace _Hourglass.Scripts.Core.System
                     }
                 })
                 .AddTo(this);
-            
-            // lapManager.LapCountProperty.Subscribe(value =>
-            // {
-            //     _lapCount = lapManager.LapCountProperty.Value;
-            //     if (_lapCount % 2 == 0)
-            //     {
-            //         _isEvenMode.Value = true;
-            //     }
-            //     else
-            //     {
-            //         _isEvenMode.Value = false;
-            //     }
-            //     //Debug.Log(value);
-            // })
-            //     .AddTo(this);
         }
-        
-        // void Start()
-        // {
-        //     Setup();
-        // }
-            
-        // public void Setup()
-        // {
-        //     // 複数の信号を一つにまとめる（マージ）
-        //     Observable.Merge(
-        //             hpManager.OnRestartObservable,   // HPリセット時
-        //             // timerManager.OnTimeUpObservable, // タイムアップ時
-        //             // goalManager.OnGoalObservable     // ゴール時
-        //         )
-        //         .Subscribe(async _ =>
-        //         {
-        //             await ExecuteSequence();
-        //         })
-        //         .AddTo(this);
-        // }
 
         // Update is called once per frame
         void Update()
@@ -233,29 +186,5 @@ namespace _Hourglass.Scripts.Core.System
                 _isProcessing = false;
             }
         }
-
-        // public void TryChangeIsBonusCoinAnimationFinished(bool shouldActive = true)
-        // {
-        //     _isBounusCoinAnimationFinished.Value = shouldActive;
-        // }
-        //
-        // public void TryChangeIsHourglassAnimationFinished(bool shouldActive = true)
-        // {
-        //     _isHourglassAnimationFinished.Value = shouldActive;
-        // }
-        //
-        // private IEnumerator WaitAndResetRoutine()
-        // {
-        //     _isBounusCoinAnimationFinished.Value = false;
-        //     _isHourglassAnimationFinished.Value = false;
-        //     
-        //     yield return new WaitForSeconds(1.0f);
-        //     // フラグが true になるまで、このメソッドの中で待機
-        //     yield return new WaitUntil(() => _isBounusCoinAnimationFinished.Value && _isHourglassAnimationFinished.Value);
-        //         
-        //     _isPreparingEvent.Value = false;
-        //     // 処理が終わったら「再開」を通知する（ここはUniRxが便利）
-        //     _onGameEvent.OnNext(Unit.Default);
-        // }
     }
 }

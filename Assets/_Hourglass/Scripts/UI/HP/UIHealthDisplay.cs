@@ -24,7 +24,6 @@ namespace _Hourglass.Scripts.UI.HP
         private readonly ReactiveProperty<bool> _isAnimating = new ReactiveProperty<bool>(false);
         public IReadOnlyReactiveProperty<bool> IsAnimating => _isAnimating;
         
-        //[SerializeField] private int _hp = 0;
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
         {

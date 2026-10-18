@@ -32,33 +32,5 @@ namespace _Hourglass.Scripts.Gameplay.ObjectBase.Blocks
             base.DestroySelf();
             BlockDestroyCountManager.Instance.AddIceBlockDestroyCount();
         }
-        // Start is called once before the first execution of Update after the MonoBehaviour is created
-        // void Start()
-        // {
-        //
-        // }
-        //
-        // // Update is called once per frame
-        // void Update()
-        // {
-        //
-        // }
-        // public override void OnTriggerEnter2D(Collider2D other)
-        // {
-        //     PlayerMoveController playerMoveController = other.GetComponent<PlayerMoveController>();
-        //     if (playerMoveController != null)
-        //     {
-        //         playerMoveController.IsOnIce = true;
-        //     }
-        //     base.OnTriggerEnter2D(other);
-        // }
-        // void OnTriggerExit2D(Collider2D other)
-        // {
-        //     PlayerMoveController playerMoveController = other.GetComponent<PlayerMoveController>();
-        //     if (playerMoveController != null)
-        //     {
-        //         playerMoveController.IsOnIce = false;
-        //     }
-        // }
     }
 }

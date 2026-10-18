@@ -32,12 +32,10 @@ namespace _Hourglass.Scripts.Core.System.Counter
             if (amount <= 0) return; // マイナスやゼロの値を無効化するロジックを内部に持つ
 
             _playerJumpCount.Value += amount;
-        
+
             // ここに、キル数が増えたときに必要なロジックを集約する
-            //Debug.Log($"[Core] キル数が {amount} 追加されました。合計: {_walkingEnemyKillCount}");
 
             // (例: UIマネージャーにイベントで通知するロジックなどをここに書く)
-            // onCoinUpdated.OnNext(totalCoins); 
         }
         
         public void AddPlayerRunCount(int amount = 1)

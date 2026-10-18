@@ -41,15 +41,6 @@ namespace _Hourglass.Scripts.Gameplay.ObjectBase.Blocks
             ObjectSpawnCounter.Instance.AddToughBlockSpawnCount();
         }
 
-        // ダメージを受けた時にこのメソッドを呼ぶようにするとベストです
-        // もしBlockBaseにOnDamageのような関数があればそこで呼びます
-        // protected override void Update()
-        // {
-        //     // 現状の構成に合わせるならここで呼び出しますが、
-        //     // 本来は「HPが変化した瞬間」だけ実行するのが理想です
-        //     UpdateCrackDisplay();
-        // }
-
         private void UpdateCrackDisplay()
         {
             if (_crackRenderer == null) return;
@@ -77,13 +68,6 @@ namespace _Hourglass.Scripts.Gameplay.ObjectBase.Blocks
             base.DestroySelf();
             BlockDestroyCountManager.Instance.AddToughBlockDestroyCount();
         }
-
-        // Update is called once per frame
-        // void Update()
-        // {
-        //
-        // }
-
     }
 }
 

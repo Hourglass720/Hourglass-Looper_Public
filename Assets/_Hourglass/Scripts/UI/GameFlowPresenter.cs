@@ -8,25 +8,13 @@ namespace _Hourglass.Scripts.UI
 {
     public class GameFlowPresenter : MonoBehaviour 
     {
-        //[SerializeField] private GameFlowManager flowManager;
         [SerializeField] private GameMessageView messageView;
         [SerializeField] private AudioClip countDown;
         [SerializeField] private AudioClip countDownGo;
         [SerializeField] private AudioClip airHorn;
 
-        void Start() 
+        void Start()
         {
-            // GameFlowManager.Instance.CurrentState
-            //     .Subscribe(state=> {
-            //         switch(phase) {
-            //             case GamePhase.Countdown:
-            //                 messageView.ShowMessage("READY?"); // ここで具体的な文字を指定
-            //                 break;
-            //             case GamePhase.ResultWin:
-            //                 messageView.ShowMessage("MISSION COMPLETE!"); 
-            //                 break;
-            //         }
-            //     }).AddTo(this);
         }
         
         public async UniTask PlayStartSequenceAsync()

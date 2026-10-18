@@ -8,7 +8,6 @@ namespace _Hourglass.Scripts.Gameplay.ObjectBase
 {
     public class EnemyBase : DestructibleObjectBase
     {
-        //public int currentHealth=1;
         public float moveSpeed=1;
         public float direction=1;
         
@@ -55,65 +54,10 @@ namespace _Hourglass.Scripts.Gameplay.ObjectBase
             
         }
 
-//         protected override void DetermineIfDropping()
-//         {
-//             DropChance = 5f;
-//             float randomValue = Random.Range(0f, 100f);
-//             if (randomValue <= DropChance)
-//             { // アイテムを出す処理
-//                 IsItemDropMode = true;
-// //                GameObject child = Instantiate(luckyMark, parentTransform);
-//                 //SpawnObjectData objData = lotteryHandler.Lottery(itemDataTable.spawnObjectDataList);
-//             }
-//             else
-//             {
-//                 IsItemDropMode = false;
-//             }
-//         }
-
         public virtual void Move()
         {
-            
+
         }
-        
-        // 敵のColliderが他のColliderと接触した時に呼ばれる
-        // void OnTriggerStay2D(Collider2D other) // 2Dの場合は OnTriggerEnter2D
-        // {
-        //     if (other.CompareTag("PlayerAttack"))
-        //     {
-        //         // (1) 衝突相手のタグが「PlayerAttack」であるかを確認
-        //         AttackBase attackBase = other.GetComponent<AttackBase>();
-        //
-        //         if (attackBase != null)
-        //         {
-        //             // --- ダメージ処理 ---
-        //             int damageAmount = attackBase.GetDamageValue();
-        //             TakeDamage(damageAmount);
-        //
-        //             // (2) ★★★ 最重要: 攻撃オブジェクトのヒット後処理を呼び出す ★★★
-        //             // これにより、攻撃の種類（パンチか魔法弾か）に応じた処理が実行される
-        //             attackBase.OnHitObject();
-        //         }
-        //     }
-        // }
-        //
-        // // ダメージ処理の関数（前の回答で定義したもの）
-        // protected virtual void TakeDamage(int amount)
-        // {
-        //     currentHealth -= amount;
-        //     //Debug.Log(gameObject.name + " がダメージを受けました。残りHP: " + currentHealth);
-        //
-        //     if (currentHealth <= 0)
-        //     {
-        //         Die();
-        //     }
-        // }
-        //
-        // protected virtual void Die()
-        // {
-        //     // ... 死亡処理 ...
-        //     Destroy(gameObject);
-        // }
 
         protected override void DestroySelf()
         {

@@ -28,8 +28,6 @@ namespace _Hourglass.Scripts.Title.Core
         [SerializeField] private AudioClip titleBGM;
         
         [SerializeField] private TextMeshProUGUI tapTMP;
-            
-        //private bool started;
 
         void Start()
         {
@@ -100,7 +98,6 @@ namespace _Hourglass.Scripts.Title.Core
         private async UniTaskVoid OnClickStart()
         {
             await SceneTransitionManager.Instance.TransitionToAsync(SceneName.GameScene,true,3f,true,true);
-            //await SceneTransitionManager.Instance.TransitionWithLoadingAsync(SceneName.GameScene,3f,true,true);
         }
     }
 }

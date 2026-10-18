@@ -12,7 +12,6 @@ public class ButtonSESetting
     public AudioClip hoverSe;    // ホバー音
 }
 
-//[RequireComponent(typeof(CanvasGroup))]
 public class GroupButtonSeManager : MonoBehaviour
 {
     [Header("ButtonSEList")]

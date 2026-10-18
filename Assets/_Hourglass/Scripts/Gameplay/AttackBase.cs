@@ -13,7 +13,6 @@ namespace _Hourglass.Scripts.Gameplay
         public virtual void OnHitObject()
         {
             // 基本的には、ここで攻撃を消滅させる（派生クラスで上書き可能）
-            // Destroy(gameObject);
         }
     
         // 敵にダメージ量を渡すための公開メソッド（変更禁止なら sealed にしても良い）

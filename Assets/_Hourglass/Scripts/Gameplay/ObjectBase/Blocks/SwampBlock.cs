@@ -34,42 +34,5 @@ namespace _Hourglass.Scripts.Gameplay.ObjectBase.Blocks
             base.DestroySelf();
             BlockDestroyCountManager.Instance.AddSwampBlockDestroyCount();
         }
-        
-        // 物理的な衝突（OnCollisionExit2D）が終了した瞬間に検知します
-        // ⚠️ OnTriggerExit2D ではなく OnCollisionExit2D に修正し、引数を合わせます
-        // void OnCollisionExit2D(Collision2D collision)
-        // {
-        //     Debug.Log("SwampBlock OnCollisionEnter2D: Player Enter");
-        //     // 衝突相手の GameObject からコンポーネントを取得
-        //     PlayerMoveController playerMoveController = collision.gameObject.GetComponent<PlayerMoveController>();
-        //     
-        //     if (playerMoveController != null)
-        //     {
-        //         // プレイヤーが検出された場合
-        //         
-        //         // 沼から抜けたので、状態を解除します
-        //         // プレイヤー側のロジックで IsGrounded のチェックが行われるのが望ましいですが、
-        //         // 一旦ここでは単純に状態を解除します。
-        //         playerMoveController.isSink = false;
-        //         
-        //         // 補足：
-        //         // 元コードにあった `if (!playerMoveController.IsGrounded)` のチェックは、
-        //         // OnCollisionExit2D の中で行うのではなく、
-        //         // プレイヤーの動きを制御している PlayerMoveController 側で管理するのが理想的です。
-        //         // 例： SetSunkStatus(false) が呼ばれたときに、プレイヤーが空中にいるなら
-        //         //     「沼状態」を解除する代わりに「落下状態」に移行するなど。
-        //     }
-        // }
-        
-        // BlockBase のコンフリクトや未使用のメソッドはコメントアウトを維持しました
-        // void Start()
-        // {
-        //
-        // }
-        //
-        // void Update()
-        // {
-        //
-        // }
     }
 }

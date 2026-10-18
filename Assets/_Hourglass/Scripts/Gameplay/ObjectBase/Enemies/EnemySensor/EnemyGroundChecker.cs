@@ -76,9 +76,6 @@ namespace _Hourglass.Scripts.Gameplay.ObjectBase.Enemies.EnemySensor
 
             // 4. 判定
             _isGrounded = (hit != null);
-
-            // デバッグ表示
-            //Debug.DrawRay(startPoint, directionVector * checkDistance, _isWalled ? Color.blue : Color.yellow);
         }
     }
 }

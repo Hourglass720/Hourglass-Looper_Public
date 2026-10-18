@@ -13,16 +13,12 @@ namespace _Hourglass.Scripts.UI.Prefab.Pause
         
         [SerializeField] private List<GameObject> resultPrefabs;
         [SerializeField] private int pageMax = 12;
-        //private bool _isVisible = true;
-        
-        
+
         private readonly ReactiveProperty<int> _pageCount = new ReactiveProperty<int>(0);
         public IReadOnlyReactiveProperty<int> PageCountProperty => _pageCount;
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
         {
-            // resultCanvasGroup.alpha = 1.0f;
-            // resultCanvasGroup.blocksRaycasts = true;
             _pageCount.Subscribe(value =>
             {
                 ApplyResultData(value);

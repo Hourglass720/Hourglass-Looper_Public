@@ -21,7 +21,6 @@ namespace _Hourglass.Scripts.Core.System.Camera
         // もしくは、後からカメラをセットし直したい時に呼ぶメソッド
         public void AssignCamera()
         {
-            //DontDestroyOnLoad(gameObject);
             Debug.Log(_canvas.renderMode);
             
             // カメラがMissing、またはNoneの場合にのみ実行
@@ -35,22 +34,6 @@ namespace _Hourglass.Scripts.Core.System.Camera
                     
                 Debug.Log($"{_canvas.name} にカメラを再割り当てしました。");
             }
-            // Render ModeがScreen Space - Cameraの時だけ実行
-            // if (canvas.renderMode == RenderMode.ScreenSpaceCamera)
-            // {
-            //     // シーン内のタグが "MainCamera" のカメラを探して割り当て
-            //     canvas.worldCamera = Camera.main;
-            //
-            //     // UIを最前面に出すためにPlane Distanceを調整（例：5）
-            //     //canvas.planeDistance = 5f;
-            //
-            //     // ログを出しておくとデバッグが楽になります
-            //     if (canvas.worldCamera != null) {
-            //         Debug.Log($"{gameObject.name}: {canvas.worldCamera.name} を割り当てました");
-            //     } else {
-            //         Debug.LogWarning($"{gameObject.name}: メインカメラが見つかりません。Tagを確認してください");
-            //     }
-            //}
         }
 
         // Update is called once per frame
