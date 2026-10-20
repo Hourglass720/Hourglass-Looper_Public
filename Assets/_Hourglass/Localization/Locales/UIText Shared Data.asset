@@ -51,6 +51,10 @@ MonoBehaviour:
     m_Key: settings_language
     m_Metadata:
       m_Items: []
+  - m_Id: 318485723283456
+    m_Key: language_title
+    m_Metadata:
+      m_Items: []
   - m_Id: 8562381930504
     m_Key: volume_bgm
     m_Metadata:
@@ -439,8 +443,320 @@ MonoBehaviour:
     m_Key: howto_desc_health
     m_Metadata:
       m_Items: []
-  - m_Id: 12921870204928
-    m_Key: New Entry
+  - m_Id: 321058815541248
+    m_Key: howto_overview
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124160
+    m_Key: howto_button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124161
+    m_Key: howto_time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124162
+    m_Key: howto_flags
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124163
+    m_Key: howto_bonus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124164
+    m_Key: howto_bag
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124165
+    m_Key: howto_laps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124166
+    m_Key: howto_next_spawns
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124167
+    m_Key: howto_menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124168
+    m_Key: howto_blocks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124169
+    m_Key: howto_player
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124170
+    m_Key: howto_lucky_blocks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124171
+    m_Key: howto_enemies
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323289681952768
+    m_Key: howto_rules
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979328
+    m_Key: howto_game_over_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979329
+    m_Key: howto_blocks_enemies_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979330
+    m_Key: name_desert_block__colon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979331
+    m_Key: name_tough_block__colon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979332
+    m_Key: name_swamp_block__colon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979333
+    m_Key: name_lava_block__colon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979334
+    m_Key: name_slime__colon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979335
+    m_Key: name_vulture__colon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979336
+    m_Key: name_desert_block__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979337
+    m_Key: name_tough_block__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979338
+    m_Key: name_swamp_block__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173632
+    m_Key: name_lava_block__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173633
+    m_Key: name_lucky_block__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173634
+    m_Key: result_total_blocks_spawned__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173635
+    m_Key: name_slime__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173636
+    m_Key: name_vulture__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173637
+    m_Key: result_total_enemies_spawned__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173638
+    m_Key: result_total_blocks_destroyed__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173639
+    m_Key: name_normal_coin__times2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173640
+    m_Key: name_many_coin__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173641
+    m_Key: name_abundant_coin__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173642
+    m_Key: name_remove_block__times2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173643
+    m_Key: name_time_bonus__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173644
+    m_Key: name_speed_up__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173645
+    m_Key: name_power_up__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173646
+    m_Key: name_bomb__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173647
+    m_Key: name_score_bonus__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173648
+    m_Key: name_health__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173649
+    m_Key: result_total_item_dropped__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173650
+    m_Key: result_total_item_collected__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173651
+    m_Key: result_distance_traveled__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173652
+    m_Key: result_jumps__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173653
+    m_Key: result_normal_punches__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173654
+    m_Key: result_up_punches__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173655
+    m_Key: result_low_punches__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173656
+    m_Key: result_total_punches__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173657
+    m_Key: result_total_enemy_collisions__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173658
+    m_Key: name_hourglass__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173659
+    m_Key: result_total_damage_taken__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173660
+    m_Key: result_total_block_score__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173661
+    m_Key: result_total_enemy_score__times2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173662
+    m_Key: result_total_item_score__times2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173663
+    m_Key: name_coin_bonus__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173664
+    m_Key: result_total_score__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173665
+    m_Key: name_damage_block__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173666
+    m_Key: result_total_enemy_kills__times2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173667
+    m_Key: result_total_bonus_score__times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173668
+    m_Key: howto_items_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173669
+    m_Key: howto_item_features
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173670
+    m_Key: howto_block_features
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173671
+    m_Key: howto_enemy_features
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173672
+    m_Key: howto_score_per_unit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173673
+    m_Key: howto_controls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799647477760
+    m_Key: howto_move
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970176
+    m_Key: howto_jump
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970177
+    m_Key: howto_normal_punch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970178
+    m_Key: howto_up_punch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970179
+    m_Key: howto_low_punch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970180
+    m_Key: howto_move_keys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970181
+    m_Key: howto_jump_keys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970182
+    m_Key: howto_normal_punch_keys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970183
+    m_Key: howto_up_punch_keys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970184
+    m_Key: howto_low_punch_keys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970185
+    m_Key: howto_or
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970186
+    m_Key: loading_text
     m_Metadata:
       m_Items: []
   m_Metadata:

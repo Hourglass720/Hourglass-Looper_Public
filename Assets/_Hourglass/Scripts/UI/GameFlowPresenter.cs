@@ -28,8 +28,8 @@ namespace _Hourglass.Scripts.UI
                 await UniTask.Delay(TimeSpan.FromSeconds(1), cancellationToken: this.GetCancellationTokenOnDestroy());
             }
 
-            // GO!
-            messageView.ShowMessage(LanguageManager.GetText("game_go"),Color.black, 1.0f);
+            // GO!（どの言語でも同じ表示なので翻訳テーブルは使わない）
+            messageView.ShowMessage("Go!",Color.black, 1.0f);
             AudioManager.Instance.PlaySe(countDownGo);
             
         

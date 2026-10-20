@@ -28,6 +28,11 @@ namespace _Hourglass.Scripts.Unility.Editor
         private const string SceneRoot = "Assets/_Hourglass/Scenes";
         private const string ReportPath = "Library/AutoLocalizeReport.txt";
 
+        // コードが実行時に文字を書き換えるテキスト。ここに付けるとコードの値と取り合うので対象外にする
+        // (Lbl_ScoreBonus: UIScoreBonusDisplay が CoinBonus / TimeBonus / LapBonus を入れる)
+        // (TMP_AddBlock_Times: 見た目の仮文字 "Menu" が入っているだけで、実行時は数字に置き換わる)
+        private static readonly HashSet<string> CodeDrivenNames = new HashSet<string> { "Lbl_ScoreBonus", "TMP_AddBlock_Times" };
+
         [MenuItem("Hourglass/Localization/Auto Attach (Dry Run)")]
         private static void DryRun() => Run(false);
 
@@ -141,6 +146,7 @@ namespace _Hourglass.Scripts.Unility.Editor
                 // 入れ子プレハブの中身は、そのプレハブ自身を処理した時に付く（二重に付けない）
                 if (PrefabUtility.IsPartOfPrefabInstance(go)) { report.InInstance++; continue; }
                 if (go.GetComponentInParent<TMP_InputField>() != null) continue;
+                if (CodeDrivenNames.Contains(go.name)) continue;
                 if (go.GetComponent<LocalizeStringEvent>() != null) { report.AlreadyLocalized++; continue; }
 
                 var text = Normalize(tmp.text);
@@ -173,6 +179,9 @@ namespace _Hourglass.Scripts.Unility.Editor
                 evt.StringReference = new LocalizedString(collection.TableCollectionNameReference, keys[0]);
                 var action = (UnityAction<string>)Delegate.CreateDelegate(typeof(UnityAction<string>), tmp, setter);
                 UnityEventTools.AddPersistentListener(evt.OnUpdateString, action);
+                // 既定の「再生中のみ」だとエディタで言語を切り替えても変わらないので、エディタでも更新する
+                evt.OnUpdateString.SetPersistentListenerState(evt.OnUpdateString.GetPersistentEventCount() - 1,
+                    UnityEventCallState.EditorAndRuntime);
                 EditorUtility.SetDirty(evt);
                 changed = true;
             }
