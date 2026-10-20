@@ -32,6 +32,7 @@ namespace _Hourglass.Scripts.Core.System
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Awake()
         {
+            
             if (Instance == null)
             {
                 Instance = this;
@@ -41,12 +42,14 @@ namespace _Hourglass.Scripts.Core.System
             {
                 Destroy(gameObject);
             }
-
+            
+            //シーンがGameSceneに移ったら、GameStateをStartUpにする
             SceneTransitionManager.Instance.OnSceneTransitionCompleted.Where(sceneName => sceneName == SceneName.GameScene).Subscribe(sceneName =>
             {
                 _currentState.Value = GameState.StartUp;
             }).AddTo(this);
             
+            //GameStateの状態が変わった瞬間に行う処理たち
             _currentState.Where(state => state == GameState.StartUp).Subscribe( _ =>
             {
                 StartGameSequenceAsync().Forget();
@@ -65,6 +68,7 @@ namespace _Hourglass.Scripts.Core.System
             }).AddTo(this);
         }
         
+        //SetGameState(GameState newState)は、内部の_currentState(private)を外部に直接公開せず、状態変更を行うための唯一の公開窓口（API）になっている。
         public void SetGameState(GameState newState)
         {
             _currentState.Value = newState;

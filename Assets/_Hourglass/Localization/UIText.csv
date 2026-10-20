@@ -82,27 +82,106 @@ name_remove_block,出現数ダウン,RemoveBlock
 name_score_bonus,スコアボーナス,ScoreBonus
 name_time_bonus,タイムボーナス,TimeBonus
 name_coin_bonus,コインボーナス,CoinBonus
-howto_rule_lap,制限時間に到達するか、旗を3つ集めて光るボタンをパンチすることでラップが加算される。,Laps are added by reaching the time limit or by collecting three flags and punching the glowing button.
-howto_rule_1,1.制限時間内に旗を獲得できないとダメージを受ける。,1.Taking damage if you fail to collect flags before time runs out.
-howto_rule_2,2.時間までに旗を取れたらダメージなし。,2.No damage if you collect flags before time runs out.
-howto_rule_3,3.時間までに旗を取ったうえでボタンを押すと、コインボーナスやタイムボーナスがスコアに加算される！,3.Collect flags and punch the button before time runs out to add coin and time bonuses to your score!
-howto_game_over,体力ゲージが0になるとゲームオーバー。終了時のLapとScoreがランキングに追加されるよ。,Game over if your health reaches 0. Your final lap and score will be added to the rankings.
-howto_blocks_enemies,道中のブロックや敵はパンチで破壊可能。壊すことでスコアが手に入る。,Blocks and enemies in your path can be destroyed with a punch. Breaking them earns you score points.
-howto_desc_desert,普通のブロック。,Normal blocks
-howto_desc_tough,3回パンチで叩くと破壊できる。,Can be destroyed with three punches.
-howto_desc_swamp,触れるとジャンプ力が低下し、移動が遅くなる。,Touching this reduces jump power and slows down movement.
-howto_desc_lava,一度触れると10のダメージを受ける。,Taking 10 damage upon contact.
-howto_desc_lucky,壊すと必ずアイテムが出現する。,Destroying this guaranteed an item spawn.
-howto_desc_slime,歩いている敵。一度触れると10のダメージを受ける。,Walking enemies. Taking 10 damage upon contact.
-howto_desc_vulture,飛んでいる敵。一度触れると20のダメージを受ける。,Flying enemies. Taking 20 damage upon contact.
-howto_items,通常はコインだが、プレイを助けるアイテムも出現。取ると強力な効果を発揮するものも！,"Usually coins, but helpful items also appear. Some grant powerful effects when collected!"
-howto_desc_normal_coin,取ると30コイン分が鞄にたまる。コインは1枚あたり10ポイント分。,Collecting this adds 30 coins to your bag. Each coin is worth 10 points.
-howto_desc_many_coin,取ると90コイン分が鞄にたまる。,Collecting this adds 90 coins to your bag.
-howto_desc_abundant_coin,取ると180コイン分が鞄にたまる。,Collecting this adds 180 coins to your bag.
-howto_desc_remove_block,取ると次に出現するオブジェクトの数が1個減る。,Collecting this reduces the number of next spawning objects by one.
-howto_desc_hourglass,取ると時間が回復する。,Collecting this restores your time.
-howto_desc_speed_up,取ると移動やパンチが素早くなり、ジャンプ力も上がる。,Collecting this boosts your movement and punch speed. It also increases your jump power.
-howto_desc_power_up,取るとパンチが大きくなり、硬いブロックを一発で破壊できる。,Collecting this enlarges your punch. You can then destroy Tough blocks in a single hit.
-howto_desc_bomb,取るとボムが手に入る。投げると広範囲を攻撃できる。,Collecting this gives you bombs. Throwing them allows for wide-range attacks.
-howto_desc_score_bonus,取るとスコアやコインが2倍で手に入る。,Collecting this doubles your score and coins.
-howto_desc_health,取ると体力が少し回復する。,Collecting this slightly restores your health.
+howto_rule_lap,制限時間に到達するか、旗を3つ集めて光るボタンをパンチすることでラップが加算されます。,Laps are added by reaching the time limit or by collecting three flags and punching the glowing button.
+howto_rule_1,制限時間内に旗を獲得できないとダメージを受けます。,Taking damage if you fail to collect flags before time runs out.
+howto_rule_2,時間までに旗を取れたらダメージはありません。,No damage if you collect flags before time runs out.
+howto_rule_3,時間までに旗を取ったうえでボタンを押すと、コインボーナスやタイムボーナスがスコアに加算されます。,Collect flags and punch the button before time runs out to add coin and time bonuses to your score!
+howto_game_over,体力ゲージが0になるとゲームオーバーです。終了時のLapとScoreがランキングに追加されます。,Game over if your health reaches 0. Your final lap and score will be added to the rankings.
+howto_blocks_enemies,道中のブロックや敵はパンチで破壊できます。壊すとスコアが手に入ります。,Blocks and enemies in your path can be destroyed with a punch. Breaking them earns you score points.
+howto_desc_desert,普通のブロックです。,Normal blocks
+howto_desc_tough,3回パンチで叩くと破壊できます。,Can be destroyed with three punches.
+howto_desc_swamp,触れるとジャンプ力が低下し、移動が遅くなります。,Touching this reduces jump power and slows down movement.
+howto_desc_lava,一度触れると10のダメージを受けます。,Taking 10 damage upon contact.
+howto_desc_lucky,壊すと必ずアイテムが出現します。,Destroying this guaranteed an item drop.
+howto_desc_slime,歩いている敵。一度触れると10のダメージを受けます。,Walking enemies. Taking 10 damage upon contact.
+howto_desc_vulture,飛んでいる敵。一度触れると20のダメージを受けます。,Flying enemies. Taking 20 damage upon contact.
+howto_items,通常はコインですが、プレイを助けるアイテムも出現します。取ると強力な効果を発揮するものもあります。,"Usually coins, but helpful items also appear. Some grant powerful effects when collected!"
+howto_desc_normal_coin,取ると30コイン分が鞄にたまります。コインは1枚あたり10ポイント分です。,Collecting this adds 30 coins to your bag. Each coin is worth 10 points.
+howto_desc_many_coin,取ると90コイン分が鞄にたまります。,Collecting this adds 90 coins to your bag.
+howto_desc_abundant_coin,取ると180コイン分が鞄にたまります。,Collecting this adds 180 coins to your bag.
+howto_desc_remove_block,取ると次に出現するオブジェクトの数が1個減ります。,Collecting this reduces the number of next spawning objects by one.
+howto_desc_hourglass,取ると時間が回復します。,Collecting this restores your time.
+howto_desc_speed_up,取ると移動やパンチが素早くなり、ジャンプ力も上がります。,Collecting this boosts your movement and punch speed. It also increases your jump power.
+howto_desc_power_up,取るとパンチが大きくなり、硬いブロックを一発で破壊できます。,Collecting this enlarges your punch. You can then destroy Tough blocks in a single hit.
+howto_desc_bomb,取るとボムが手に入ります。投げると広範囲を攻撃できます。,Collecting this gives you bombs. Throwing them allows for wide-range attacks.
+howto_desc_score_bonus,取るとスコアやコインが2倍で手に入ります。,Collecting this doubles your score and coins.
+howto_desc_health,取ると体力が少し回復します。,Collecting this slightly restores your health.
+howto_overview,画面の説明,OverView
+howto_button,ボタン,Button
+howto_time,制限時間,Time
+howto_flags,旗,Flags
+howto_bonus,ボーナス,Bonus
+howto_bag,鞄の中身(アイテム),Contents of bag(Item)
+howto_laps,ラップ,Laps
+howto_next_spawns,出現するオブジェクトの数,Next Spawns
+howto_menu,メニューボタン,Menu
+howto_blocks,ブロック,Blocks
+howto_player,プレイヤー,Player
+howto_lucky_blocks,ラッキーブロック,Lucky Blocks
+howto_enemies,敵,Enemies
+howto_rules,ルール,Rules
+howto_game_over_title,ゲームオーバー,GameOver
+howto_blocks_enemies_title,ブロックと敵,Blocks & Enemies
+name_desert_block__colon,砂漠ブロック :,Desert Block :
+name_tough_block__colon,硬いブロック :,Tough Block :
+name_swamp_block__colon,沼ブロック :,Swamp Block :
+name_lava_block__colon,溶岩ブロック :,Lava Block :
+name_slime__colon,スライム :,Slime :
+name_vulture__colon,ハゲワシ :,Vulture :
+name_desert_block__times,砂漠ブロック ×,Desert Block ×
+name_tough_block__times,硬いブロック ×,Tough Block ×
+name_swamp_block__times,沼ブロック ×,Swamp Block ×
+name_lava_block__times,溶岩ブロック ×,Lava Block ×
+name_lucky_block__times,ラッキーブロック ×,Lucky Block ×
+result_total_blocks_spawned__times,出現したブロック合計 ×,Total Blocks Spawned ×
+name_slime__times,スライム ×,Slime ×
+name_vulture__times,ハゲワシ ×,Vulture ×
+result_total_enemies_spawned__times,出現した敵合計 ×,Total Enemies Spawned ×
+result_total_blocks_destroyed__times,破壊したブロック合計 ×,Total Blocks Destroyed ×
+name_normal_coin__times2,コイン（小）×,Normal Coin×
+name_many_coin__times,コイン（中） ×,Many Coin ×
+name_abundant_coin__times,コイン（大） ×,Abundant Coin ×
+name_remove_block__times2,出現数ダウン×,RemoveBlock×
+name_time_bonus__times,タイムボーナス ×,TimeBonus ×
+name_speed_up__times,スピードアップ ×,SpeedUp ×
+name_power_up__times,パワーアップ ×,PowerUp ×
+name_bomb__times,ボム ×,Bomb ×
+name_score_bonus__times,スコアボーナス ×,ScoreBonus ×
+name_health__times,体力回復 ×,Health ×
+result_total_item_dropped__times,ドロップしたアイテム合計 ×,Total Item Dropped ×
+result_total_item_collected__times,取得したアイテム合計 ×,Total Item Collected ×
+result_distance_traveled__times,移動距離 ×,Distance Traveled ×
+result_jumps__times,ジャンプ ×,Jumps ×
+result_normal_punches__times,通常パンチ ×,Normal Punches ×
+result_up_punches__times,上パンチ ×,Up Punches ×
+result_low_punches__times,下パンチ ×,Low Punches ×
+result_total_punches__times,パンチ合計 ×,Total Punches ×
+result_total_enemy_collisions__times,敵との接触合計 ×,Total Enemy Collisions ×
+name_hourglass__times,砂時計 ×,Hourglass ×
+result_total_damage_taken__times,受けたダメージ合計 ×,Total Damage Taken ×
+result_total_block_score__times,ブロックスコア合計 ×,Total Block Score ×
+result_total_enemy_score__times2,敵スコア合計×,Total Enemy Score×
+result_total_item_score__times2,アイテムスコア合計×,Total Item Score×
+name_coin_bonus__times,コインボーナス ×,CoinBonus ×
+result_total_score__times,合計スコア ×,Total Score ×
+name_damage_block__times,ダメージブロック ×,DamageBlock ×
+result_total_enemy_kills__times2,倒した敵合計×,Total Enemy kills×
+result_total_bonus_score__times,ボーナススコア合計 ×,Total BonusScore ×
+howto_items_title,アイテム,Items
+howto_item_features,アイテムの特徴,Item Features
+howto_block_features,ブロックの名前と特徴,Block Names and Features
+howto_enemy_features,敵の名前と特徴,Enemy Names and Features
+howto_score_per_unit,1個あたりのスコア,Score Per Unit
+howto_controls,操作方法,Controls
+howto_move,移動,Move
+howto_jump,ジャンプ,Jump
+howto_normal_punch,通常パンチ,Normal Punch
+howto_up_punch,上パンチ,Up Punch
+howto_low_punch,下パンチ,Low Punch
+howto_move_keys,                         キー または A D キー,                         Key or A D Key
+howto_jump_keys,       キー または W キー,       Key or W Key
+howto_normal_punch_keys,スペースキー,Space Key
+howto_up_punch_keys,          または W + スペースキー,          or W + Space Key
+howto_low_punch_keys,           または S + スペースキー,           or S + Space Key
+howto_or,または,or
+loading_text,読み込み中...,Loading...

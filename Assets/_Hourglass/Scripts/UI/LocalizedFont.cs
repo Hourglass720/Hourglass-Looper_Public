@@ -10,8 +10,8 @@ namespace _Hourglass.Scripts.UI
     [RequireComponent(typeof(TMP_Text))]
     public class LocalizedFont : MonoBehaviour
     {
-        [SerializeField] private TMP_FontAsset japaneseFont;
         [SerializeField] private TMP_FontAsset englishFont;
+        [SerializeField] private TMP_FontAsset japaneseFont;
 
         private TMP_Text _text;
 

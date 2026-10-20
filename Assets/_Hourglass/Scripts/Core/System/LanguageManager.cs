@@ -8,8 +8,8 @@ namespace _Hourglass.Scripts.Core.System
         // Localization Tables で作った String Table Collection の名前
         public const string TableName = "UIText";
 
-        public const string Japanese = "ja";
         public const string English = "en";
+        public const string Japanese = "ja";
 
         // 言語を切り替える（Player Pref Locale Selector により次回起動時も復元される）
         public static async UniTask ChangeLanguageAsync(string code)

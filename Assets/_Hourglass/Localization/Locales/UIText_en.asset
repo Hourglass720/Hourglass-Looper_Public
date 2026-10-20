@@ -352,16 +352,16 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 8562386124849
-    m_Localized: 1.Taking damage if you fail to collect flags before time runs out.
+    m_Localized: Taking damage if you fail to collect flags before time runs out.
     m_Metadata:
       m_Items: []
   - m_Id: 8562386124850
-    m_Localized: 2.No damage if you collect flags before time runs out.
+    m_Localized: No damage if you collect flags before time runs out.
     m_Metadata:
       m_Items: []
   - m_Id: 8562386124851
-    m_Localized: 3.Collect flags and punch the button before time runs out to add
-      coin and time bonuses to your score!
+    m_Localized: Collect flags and punch the button before time runs out to add coin
+      and time bonuses to your score!
     m_Metadata:
       m_Items: []
   - m_Id: 8562386124852
@@ -391,7 +391,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 8562386124858
-    m_Localized: Destroying this guaranteed an item spawn.
+    m_Localized: Destroying this guaranteed an item drop.
     m_Metadata:
       m_Items: []
   - m_Id: 8562386124859
@@ -449,6 +449,326 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 8562386124871
     m_Localized: Collecting this slightly restores your health.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 318485723283456
+    m_Localized: Change Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058815541248
+    m_Localized: OverView
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124160
+    m_Localized: Button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124161
+    m_Localized: Time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124162
+    m_Localized: Flags
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124163
+    m_Localized: Bonus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124164
+    m_Localized: Contents of bag(Item)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124165
+    m_Localized: Laps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124166
+    m_Localized: Next Spawns
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124167
+    m_Localized: Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124168
+    m_Localized: Blocks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124169
+    m_Localized: Player
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124170
+    m_Localized: Lucky Blocks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 321058828124171
+    m_Localized: Enemies
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323289681952768
+    m_Localized: Rules
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979328
+    m_Localized: GameOver
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979329
+    m_Localized: Blocks & Enemies
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979330
+    m_Localized: 'Desert Block :'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979331
+    m_Localized: 'Tough Block :'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979332
+    m_Localized: 'Swamp Block :'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979333
+    m_Localized: 'Lava Block :'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979334
+    m_Localized: 'Slime :'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979335
+    m_Localized: 'Vulture :'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979336
+    m_Localized: "Desert Block \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979337
+    m_Localized: "Tough Block \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745706979338
+    m_Localized: "Swamp Block \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173632
+    m_Localized: "Lava Block \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173633
+    m_Localized: "Lucky Block \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173634
+    m_Localized: "Total Blocks Spawned \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173635
+    m_Localized: "Slime \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173636
+    m_Localized: "Vulture \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173637
+    m_Localized: "Total Enemies Spawned \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173638
+    m_Localized: "Total Blocks Destroyed \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173639
+    m_Localized: "Normal Coin\xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173640
+    m_Localized: "Many Coin \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173641
+    m_Localized: "Abundant Coin \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173642
+    m_Localized: "RemoveBlock\xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173643
+    m_Localized: "TimeBonus \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173644
+    m_Localized: "SpeedUp \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173645
+    m_Localized: "PowerUp \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173646
+    m_Localized: "Bomb \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173647
+    m_Localized: "ScoreBonus \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173648
+    m_Localized: "Health \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173649
+    m_Localized: "Total Item Dropped \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173650
+    m_Localized: "Total Item Collected \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173651
+    m_Localized: "Distance Traveled \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173652
+    m_Localized: "Jumps \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173653
+    m_Localized: "Normal Punches \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173654
+    m_Localized: "Up Punches \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173655
+    m_Localized: "Low Punches \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173656
+    m_Localized: "Total Punches \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173657
+    m_Localized: "Total Enemy Collisions \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173658
+    m_Localized: "Hourglass \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173659
+    m_Localized: "Total Damage Taken \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173660
+    m_Localized: "Total Block Score \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173661
+    m_Localized: "Total Enemy Score\xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173662
+    m_Localized: "Total Item Score\xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173663
+    m_Localized: "CoinBonus \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173664
+    m_Localized: "Total Score \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173665
+    m_Localized: "DamageBlock \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173666
+    m_Localized: "Total Enemy kills\xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173667
+    m_Localized: "Total BonusScore \xD7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173668
+    m_Localized: Items
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173669
+    m_Localized: Item Features
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173670
+    m_Localized: Block Names and Features
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173671
+    m_Localized: Enemy Names and Features
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173672
+    m_Localized: Score Per Unit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 344745711173673
+    m_Localized: Controls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799647477760
+    m_Localized: Move
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970176
+    m_Localized: Jump
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970177
+    m_Localized: Normal Punch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970178
+    m_Localized: Up Punch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970179
+    m_Localized: Low Punch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970180
+    m_Localized: '                         Key or A D Key'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970181
+    m_Localized: '       Key or W Key'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970182
+    m_Localized: Space Key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970183
+    m_Localized: '          or W + Space Key'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970184
+    m_Localized: '           or S + Space Key'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970185
+    m_Localized: or
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1053799873970186
+    m_Localized: Loading...
     m_Metadata:
       m_Items: []
   references:
