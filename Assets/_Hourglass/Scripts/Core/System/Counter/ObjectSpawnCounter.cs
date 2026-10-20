@@ -1,10 +1,12 @@
+using System.Collections.Generic;
+using _Hourglass.Scripts.Unility;
 using UniRx;
 using UnityEngine;
 
 namespace _Hourglass.Scripts.Core.System.Counter
 {
-    public class ObjectSpawnCounter : MonoBehaviour
-    { 
+    public class ObjectSpawnCounter : MonoBehaviour, ISaveCounter
+    {
         public static ObjectSpawnCounter Instance { get; private set; }
         
         private readonly ReactiveProperty<int> _destructibleBlockSpawnCount = new ReactiveProperty<int>(0);
@@ -216,6 +218,33 @@ namespace _Hourglass.Scripts.Core.System.Counter
 
             // (例: UIマネージャーにイベントで通知するロジックなどをここに書く)
         }
+
+        private Dictionary<string, ReactiveProperty<int>> _saveFields;
+        private Dictionary<string, ReactiveProperty<int>> SaveFields => _saveFields ??= new Dictionary<string, ReactiveProperty<int>>
+        {
+            { "DestructibleBlock", _destructibleBlockSpawnCount },
+            { "IceBlock", _iceBlockSpawnCount },
+            { "SpikeBlock", _spikeBlockSpawnCount },
+            { "ToughBlock", _toughBlockSpawnCount },
+            { "SwampBlock", _swampBlockSpawnCount },
+            { "LuckyBlock", _luckyBlockSpawnCount },
+            { "WalkingEnemy", _walkingEnemySpawnCount },
+            { "FlyingEnemy", _flyingEnemySpawnCount },
+            { "FlagItem", _flagItemSpawnCount },
+            { "NormalCoin", _normalCoinItemSpawnCount },
+            { "ManyCoin", _manyCoinItemSpawnCount },
+            { "AbundantCoin", _abundantCoinItemSpawnCount },
+            { "RemoveObject", _removeObjectItemSpawnCount },
+            { "Time", _timeItemSpawnCount },
+            { "Health", _healthItemSpawnCount },
+            { "PowerUp", _powerUpItemSpawnCount },
+            { "SpeedUp", _speedUpItemSpawnCount },
+            { "ScoreBonus", _scoreBonusItemSpawnCount },
+            { "Bomb", _bombItemSpawnCount },
+        };
+
+        public void Export(List<IntEntry> list) => SaveCounterUtil.Export("Spawn.", SaveFields, list);
+        public void Import(string key, int value) => SaveCounterUtil.Import("Spawn.", SaveFields, key, value);
 
         // Update is called once per frame
         void Update()

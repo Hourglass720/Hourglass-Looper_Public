@@ -1,4 +1,5 @@
 using _Hourglass.Scripts.Core.System.HP;
+using _Hourglass.Scripts.Unility;
 using UniRx;
 using UnityEngine;
 using unityroom.Api;
@@ -46,6 +47,8 @@ namespace _Hourglass.Scripts.Core.System
         {
             int laps = LapManager.Instance.LapCountProperty.Value;
             int score = ScoreManager.Instance.ScoreCountProperty.Value;
+
+            GameConfig.TryUpdateBest(score, laps);
 
             // 2. unityroomのランキング（ボード）へ送信
         #if UNITY_WEBGL && !UNITY_EDITOR

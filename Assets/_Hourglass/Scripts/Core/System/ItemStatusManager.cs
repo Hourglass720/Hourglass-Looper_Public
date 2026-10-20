@@ -6,6 +6,8 @@ namespace _Hourglass.Scripts.Core.System
 {
     public class ItemStatusManager : MonoBehaviour
     {
+        public static ItemStatusManager Instance { get; private set; }
+
         //Subjects
         private readonly ReactiveProperty<int> _coinItemStock = new ReactiveProperty<int>(0);
         private readonly ReactiveProperty<int> _removeObjectItemStock = new ReactiveProperty<int>(0);
@@ -31,6 +33,11 @@ namespace _Hourglass.Scripts.Core.System
         public IReadOnlyReactiveProperty<bool> HasBombItemProperty => _hasBombItem;
 
         [SerializeField] ScoreBonusManager scoreBonusManager;
+
+        void Awake()
+        {
+            Instance = this;
+        }
 
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()

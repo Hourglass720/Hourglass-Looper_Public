@@ -1,10 +1,12 @@
+using System.Collections.Generic;
+using _Hourglass.Scripts.Unility;
 using UniRx;
 using UnityEngine;
 
 namespace _Hourglass.Scripts.Core.System.Counter
 {
-    public class ItemGetCounter : MonoBehaviour
-    { 
+    public class ItemGetCounter : MonoBehaviour, ISaveCounter
+    {
         public static ItemGetCounter Instance { get; private set; }
         //Subjects
         private readonly ReactiveProperty<int> _flagItemGetCount = new ReactiveProperty<int>(0);
@@ -137,6 +139,25 @@ namespace _Hourglass.Scripts.Core.System.Counter
 
             // (例: UIマネージャーにイベントで通知するロジックなどをここに書く)
         }
+
+        private Dictionary<string, ReactiveProperty<int>> _saveFields;
+        private Dictionary<string, ReactiveProperty<int>> SaveFields => _saveFields ??= new Dictionary<string, ReactiveProperty<int>>
+        {
+            { "Flag", _flagItemGetCount },
+            { "NormalCoin", _normalCoinItemGetCount },
+            { "ManyCoin", _manyCoinItemGetCount },
+            { "AbundantCoin", _abundantCoinItemGetCount },
+            { "RemoveObject", _removeObjectItemGetCount },
+            { "Time", _timeItemGetCount },
+            { "Health", _healthItemGetCount },
+            { "PowerUp", _powerUpItemGetCount },
+            { "SpeedUp", _speedUpItemGetCount },
+            { "ScoreBonus", _scoreBonusItemGetCount },
+            { "Bomb", _bombItemGetCount },
+        };
+
+        public void Export(List<IntEntry> list) => SaveCounterUtil.Export("Get.", SaveFields, list);
+        public void Import(string key, int value) => SaveCounterUtil.Import("Get.", SaveFields, key, value);
 
         // Update is called once per frame
         void Update()

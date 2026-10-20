@@ -1,10 +1,12 @@
 using System;
+using System.Collections.Generic;
+using _Hourglass.Scripts.Unility;
 using UniRx;
 using UnityEngine;
 
 namespace _Hourglass.Scripts.Core.System.Counter
 {
-    public class KillCountManager : MonoBehaviour
+    public class KillCountManager : MonoBehaviour, ISaveCounter
     {
         public static KillCountManager Instance { get; private set; }
         //Subjects
@@ -55,6 +57,17 @@ namespace _Hourglass.Scripts.Core.System.Counter
             
             // (例: UIマネージャーにイベントで通知するロジックなどをここに書く)
         }
+
+        private Dictionary<string, ReactiveProperty<int>> _saveFields;
+        private Dictionary<string, ReactiveProperty<int>> SaveFields => _saveFields ??= new Dictionary<string, ReactiveProperty<int>>
+        {
+            { "Walking", _walkingEnemyKillCount },
+            { "Flying", _flyingEnemyKillCount },
+            { "Stampable", _stampableEnemyKillCount },
+        };
+
+        public void Export(List<IntEntry> list) => SaveCounterUtil.Export("Kill.", SaveFields, list);
+        public void Import(string key, int value) => SaveCounterUtil.Import("Kill.", SaveFields, key, value);
 
         // Update is called once per frame
         void Update()

@@ -1,10 +1,11 @@
 using System.Collections.Generic;
 using _Hourglass.Scripts.Core.System.ScriptableObject;
+using _Hourglass.Scripts.Unility;
 using UnityEngine;
 
 namespace _Hourglass.Scripts.Core.System.Counter
 {
-    public class ScoreCounter : MonoBehaviour
+    public class ScoreCounter : MonoBehaviour, ISaveCounter
     {
         public static ScoreCounter Instance { get; private set; }
         public  Dictionary<string, int> ScoreCountDict = new Dictionary<string, int>();
@@ -33,6 +34,10 @@ namespace _Hourglass.Scripts.Core.System.Counter
             ScoreCountDict.TryAdd("TimeBonus", 0);
             ScoreCountDict.TryAdd("LapBonus", 0);
         }
+
+        // 内訳は TryChangeScoreCount を通すと倍率が掛かるので、辞書へ直接書き戻す
+        public void Export(List<IntEntry> list) => SaveCounterUtil.ExportDict("Score.", ScoreCountDict, list);
+        public void Import(string key, int value) => SaveCounterUtil.ImportDict("Score.", ScoreCountDict, key, value);
 
         // Update is called once per frame
         void Update()

@@ -5,6 +5,8 @@ namespace _Hourglass.Scripts.Core.System
 {
     public class AddObjectManager : MonoBehaviour
     {
+        public static AddObjectManager Instance { get; private set; }
+
         private readonly ReactiveProperty<int> _addObjectCountCount = new ReactiveProperty<int>(0);
         private readonly ReactiveProperty<int> _addItemCount = new ReactiveProperty<int>(0);
         // 外部には IReadOnlyReactiveProperty<T> として公開し、購読のみを許可する
@@ -20,6 +22,10 @@ namespace _Hourglass.Scripts.Core.System
         public int MinCurrentCount => Mathf.FloorToInt(_currentMinCount);
         public int MaxCurrentCount => Mathf.FloorToInt(_currentMaxCount);
 
+        // セーブ用（小数のまま持っているため）
+        public float CurrentMinCountRaw => _currentMinCount;
+        public float CurrentMaxCountRaw => _currentMaxCount;
+
         // インスペクターで設定する「増える幅」
         [SerializeField] private float minCountIncrement = 0.1f;
         [SerializeField] private float maxCountIncrement = 0.1f;
@@ -27,6 +33,7 @@ namespace _Hourglass.Scripts.Core.System
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Awake()
         {
+            Instance = this;
         }
 
         // Update is called once per frame

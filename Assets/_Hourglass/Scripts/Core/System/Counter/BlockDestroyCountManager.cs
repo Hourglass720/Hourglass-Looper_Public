@@ -1,10 +1,12 @@
+using System.Collections.Generic;
+using _Hourglass.Scripts.Unility;
 using UniRx;
 using UnityEngine;
 
 namespace _Hourglass.Scripts.Core.System.Counter
 {
-    public class BlockDestroyCountManager : MonoBehaviour
-    {   
+    public class BlockDestroyCountManager : MonoBehaviour, ISaveCounter
+    {
         public static BlockDestroyCountManager Instance { get; private set; }
         //Subjects
         private readonly ReactiveProperty<int> _destructibleBlockDestroyCount = new ReactiveProperty<int>(0);
@@ -89,6 +91,20 @@ namespace _Hourglass.Scripts.Core.System.Counter
             if (amount <= 0) return;
             _swampBlockDestroyCount.Value += amount;
         }
+
+        private Dictionary<string, ReactiveProperty<int>> _saveFields;
+        private Dictionary<string, ReactiveProperty<int>> SaveFields => _saveFields ??= new Dictionary<string, ReactiveProperty<int>>
+        {
+            { "Destructible", _destructibleBlockDestroyCount },
+            { "Spike", _spikeBlockDestroyCount },
+            { "Tough", _toughBlockDestroyCount },
+            { "Swamp", _swampBlockDestroyCount },
+            { "Ice", _iceBlockDestroyCount },
+            { "Lucky", _luckyBlockDestroyCount },
+        };
+
+        public void Export(List<IntEntry> list) => SaveCounterUtil.Export("BlockDestroy.", SaveFields, list);
+        public void Import(string key, int value) => SaveCounterUtil.Import("BlockDestroy.", SaveFields, key, value);
 
         // Update is called once per frame
         void Update()

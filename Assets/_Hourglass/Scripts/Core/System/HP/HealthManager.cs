@@ -5,6 +5,8 @@ namespace _Hourglass.Scripts.Core.System.HP
 {
     public class HealthManager : MonoBehaviour
     {
+        public static HealthManager Instance { get; private set; }
+
         private readonly ReactiveProperty<float> _healthCount = new ReactiveProperty<float>(1000);
         // 外部には IReadOnlyReactiveProperty<T> として公開し、購読のみを許可する
         public IReadOnlyReactiveProperty<float> HealthCountProperty => _healthCount;
@@ -12,6 +14,11 @@ namespace _Hourglass.Scripts.Core.System.HP
         [SerializeField] private float healthMax = 1000;
         public float HealthMax => healthMax;
         
+        void Awake()
+        {
+            Instance = this;
+        }
+
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
         {

@@ -11,6 +11,7 @@ namespace _Hourglass.Scripts.UI.Prefab.Pause
         [SerializeField] private Button retryButton;
         [SerializeField] private Button quitButton;
         [SerializeField] private Button tutorialButton;
+        [SerializeField] private Button saveQuitButton;
 
         public IObservable<Unit> OnReturnRequested => returnButton != null 
             ? returnButton.OnClickAsObservable() 
@@ -27,5 +28,15 @@ namespace _Hourglass.Scripts.UI.Prefab.Pause
         public IObservable<Unit> OnTutorialRequested => tutorialButton != null 
             ? tutorialButton.OnClickAsObservable() 
             : Observable.Empty<Unit>();
+
+        public IObservable<Unit> OnSaveQuitRequested => saveQuitButton != null
+            ? saveQuitButton.OnClickAsObservable()
+            : Observable.Empty<Unit>();
+
+        // セーブできない状況（準備中など）ではボタンを押せなくする
+        public void SetSaveQuitInteractable(bool canSave)
+        {
+            if (saveQuitButton != null) saveQuitButton.interactable = canSave;
+        }
     }
 }

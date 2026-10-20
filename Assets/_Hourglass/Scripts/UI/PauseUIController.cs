@@ -1,6 +1,8 @@
 using _Hourglass.Scripts.Core.System;
 using _Hourglass.Scripts.Core.System.TimeScale;
 using _Hourglass.Scripts.UI.Prefab.Pause;
+using _Hourglass.Scripts.Unility;
+using Cysharp.Threading.Tasks;
 using UniRx;
 using UnityEngine;
 
@@ -130,6 +132,28 @@ namespace _Hourglass.Scripts.UI
             home.OnRetryRequested.Subscribe(_ => PauseManager.Instance.SetNestedState(NestedState.RetrySelection)).AddTo(home);
             home.OnQuitRequested.Subscribe( _ => PauseManager.Instance.SetNestedState(NestedState.RetireSelection)).AddTo(home);
             home.OnTutorialRequested.Subscribe(_ => PauseManager.Instance.SetNestedState(NestedState.TutorialSelection)).AddTo(home);
+
+            // 「セーブして終了」だけを、状態に合わせて押せる/押せないにする（ポーズボタン自体は触らない）
+            Observable.CombineLatest(
+                    GameFlowManager.Instance.CurrentState,
+                    EventManager.Instance.EventStatus,
+                    EventManager.Instance.IsPreparingEvent,
+                    (_, __, ___) => RunSaveBuilder.CanSave())
+                .Subscribe(canSave => home.SetSaveQuitInteractable(canSave))
+                .AddTo(home);
+            home.OnSaveQuitRequested.Subscribe(_ => SaveAndQuit()).AddTo(home);
+        }
+
+        private void SaveAndQuit()
+        {
+            // ボタン側でも見ているが、押せてしまった場合の保険
+            if (!RunSaveBuilder.CanSave()) return;
+
+            var data = RunSaveBuilder.Build();
+            GameConfig.SaveRun(data);
+            Debug.Log($"セーブしました: {JsonUtility.ToJson(data)}");
+
+            SceneTransitionManager.Instance.TransitionToAsync(SceneName.TitleScene, true, 3.0f, true, true).Forget();
         }
         
         private void BindSettingsEvents(SettingsPanel settings)
