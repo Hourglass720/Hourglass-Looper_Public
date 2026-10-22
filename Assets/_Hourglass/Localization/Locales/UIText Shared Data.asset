@@ -39,6 +39,10 @@ MonoBehaviour:
     m_Key: pause_quit
     m_Metadata:
       m_Items: []
+  - m_Id: 1481801862676480
+    m_Key: pause_saveQuit
+    m_Metadata:
+      m_Items: []
   - m_Id: 8562381930501
     m_Key: pause_return
     m_Metadata:
@@ -97,6 +101,14 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 8562381930514
     m_Key: confirm_tutorial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1795702261219328
+    m_Key: confirm_save_quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1795702370271232
+    m_Key: save_quit_continue
     m_Metadata:
       m_Items: []
   - m_Id: 8562381930515

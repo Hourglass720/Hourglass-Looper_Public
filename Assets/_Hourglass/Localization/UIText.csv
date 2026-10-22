@@ -1,10 +1,11 @@
-﻿Key,Japanese(ja),English(en)
+Key,Japanese(ja),English(en)
 title_tap_to_start,タップしてスタート,Tap To Start
 title_start,スタート,START
 title_settings,設定,Settings
 title_how_to_play,遊び方,How To Play
 pause_retry,リトライ,Retry
-pause_quit,やめる,Quit
+pause_quit,終了,Quit
+pause_saveQuit,セーブして終了,Save & Quit
 pause_return,戻る,Return
 settings_volume,音量,Volume
 settings_language,言語,Language
@@ -20,6 +21,8 @@ common_result,リザルト,Result
 confirm_retry,リトライしますか？,Retry?
 confirm_view_result,リザルト画面を表示しますか？,View results?
 confirm_tutorial,チュートリアルに進みますか？,Go to tutorial?
+confirm_save_quit,セーブして終了しますか？,Save and quit?
+save_quit_continue,続ける,Continue
 game_score,スコア,Score
 game_next,ネクスト,Next
 game_hp,HP:,HP:

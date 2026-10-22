@@ -22,6 +22,17 @@ namespace _Hourglass.Scripts.Core.System
             return true;
         }
 
+        // 現在の状態をセーブする。セーブできない状況なら何もせず false
+        public static bool TrySaveCurrentRun()
+        {
+            if (!CanSave()) return false;
+
+            var data = Build();
+            GameConfig.SaveRun(data);
+            Debug.Log($"セーブしました: {JsonUtility.ToJson(data)}");
+            return true;
+        }
+
         public static SaveData Build()
         {
             var data = new SaveData();

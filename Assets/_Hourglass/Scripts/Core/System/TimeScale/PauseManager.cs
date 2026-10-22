@@ -19,6 +19,7 @@ namespace _Hourglass.Scripts.Core.System.TimeScale
         TutorialSelection,
         RetrySelection,
         RetireSelection,
+        SaveQuitSelection,
     }
     public class PauseManager : MonoBehaviour
     {

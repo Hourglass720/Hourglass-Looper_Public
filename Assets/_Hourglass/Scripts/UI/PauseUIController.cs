@@ -1,8 +1,6 @@
 using _Hourglass.Scripts.Core.System;
 using _Hourglass.Scripts.Core.System.TimeScale;
 using _Hourglass.Scripts.UI.Prefab.Pause;
-using _Hourglass.Scripts.Unility;
-using Cysharp.Threading.Tasks;
 using UniRx;
 using UnityEngine;
 
@@ -141,21 +139,9 @@ namespace _Hourglass.Scripts.UI
                     (_, __, ___) => RunSaveBuilder.CanSave())
                 .Subscribe(canSave => home.SetSaveQuitInteractable(canSave))
                 .AddTo(home);
-            home.OnSaveQuitRequested.Subscribe(_ => SaveAndQuit()).AddTo(home);
+            home.OnSaveQuitRequested.Subscribe(_ => PauseManager.Instance.SetNestedState(NestedState.SaveQuitSelection)).AddTo(home);
         }
 
-        private void SaveAndQuit()
-        {
-            // ボタン側でも見ているが、押せてしまった場合の保険
-            if (!RunSaveBuilder.CanSave()) return;
-
-            var data = RunSaveBuilder.Build();
-            GameConfig.SaveRun(data);
-            Debug.Log($"セーブしました: {JsonUtility.ToJson(data)}");
-
-            SceneTransitionManager.Instance.TransitionToAsync(SceneName.TitleScene, true, 3.0f, true, true).Forget();
-        }
-        
         private void BindSettingsEvents(SettingsPanel settings)
         {
             settings.OnDisplayLayoutRequested.Subscribe(_ => PauseManager.Instance.ClosePause()).AddTo(settings);
