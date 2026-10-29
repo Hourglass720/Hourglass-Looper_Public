@@ -799,6 +799,22 @@ MonoBehaviour:
     m_Localized: New Game
     m_Metadata:
       m_Items: []
+  - m_Id: 4323382282092544
+    m_Localized: START (Normal)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4323382437281792
+    m_Localized: START (Hard)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4323382437281793
+    m_Localized: Normal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4323382437281794
+    m_Localized: Hard
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

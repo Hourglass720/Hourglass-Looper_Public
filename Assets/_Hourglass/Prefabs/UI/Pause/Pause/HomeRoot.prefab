@@ -570,15 +570,19 @@ MonoBehaviour:
   - targetButton: {fileID: 2405484067338234754}
     clickSe: {fileID: 0}
     hoverSe: {fileID: 0}
+    playDefaultClickWhenEmpty: 1
   - targetButton: {fileID: 2019260464836152603}
     clickSe: {fileID: 0}
     hoverSe: {fileID: 0}
+    playDefaultClickWhenEmpty: 1
   - targetButton: {fileID: 1064568814045028761}
     clickSe: {fileID: 0}
     hoverSe: {fileID: 0}
+    playDefaultClickWhenEmpty: 1
   - targetButton: {fileID: 8707716632877276426}
     clickSe: {fileID: 0}
     hoverSe: {fileID: 0}
+    playDefaultClickWhenEmpty: 1
 --- !u!1 &4577115119360047981
 GameObject:
   m_ObjectHideFlags: 0
@@ -1579,7 +1583,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0.0001873888}
+  m_AnchoredPosition: {x: 0, y: 0.00004635409}
   m_SizeDelta: {x: 0, y: 300}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &9174651098756527708

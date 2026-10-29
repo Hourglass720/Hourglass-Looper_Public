@@ -1,6 +1,10 @@
 Key,Japanese(ja),English(en)
 title_tap_to_start,タップしてスタート,Tap To Start
 title_start,スタート,START
+title_start_normal,ノーマルモードで始める,START (Normal)
+title_start_hard,ハードモードで始める,START (Hard)
+difficulty_normal,ノーマル,Normal
+difficulty_hard,ハード,Hard
 title_settings,設定,Settings
 title_how_to_play,遊び方,How To Play
 pause_retry,リトライ,Retry
