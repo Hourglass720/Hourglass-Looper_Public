@@ -37,6 +37,16 @@ namespace _Hourglass.Scripts.Gameplay.EventButtons
                 DisableEventButton();
                 
             }).AddTo(this);
+            // セーブからの再開は SetUp を経由しないので、色と位置をここで整える
+            eventManager.OnResumedObservable.Subscribe(_ =>
+            {
+                bool isEven = eventManager.IsEvenModeProperty.Value;
+                transform.position = isEven ? new Vector2(0, 0) : new Vector2(0, 0.25f);
+                topEventButton.ChangeEventColor(isEven);
+                bottomEventButton.ChangeEventColor(isEven);
+                if (flagManager.FlagItemStockProperty.Value == flagManager.FlagMax) EnableEventButton();
+                else DisableEventButton();
+            }).AddTo(this);
             flagManager.FlagItemStockProperty.Subscribe(value =>
             {
                 if (value == flagManager.FlagMax)

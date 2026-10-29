@@ -111,6 +111,22 @@ MonoBehaviour:
     m_Key: save_quit_continue
     m_Metadata:
       m_Items: []
+  - m_Id: 1808832106266624
+    m_Key: resume_found
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1808832106266625
+    m_Key: resume_new_game_note
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1808832106266626
+    m_Key: resume_continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1808832106266627
+    m_Key: resume_new_game
+    m_Metadata:
+      m_Items: []
   - m_Id: 8562381930515
     m_Key: game_score
     m_Metadata:

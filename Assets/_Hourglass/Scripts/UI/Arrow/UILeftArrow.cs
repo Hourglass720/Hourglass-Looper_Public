@@ -79,6 +79,20 @@ namespace _Hourglass.Scripts.UI.Arrow
             }
         }
 
+        // セーブからの復元用。回転演出（と効果音）なしで、回転が終わったあとの向きで表示する
+        public void ShowStatic(bool isEvenMode)
+        {
+            _cts?.Cancel();
+            _cts?.Dispose();
+            _cts = null;
+            transform.DOKill();
+
+            if (isEvenMode) ArrowEvenMode();
+            else ArrowOddMode();
+            transform.localEulerAngles = new Vector3(0, 0, _startRotationZ);
+            gameObject.SetActive(true);
+        }
+
         // --- ここが「消去処理」のコア ---
         public void HideAndCancel()
         {

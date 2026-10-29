@@ -1,5 +1,6 @@
 using _Hourglass.Scripts.Core.System;
 using _Hourglass.Scripts.Core.System.Audio;
+using _Hourglass.Scripts.Unility;
 using Cysharp.Threading.Tasks;
 using DG.Tweening;
 using TMPro;
@@ -20,9 +21,14 @@ namespace _Hourglass.Scripts.Title.Core
         private readonly ReactiveProperty<bool> _isAnimating = new ReactiveProperty<bool>(false);
         public IReadOnlyReactiveProperty<bool> IsAnimating => _isAnimating;
 
-        [SerializeField] private Button startButton;
-        
+        [SerializeField] private Button startButton;       // ノーマルでスタート
+        [SerializeField] private Button hardStartButton;   // ハードでスタート（未設定なら出さない）
+        [SerializeField] private DifficultySettings normalSettings;
+        [SerializeField] private DifficultySettings hardSettings;
+
         [SerializeField] private AudioClip startTapSe;
+        [SerializeField] private AudioClip startSeWithSave;   // 「スタート」を押した音（セーブがあるとき）
+        [SerializeField] private AudioClip startSeNoSave;     // 「スタート」を押した音（セーブがないとき。未設定なら通常のクリック音）
         [SerializeField] private AudioClip logoFadeSe;
         [SerializeField] private AudioClip logoMoveSe;
         [SerializeField] private AudioClip titleBGM;
@@ -93,10 +99,29 @@ namespace _Hourglass.Scripts.Title.Core
                 });
             });
                 // AddListener の中で async を使うことができる
-                startButton.onClick.AddListener(() => OnClickStart().Forget());
+                startButton.onClick.AddListener(() => OnClickStart(normalSettings).Forget());
+                if (hardStartButton != null)
+                    hardStartButton.onClick.AddListener(() => OnClickStart(hardSettings).Forget());
         }
-        private async UniTaskVoid OnClickStart()
+        private async UniTaskVoid OnClickStart(DifficultySettings settings)
         {
+            // 選択画面が開いている間は何もしない
+            if (TitleModeManager.Instance.IsNesting.Value) return;
+
+            // 難易度を決める（セーブの有無や記録は、この難易度のものを見る）
+            GameDifficulty.SetDifficulty(settings);
+
+            // セーブがあれば「つづきから / はじめから」を選んでもらう
+            if (GameConfig.HasRunSave)
+            {
+                AudioManager.Instance.PlaySe(startSeWithSave);
+                TitleModeManager.Instance.SetTitleNestedState(TitleNestedState.ResumeSelection);
+                return;
+            }
+
+            if (startSeNoSave != null) AudioManager.Instance.PlaySe(startSeNoSave);
+            else AudioManager.Instance.PlayButtonClickSe();
+            GameConfig.IsResumeRequested = false;
             await SceneTransitionManager.Instance.TransitionToAsync(SceneName.GameScene,true,3f,true,true);
         }
     }

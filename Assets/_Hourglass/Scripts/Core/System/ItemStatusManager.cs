@@ -80,6 +80,14 @@ namespace _Hourglass.Scripts.Core.System
             return basePoint * ScoreManager.Instance.ChangeScoreFactor;
         }
 
+        // セーブからの再開用。倍率を掛けずに所持数をそのまま戻す
+        public void RestoreStock(int coin, int removeObject, bool hasBomb)
+        {
+            _coinItemStock.Value = Mathf.Max(0, coin);
+            _removeObjectItemStock.Value = Mathf.Max(0, removeObject);
+            _hasBombItem.Value = hasBomb;
+        }
+
         public void AddCoinToBonusScore()
         {
             scoreBonusManager.TryChangeCoinScoreBonusCount(_coinItemStock.Value * 10);

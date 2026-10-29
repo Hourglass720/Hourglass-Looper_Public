@@ -783,6 +783,22 @@ MonoBehaviour:
     m_Localized: Continue
     m_Metadata:
       m_Items: []
+  - m_Id: 1808832106266624
+    m_Localized: Saved data found. Resume from where you left off?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1808832106266625
+    m_Localized: '*Choosing New Game will delete your saved data.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1808832106266626
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1808832106266627
+    m_Localized: New Game
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

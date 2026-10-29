@@ -333,6 +333,18 @@ namespace _Hourglass.Scripts.Gameplay.Player
             _lastX = transform.position.x;
         }
         
+        // セーブからの再開用。移動距離のカウントが跳ねないよう、基準のxも更新する
+        public void TeleportTo(Vector2 position)
+        {
+            transform.position = position;
+            if (_rb != null)
+            {
+                _rb.position = position;
+                _rb.linearVelocity = Vector2.zero;
+            }
+            _lastX = position.x;
+        }
+
         // 沼ブロックから呼び出されるメソッド
         public void NotifySwampContact()
         {

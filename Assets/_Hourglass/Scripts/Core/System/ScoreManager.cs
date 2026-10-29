@@ -63,6 +63,12 @@ namespace _Hourglass.Scripts.Core.System
             return true;
         }
         
+        // セーブからの再開用。倍率を掛けずに値をそのまま戻す
+        public void RestoreScore(int score)
+        {
+            _scoreCount.Value = Mathf.Max(0, score);
+        }
+
         // 「計算方法」そのものを担当するプライベート関数
         private int CalculateChangeAmount(int basePoint)
         {

@@ -39,8 +39,21 @@ namespace _Hourglass.Scripts.UI.HP
                     UpdateHealthGaugeAsync(value).Forget();
                 })
                 .AddTo(gameObject);
+
+            // セーブからの再開時は、満タンから減るアニメーションを出さず、保存した値にそのまま合わせる
+            healthManager.OnRestoredObservable
+                .Subscribe(SnapHealthGauge)
+                .AddTo(gameObject);
         }
-        
+
+        private void SnapHealthGauge(float value)
+        {
+            healthSlider.DOKill();
+            healthSlider.value = value;
+            healthValueText.text = value.ToString(CultureInfo.InvariantCulture);
+            _isAnimating.Value = false;
+        }
+
         async UniTask UpdateHealthGaugeAsync(float value)
         {
             _isAnimating.Value = true;

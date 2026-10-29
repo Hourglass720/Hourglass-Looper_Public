@@ -10,6 +10,8 @@ public class ButtonSESetting
     public Button targetButton;    // 対象のボタン
     public AudioClip clickSe; // クリック音
     public AudioClip hoverSe;    // ホバー音
+    // クリック音が未設定（None）のとき、デフォルトのクリック音を鳴らすか。false なら無音（コード側で鳴らすボタン用）
+    public bool playDefaultClickWhenEmpty = true;
 }
 
 public class GroupButtonSeManager : MonoBehaviour
@@ -30,7 +32,7 @@ public class GroupButtonSeManager : MonoBehaviour
                 {
                     AudioManager.Instance.PlaySe(setting.clickSe);
                 }
-                else
+                else if (setting.playDefaultClickWhenEmpty)
                 {
                     AudioManager.Instance.PlayButtonClickSe();
                 }

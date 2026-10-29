@@ -2,6 +2,7 @@ using _Hourglass.Scripts.Core.System;
 using _Hourglass.Scripts.Core.System.TimeScale;
 using _Hourglass.Scripts.Title.Core;
 using _Hourglass.Scripts.UI.Prefab.Nested;
+using _Hourglass.Scripts.Unility;
 using Cysharp.Threading.Tasks;
 using UniRx;
 using UnityEngine;
@@ -13,6 +14,8 @@ namespace _Hourglass.Scripts.Title.UI
         [SerializeField] private GameObject nestedFramePrefab;
         [SerializeField] private GameObject languageSelectionPrefab;
         [SerializeField] private GameObject volumeSelectionPrefab;
+        [SerializeField] private GameObject resumeSelectionPrefab;
+        private bool _isTransitioning;
         private GameObject _currentNestedFrame;
         private GameObject _currentNestedPanel;
 
@@ -68,6 +71,7 @@ namespace _Hourglass.Scripts.Title.UI
             {
                 TitleNestedState.LanguageSelection => languageSelectionPrefab,
                 TitleNestedState.VolumeSelection => volumeSelectionPrefab,
+                TitleNestedState.ResumeSelection => resumeSelectionPrefab,
                 _ => null
             };
 
@@ -83,6 +87,9 @@ namespace _Hourglass.Scripts.Title.UI
                         break;
                     case TitleNestedState.VolumeSelection:
                         BindVolumeEvents(instance.GetComponent<VolumeSelectionPanel>());
+                        break;
+                    case TitleNestedState.ResumeSelection:
+                        BindResumeEvents(instance.GetComponent<ResumeSelectionPanel>());
                         break;
                 }
             }
@@ -118,6 +125,25 @@ namespace _Hourglass.Scripts.Title.UI
             if(volume == null) return;
         }
         
+        private void BindResumeEvents(ResumeSelectionPanel resume)
+        {
+            if(resume == null) return;
+            resume.OnResumeRequested.Subscribe(_ => StartGame(true)).AddTo(resume);
+            resume.OnNewGameRequested.Subscribe(_ => StartGame(false)).AddTo(resume);
+        }
+
+        // 画面を閉じずに遷移する（閉じると「スタート」を押し直せて、二重に遷移してしまうため）
+        private void StartGame(bool resume)
+        {
+            if (_isTransitioning) return;
+            _isTransitioning = true;
+
+            GameConfig.IsResumeRequested = resume;
+            // 「はじめから」を選んだら、古いセーブは削除する
+            if (!resume) GameConfig.ClearRun();
+            SceneTransitionManager.Instance.TransitionToAsync(SceneName.GameScene, true, 3f, true, true).Forget();
+        }
+
         private void ClosePauseMenu()
         {
             TitleModeManager.Instance.ClosePause();

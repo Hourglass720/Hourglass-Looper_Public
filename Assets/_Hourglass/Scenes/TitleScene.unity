@@ -870,9 +870,9 @@ Camera:
   m_NormalizedViewPortRect:
     serializedVersion: 2
     x: 0
-    y: 0.19642857
+    y: 0.35427168
     width: 1
-    height: 0.60714287
+    height: 0.29145664
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -1694,20 +1694,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   buttonSettings:
   - targetButton: {fileID: 1842058526}
-    clickSe: {fileID: 8300000, guid: 977e14d55f842944f8a0b36228370853, type: 3}
+    clickSe: {fileID: 0}
     hoverSe: {fileID: 0}
+    playDefaultClickWhenEmpty: 0
   - targetButton: {fileID: 1740916316}
     clickSe: {fileID: 0}
     hoverSe: {fileID: 0}
+    playDefaultClickWhenEmpty: 1
   - targetButton: {fileID: 0}
     clickSe: {fileID: 0}
     hoverSe: {fileID: 0}
+    playDefaultClickWhenEmpty: 1
   - targetButton: {fileID: 1618261426}
     clickSe: {fileID: 0}
     hoverSe: {fileID: 0}
+    playDefaultClickWhenEmpty: 1
   - targetButton: {fileID: 0}
     clickSe: {fileID: 0}
     hoverSe: {fileID: 0}
+    playDefaultClickWhenEmpty: 1
 --- !u!1 &1092522860
 GameObject:
   m_ObjectHideFlags: 0
@@ -1743,7 +1748,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.000006435589, y: 0.000028038674}
+  m_AnchoredPosition: {x: -0.000006435589, y: 0.00007509499}
   m_SizeDelta: {x: 0, y: 215.09}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &1107163370
@@ -1925,6 +1930,7 @@ MonoBehaviour:
   nestedFramePrefab: {fileID: 4237031520713808019, guid: cd01b4cee9206eb4bab6631c82075a45, type: 3}
   languageSelectionPrefab: {fileID: 3464624188430745826, guid: 053ab99dd82d41e498473af1a27c86b6, type: 3}
   volumeSelectionPrefab: {fileID: 4887825961550416810, guid: 9da084229b3277f44800d8193bbd7390, type: 3}
+  resumeSelectionPrefab: {fileID: 1705559598085558109, guid: 2e075ad9161544449ab6093e04f12bfc, type: 3}
   inPauseCanvasGroup: {fileID: 1698642770}
 --- !u!1 &1141227863
 GameObject:
@@ -2211,7 +2217,12 @@ MonoBehaviour:
   subUIGroup: {fileID: 1077440326}
   logoRectTransform: {fileID: 643803258}
   startButton: {fileID: 1842058526}
+  hardStartButton: {fileID: 0}
+  normalSettings: {fileID: 0}
+  hardSettings: {fileID: 0}
   startTapSe: {fileID: 8300000, guid: 977e14d55f842944f8a0b36228370853, type: 3}
+  startSeWithSave: {fileID: 8300000, guid: 977e14d55f842944f8a0b36228370853, type: 3}
+  startSeNoSave: {fileID: 8300000, guid: 977e14d55f842944f8a0b36228370853, type: 3}
   logoFadeSe: {fileID: 8300000, guid: 49c9fa580fed70e4b9fc802237fe96f1, type: 3}
   logoMoveSe: {fileID: 0}
   titleBGM: {fileID: 8300000, guid: 44ca46e2303d8df448e036abd54e4ba4, type: 3}

@@ -14,6 +14,16 @@ namespace _Hourglass.Scripts.Core.System.Audio
            {
                OnLapChanged(value);
            }).AddTo(this);
+
+           // 再開では Playing の前（BGM がまだ鳴っていない間）に Lap が復元される。
+           // そのとき段階だけ進んで曲が切り替わらないので、BGM が鳴り始めた時点で合わせ直す
+           GameFlowManager.Instance.CurrentState
+               .Where(state => state == GameFlowManager.GameState.Playing)
+               .Subscribe(_ =>
+               {
+                   currentStep = 0;
+                   OnLapChanged(LapManager.Instance.LapCountProperty.Value);
+               }).AddTo(this);
         }
         
         public void OnLapChanged(int totalLaps)
