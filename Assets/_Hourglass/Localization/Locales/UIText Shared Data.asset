@@ -23,6 +23,22 @@ MonoBehaviour:
     m_Key: title_start
     m_Metadata:
       m_Items: []
+  - m_Id: 4323382282092544
+    m_Key: title_start_normal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4323382437281792
+    m_Key: title_start_hard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4323382437281793
+    m_Key: difficulty_normal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4323382437281794
+    m_Key: difficulty_hard
+    m_Metadata:
+      m_Items: []
   - m_Id: 8562381930497
     m_Key: title_settings
     m_Metadata:

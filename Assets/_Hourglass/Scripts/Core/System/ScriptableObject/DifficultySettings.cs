@@ -10,7 +10,7 @@ namespace _Hourglass.Scripts.Core.System
 
     // 難易度ごとの調整値。Normal / Hard それぞれ別のアセットを作って、インスペクターで調整する
     // 既定値は従来のノーマルと同じ（アセット未設定でも今までどおり動く）
-    [CreateAssetMenu(fileName = "DifficultySettings", menuName = "Hourglass/Difficulty Settings")]
+    [CreateAssetMenu(fileName = "DifficultySettings", menuName = "Scriptable Objects/DifficultySettings")]
     // 同じフォルダの SpawnObjectData などと同様に、名前空間 ...Core.System.ScriptableObject と衝突しないよう UnityEngine. を付ける
     public class DifficultySettings : UnityEngine.ScriptableObject
     {
