@@ -130,8 +130,18 @@ namespace _Hourglass.Scripts.UI
             home.OnRetryRequested.Subscribe(_ => PauseManager.Instance.SetNestedState(NestedState.RetrySelection)).AddTo(home);
             home.OnQuitRequested.Subscribe( _ => PauseManager.Instance.SetNestedState(NestedState.RetireSelection)).AddTo(home);
             home.OnTutorialRequested.Subscribe(_ => PauseManager.Instance.SetNestedState(NestedState.TutorialSelection)).AddTo(home);
+
+            // 「セーブして終了」だけを、状態に合わせて押せる/押せないにする（ポーズボタン自体は触らない）
+            Observable.CombineLatest(
+                    GameFlowManager.Instance.CurrentState,
+                    EventManager.Instance.EventStatus,
+                    EventManager.Instance.IsPreparingEvent,
+                    (_, __, ___) => RunSaveBuilder.CanSave())
+                .Subscribe(canSave => home.SetSaveQuitInteractable(canSave))
+                .AddTo(home);
+            home.OnSaveQuitRequested.Subscribe(_ => PauseManager.Instance.SetNestedState(NestedState.SaveQuitSelection)).AddTo(home);
         }
-        
+
         private void BindSettingsEvents(SettingsPanel settings)
         {
             settings.OnDisplayLayoutRequested.Subscribe(_ => PauseManager.Instance.ClosePause()).AddTo(settings);

@@ -771,6 +771,18 @@ MonoBehaviour:
     m_Localized: Loading...
     m_Metadata:
       m_Items: []
+  - m_Id: 1481801862676480
+    m_Localized: Save & Quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1795702261219328
+    m_Localized: Save and quit?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1795702370271232
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

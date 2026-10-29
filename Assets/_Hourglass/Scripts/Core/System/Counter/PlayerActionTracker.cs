@@ -1,9 +1,11 @@
+using System.Collections.Generic;
+using _Hourglass.Scripts.Unility;
 using UniRx;
 using UnityEngine;
 
 namespace _Hourglass.Scripts.Core.System.Counter
 {
-    public class PlayerActionTracker : MonoBehaviour
+    public class PlayerActionTracker : MonoBehaviour, ISaveCounter
     {
         public static  PlayerActionTracker Instance { get; private set; }
         
@@ -84,8 +86,21 @@ namespace _Hourglass.Scripts.Core.System.Counter
         
         struct Count
         {
-            
+
         }
+
+        private Dictionary<string, ReactiveProperty<int>> _saveFields;
+        private Dictionary<string, ReactiveProperty<int>> SaveFields => _saveFields ??= new Dictionary<string, ReactiveProperty<int>>
+        {
+            { "Jump", _playerJumpCount },
+            { "Run", _playerRunCount },
+            { "NormalPunch", _playerNormalPunchCount },
+            { "UpPunch", _playerUpPunchCount },
+            { "LowPunch", _playerLowPunchCount },
+        };
+
+        public void Export(List<IntEntry> list) => SaveCounterUtil.Export("Action.", SaveFields, list);
+        public void Import(string key, int value) => SaveCounterUtil.Import("Action.", SaveFields, key, value);
 
         // Update is called once per frame
         void Update()

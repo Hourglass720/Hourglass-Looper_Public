@@ -1,11 +1,12 @@
 using System.Collections.Generic;
 using _Hourglass.Scripts.Core.System.ScriptableObject;
+using _Hourglass.Scripts.Unility;
 using UniRx;
 using UnityEngine;
 
 namespace _Hourglass.Scripts.Core.System.Counter
 {
-    public class PlayerDamageCount : MonoBehaviour
+    public class PlayerDamageCount : MonoBehaviour, ISaveCounter
     {
         public static PlayerDamageCount Instance { get; private set; }
         //Subjects
@@ -87,6 +88,28 @@ namespace _Hourglass.Scripts.Core.System.Counter
             // ここに、数が増えたときに必要なロジックを集約する
             
             // (例: UIマネージャーにイベントで通知するロジックなどをここに書く)
+        }
+
+        private Dictionary<string, ReactiveProperty<int>> _saveFields;
+        private Dictionary<string, ReactiveProperty<int>> SaveFields => _saveFields ??= new Dictionary<string, ReactiveProperty<int>>
+        {
+            { "Walking", _walkingEnemyDamageCount },
+            { "Flying", _flyingEnemyDamageCount },
+            { "Stampable", _stampableEnemyDamageCount },
+            { "DamageBlock", _damageBlockDamageCount },
+            { "Hourglass", _hourglassDamageCount },
+        };
+
+        public void Export(List<IntEntry> list)
+        {
+            SaveCounterUtil.Export("Damage.", SaveFields, list);
+            SaveCounterUtil.ExportDict("DamageDict.", DamageDict, list);
+        }
+
+        public void Import(string key, int value)
+        {
+            SaveCounterUtil.Import("Damage.", SaveFields, key, value);
+            SaveCounterUtil.ImportDict("DamageDict.", DamageDict, key, value);
         }
 
         // Update is called once per frame

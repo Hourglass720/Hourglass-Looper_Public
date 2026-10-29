@@ -1,9 +1,11 @@
+using System.Collections.Generic;
+using _Hourglass.Scripts.Unility;
 using UniRx;
 using UnityEngine;
 
 namespace _Hourglass.Scripts.Core.System.Counter
 {
-    public class ItemDropCountManager : MonoBehaviour
+    public class ItemDropCountManager : MonoBehaviour, ISaveCounter
     {
         public static ItemDropCountManager Instance { get; private set; }
         //Subjects
@@ -135,6 +137,24 @@ namespace _Hourglass.Scripts.Core.System.Counter
 
             // (例: UIマネージャーにイベントで通知するロジックなどをここに書く)
         }
+
+        private Dictionary<string, ReactiveProperty<int>> _saveFields;
+        private Dictionary<string, ReactiveProperty<int>> SaveFields => _saveFields ??= new Dictionary<string, ReactiveProperty<int>>
+        {
+            { "NormalCoin", _normalCoinItemDropCount },
+            { "ManyCoin", _manyCoinItemDropCount },
+            { "AbundantCoin", _abundantCoinItemDropCount },
+            { "RemoveObject", _removeObjectItemDropCount },
+            { "Time", _timeItemDropCount },
+            { "Health", _healthItemDropCount },
+            { "PowerUp", _powerUpItemDropCount },
+            { "SpeedUp", _speedUpItemDropCount },
+            { "ScoreBonus", _scoreBonusItemDropCount },
+            { "Bomb", _bombItemDropCount },
+        };
+
+        public void Export(List<IntEntry> list) => SaveCounterUtil.Export("Drop.", SaveFields, list);
+        public void Import(string key, int value) => SaveCounterUtil.Import("Drop.", SaveFields, key, value);
 
         // Update is called once per frame
         void Update()

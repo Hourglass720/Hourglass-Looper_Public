@@ -15,6 +15,7 @@ namespace _Hourglass.Scripts.UI
         [SerializeField] private GameObject retrySelectionPrefab;
         [SerializeField] private GameObject retireSelectionPrefab;
         [SerializeField] private GameObject tutorialSelectionPrefab;
+        [SerializeField] private GameObject saveQuitSelectionPrefab;
         private GameObject _currentNestedFrame;
         private GameObject _currentNestedPanel;
 
@@ -73,6 +74,7 @@ namespace _Hourglass.Scripts.UI
                 NestedState.RetrySelection => retrySelectionPrefab,
                 NestedState.RetireSelection => retireSelectionPrefab,
                 NestedState.TutorialSelection => tutorialSelectionPrefab,
+                NestedState.SaveQuitSelection => saveQuitSelectionPrefab,
                 _ => null
             };
 
@@ -97,6 +99,9 @@ namespace _Hourglass.Scripts.UI
                         break;
                     case NestedState.TutorialSelection:
                         BindTutorialEvents(instance.GetComponent<TutorialSelectionPanel>());
+                        break;
+                    case NestedState.SaveQuitSelection:
+                        BindSaveQuitEvents(instance.GetComponent<SaveQuitSelectionPanel>());
                         break;
                 }
             }
@@ -159,6 +164,22 @@ namespace _Hourglass.Scripts.UI
         private void BindTutorialEvents(TutorialSelectionPanel  tutorial)
         {
             if(tutorial == null) return;
+        }
+
+        private void BindSaveQuitEvents(SaveQuitSelectionPanel saveQuit)
+        {
+            if(saveQuit == null) return;
+            saveQuit.OnYesRequested.Subscribe(_ =>
+            {
+                // 準備中などでセーブできなかった場合は、タイトルへ戻らず確認画面を閉じる
+                if (!RunSaveBuilder.TrySaveCurrentRun())
+                {
+                    PauseManager.Instance.CloseNested();
+                    return;
+                }
+                SceneTransitionManager.Instance.TransitionToAsync(SceneName.TitleScene, true, 3.0f, true, true).Forget();
+            }).AddTo(saveQuit);
+            saveQuit.OnNoRequested.Subscribe(_ => PauseManager.Instance.CloseNested()).AddTo(saveQuit);
         }
 
         private void ClosePauseMenu()
