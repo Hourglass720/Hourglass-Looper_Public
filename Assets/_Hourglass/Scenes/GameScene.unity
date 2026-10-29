@@ -6002,6 +6002,7 @@ MonoBehaviour:
   retrySelectionPrefab: {fileID: 3595783305815681108, guid: 670f7762eb91410498c9a3ec56a1f790, type: 3}
   retireSelectionPrefab: {fileID: 1705559598085558109, guid: c598fee2684f13e44ace7ebccba40e44, type: 3}
   tutorialSelectionPrefab: {fileID: 7141036364619980030, guid: ef02fec3ca2646a4f9bd8007e4d22255, type: 3}
+  saveQuitSelectionPrefab: {fileID: 1705559598085558109, guid: 9dfcb0775fd42d2409c9770726dd453d, type: 3}
   inPauseCanvasGroup: {fileID: 1765815742}
 --- !u!1 &755217009
 GameObject:
@@ -6134,9 +6135,9 @@ Camera:
   m_NormalizedViewPortRect:
     serializedVersion: 2
     x: 0
-    y: 0.4314975
+    y: 0.444875
     width: 1
-    height: 0.13700496
+    height: 0.110249996
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60

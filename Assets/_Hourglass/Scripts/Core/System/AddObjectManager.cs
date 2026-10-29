@@ -34,6 +34,9 @@ namespace _Hourglass.Scripts.Core.System
         void Awake()
         {
             Instance = this;
+            // 難易度ごとの初期の追加数（セーブからの再開では RestoreCounts が上書きする）
+            _currentMinCount = GameDifficulty.Settings.initialMinCount;
+            _currentMaxCount = GameDifficulty.Settings.initialMaxCount;
         }
 
         // Update is called once per frame
@@ -60,10 +63,20 @@ namespace _Hourglass.Scripts.Core.System
             return true;
         }
 
+        // セーブからの再開用。次のLapで生成する数と、その増え方の範囲を戻す
+        public void RestoreCounts(float minCount, float maxCount, int nextObjectCount, int nextItemCount)
+        {
+            _currentMinCount = minCount;
+            _currentMaxCount = maxCount;
+            _addObjectCountCount.Value = nextObjectCount;
+            _addItemCount.Value = nextItemCount;
+        }
+
         private void IncreaseAddObjRange()
         {
-            _currentMinCount += minCountIncrement;
-            _currentMaxCount += maxCountIncrement;
+            float multiplier = GameDifficulty.Settings.countIncrementMultiplier;
+            _currentMinCount += minCountIncrement * multiplier;
+            _currentMaxCount += maxCountIncrement * multiplier;
         }
 
         public void CalculateAddObjectCount()

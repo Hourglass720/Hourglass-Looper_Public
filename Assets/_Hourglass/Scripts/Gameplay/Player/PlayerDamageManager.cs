@@ -75,8 +75,10 @@ namespace _Hourglass.Scripts.Gameplay.Player
         {
             if (_isInvincible) return; // 無敵中なら何もしない
             
-            _hpDamage = hpDamage;
-            _healthReduction = healthReduction;
+            // 難易度ごとのダメージ倍率
+            var settings = GameDifficulty.Settings;
+            _hpDamage = Mathf.RoundToInt(hpDamage * settings.hpDamageMultiplier);
+            _healthReduction = Mathf.RoundToInt(healthReduction * settings.healthDamageMultiplier);
             _coinPenalty = coinPenalty;
             
             hpManager.TryChangeHpCount(-_hpDamage);
@@ -86,7 +88,7 @@ namespace _Hourglass.Scripts.Gameplay.Player
             PlayerEnemyCollisionCount.Instance.CollisionDict.TryAdd(objName,0);
             PlayerDamageCount.Instance.DamageDict.TryAdd(objName, 0);
             PlayerEnemyCollisionCount.Instance.CollisionDict[objName] += 1;
-            PlayerDamageCount.Instance.DamageDict[objName] += healthReduction;
+            PlayerDamageCount.Instance.DamageDict[objName] += _healthReduction;
             AudioManager.Instance.PlaySe(damageSe);
             // 無敵モード開始
             StartCoroutine(InvincibilityRoutine());

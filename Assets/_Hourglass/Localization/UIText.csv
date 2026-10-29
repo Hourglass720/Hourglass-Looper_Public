@@ -23,6 +23,10 @@ confirm_view_result,リザルト画面を表示しますか？,View results?
 confirm_tutorial,チュートリアルに進みますか？,Go to tutorial?
 confirm_save_quit,セーブして終了しますか？,Save and quit?
 save_quit_continue,続ける,Continue
+resume_found,セーブデータがあります。続きから再開しますか,Saved data found. Resume from where you left off?
+resume_new_game_note,※始めからを押した場合、セーブデータはなくなります,*Choosing New Game will delete your saved data.
+resume_continue,続きから,Continue
+resume_new_game,始めから,New Game
 game_score,スコア,Score
 game_next,ネクスト,Next
 game_hp,HP:,HP:

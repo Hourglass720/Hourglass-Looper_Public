@@ -17,6 +17,7 @@ namespace _Hourglass.Scripts.Title.Core
         TutorialSelection,
         RetrySelection,
         RetireSelection,
+        ResumeSelection,
     }
     public class TitleModeManager : MonoBehaviour
     {

@@ -28,6 +28,15 @@ namespace _Hourglass.Scripts.UI.Arrow
                 leftArrow.HideAndCancel();
                 rightArrow.HideAndCancel();
             }).AddTo(this);
+
+            // セーブからの復元では、旗の数が戻った時点で回転が始まってしまう。
+            // 復元が終わった通知で回転を止め、止まった向きの矢印だけを表示する
+            eventManager.OnResumedObservable.Subscribe(_ =>
+            {
+                if (flagManager.FlagItemStockProperty.Value != flagManager.FlagMax) return;
+                leftArrow.ShowStatic(eventManager.IsEvenModeProperty.Value);
+                rightArrow.ShowStatic(eventManager.IsEvenModeProperty.Value);
+            }).AddTo(this);
         }
 
         // Update is called once per frame

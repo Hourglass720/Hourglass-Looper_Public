@@ -20,10 +20,16 @@ namespace _Hourglass.Scripts.Gameplay
 
         // 必要に応じて自分の座標を返すプロパティ
         public Vector2Int MyGridPos => _myGridPos;
-        
+
+        // セーブデータから復元して置いたオブジェクトなら true（Start の前に設定する）
+        // true のとき、生成時の演出（煙とSE）を出さない。破壊時の煙（DestroySelf / ExecuteGridDestructionProcess）には影響しない
+        public bool IsRestoredFromSave { get; set; }
+
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         protected virtual void Start()
         {
+            if (IsRestoredFromSave) return;
+
             if (smokePrefab != null)
             {
                 Instantiate(smokePrefab,transform.position, Quaternion.identity);

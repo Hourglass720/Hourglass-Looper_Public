@@ -12,6 +12,8 @@ namespace _Hourglass.Scripts.Gameplay
 {
     public class ObjectSpawner : MonoBehaviour
     {
+        public static ObjectSpawner Instance { get; private set; }
+
         [SerializeField] private GameFlowManager gameFlowManager;
         [SerializeField] private EventManager eventManager;
         [SerializeField] private ObjectGridManager objectGridManager;
@@ -31,6 +33,7 @@ namespace _Hourglass.Scripts.Gameplay
 
         void Awake()
         {
+            Instance = this;
             _objectSpawnCandidates.Clear();
             // 各カテゴリのリストを順番に合体させていく
             _objectSpawnCandidates.AddRange(blockDataTable.spawnObjectDataList);
@@ -147,7 +150,28 @@ namespace _Hourglass.Scripts.Gameplay
             }
         }
         
-        private  void PlaceObjectAtAsync(int x, int y)
+        // セーブデータの名前から、生成に使うデータを探す
+        public SpawnObjectData FindDataByName(string objectName)
+        {
+            if (flagData != null && flagData.objectName == objectName) return flagData;
+            foreach (var table in new[] { blockDataTable, enemyDataTable, itemDataTable })
+            {
+                foreach (var data in table.spawnObjectDataList)
+                {
+                    if (data.objectName == objectName) return data;
+                }
+            }
+            return null;
+        }
+
+        // セーブからの再開用。予約を挟まず、指定のマスにそのまま生成する
+        public void RestoreObject(int x, int y, SpawnObjectData data)
+        {
+            objectGridManager.ReserveObject(x, y, data);
+            PlaceObjectAtAsync(x, y, true);
+        }
+
+        private  void PlaceObjectAtAsync(int x, int y, bool fromSave = false)
         {
             SpawnObjectData spawnData = objectGridManager.Grid[x, y].objectData;
             // ワールド座標の「中心」を計算
@@ -158,6 +182,7 @@ namespace _Hourglass.Scripts.Gameplay
             // 4. 安全にコンポーネントを取得して設定
             if (spawnObj.TryGetComponent<SpawnedObjectBase>(out var spawnedBase))
             {
+                spawnedBase.IsRestoredFromSave = fromSave;
                 spawnedBase.objectName = spawnData.objectName;
                 spawnedBase.SetGridPosition(new Vector2Int(x, y));
                 spawnedBase.GetSpawnedObjectCount();

@@ -51,7 +51,10 @@ namespace _Hourglass.Scripts.Core.System.HP
                 Destroy(gameObject);
             }
 
-            _currentDpsRate.Value = initialDpsRate;
+            // 難易度ごとの最大値（インスペクターの hpMax は、ここで上書きされる）
+            hpMax = GameDifficulty.Settings.hpMax;
+            _hpCount.Value = hpMax;
+            _currentDpsRate.Value = initialDpsRate * GameDifficulty.Settings.dpsRateMultiplier;
             eventManager.OnGamePreparingObservable.Subscribe(_ =>
             {
                 StopHpMethod();
@@ -96,7 +99,7 @@ namespace _Hourglass.Scripts.Core.System.HP
         {
             if (amount <= 0) return; // マイナスやゼロの値を無効化するロジックを内部に持つ
 
-            _currentDpsRate.Value += amount;
+            _currentDpsRate.Value += amount * GameDifficulty.Settings.dpsRateMultiplier;
 
             // ここに、キル数が増えたときに必要なロジックを集約する
         }
@@ -154,6 +157,13 @@ namespace _Hourglass.Scripts.Core.System.HP
         {
             _hpCount.Value = HpMax;
             DecreaseHpMethod();
+        }
+
+        // セーブからの再開用。値だけを戻す（砂時計の見た目も合う）。減り始めるのは DecreaseHpMethod を呼んでから
+        public void RestoreHp(float hp, float dpsRate)
+        {
+            _currentDpsRate.Value = dpsRate;
+            _hpCount.Value = Mathf.Clamp(hp, 0, hpMax);
         }
     }
 }

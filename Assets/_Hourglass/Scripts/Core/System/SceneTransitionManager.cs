@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using _Hourglass.Scripts.Core.System.Audio;
+using _Hourglass.Scripts.Unility;
 using Cysharp.Threading.Tasks;
 using DG.Tweening;
 using UniRx;
@@ -80,6 +81,14 @@ namespace _Hourglass.Scripts.Core.System
             
             await SceneManager.LoadSceneAsync(nextScene.ToString(), LoadSceneMode.Single).ToUniTask();
 
+            // 「つづきから」のときは、画面を明けるより前にセーブデータを復元しておく
+            if (nextScene == SceneName.GameScene && GameConfig.IsResumeRequested)
+            {
+                await UniTask.NextFrame();   // 読み込んだシーンの Start が走るのを待つ
+                if (EventManager.Instance != null) EventManager.Instance.PrepareResumeFromSave();
+                await UniTask.NextFrame();   // 復元で生成したオブジェクトの Start が走るのを待つ
+            }
+
             if(useFadeOut) await fadePanelCanvasGroup.DOFade(0f, 0.5f);
 
             fadePanelCanvasGroup.alpha = 0f;
@@ -87,7 +96,7 @@ namespace _Hourglass.Scripts.Core.System
 
             _currentScene.Value = nextScene;
         }
-        
+
         public async UniTask TransitionWithLoadingAsync(SceneName nextScene,float extraWaitTime,bool useFadeIn,bool useFadeOut)
         {
             fadePanelCanvasGroup.alpha = 0f;

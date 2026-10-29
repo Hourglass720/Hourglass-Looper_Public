@@ -25,6 +25,7 @@ namespace _Hourglass.Scripts.Core.System
         private readonly ReactiveProperty<bool> _isEvenMode = new ReactiveProperty<bool>(true);
         private readonly Subject<Unit> _onGameEvent = new Subject<Unit>();
         private readonly Subject<Unit> _onGameSetUp = new Subject<Unit>();
+        private readonly Subject<Unit> _onResumed = new Subject<Unit>();
         private readonly ReactiveProperty<bool> _isPreparingEvent = new ReactiveProperty<bool>(false);
         private readonly ReactiveProperty<EventState> _eventStatus = new ReactiveProperty<EventState>(EventState.Playing);
         private readonly ReactiveProperty<bool> _isEventPaused  = new ReactiveProperty<bool>(false);
@@ -35,6 +36,8 @@ namespace _Hourglass.Scripts.Core.System
         public IObservable<Unit> OnGameEventObservable => _onGameEvent;
         public IReadOnlyReactiveProperty<bool> IsEvenModeProperty => _isEvenMode;
         public IObservable<Unit> OnGameSetUpObservable => _onGameSetUp;
+        // セーブからの復元が終わった（SetUp を経由しない再開で、見た目を整えるために使う）
+        public IObservable<Unit> OnResumedObservable => _onResumed;
         public IReadOnlyReactiveProperty<bool> IsPreparingEvent => _isPreparingEvent;
         public IReadOnlyReactiveProperty<EventState> EventStatus => _eventStatus;
         public IReadOnlyReactiveProperty<bool> IsEventPaused => _isEventPaused;
@@ -75,14 +78,25 @@ namespace _Hourglass.Scripts.Core.System
 
         void Start()
         {
+            // 「つづきから」のときは、開始演出（3,2,1）の前に盤面と数値を復元しておく
+            gameFlowManager.CurrentState.Where(value => value == GameFlowManager.GameState.StartUp)
+                .Subscribe(_ => PrepareResumeFromSave())
+                .AddTo(this);
+
             gameFlowManager.CurrentState.Where(value => value == GameFlowManager.GameState.Playing).Subscribe(_ =>
             {
                 Debug.Log("GameFlowManager.GameState.Playing");
+                // 復元済みなら、通常の開始（盤面の予約と生成、HPの満タン化）は行わず、HPの減少だけ再開する
+                if (_resumeData != null)
+                {
+                    FinishResume();
+                    return;
+                }
                 _onGameSetUp.OnNext(Unit.Default);
                 _onGameEvent.OnNext(Unit.Default);
             })
             .AddTo(this);
-            
+
             // 1. ゲーム準備（ラップ更新など）のストリーム
             _onGamePreparing
                 .Where(_ => GameFlowManager.Instance.CurrentState.Value == GameFlowManager.GameState.Playing) // ★Playing中のみ通過
@@ -121,10 +135,48 @@ namespace _Hourglass.Scripts.Core.System
                 .AddTo(this);
         }
 
+        // 再開で復元したセーブ。Playing になって HP の減少を再開するまで持っておく
+        private SaveData _resumeData;
+
+        // 3,2,1 の前に、盤面と数値を復元する。HP の減少は Playing まで始めない
+        // 「つづきから」のときは、ロード画面を明ける前に SceneTransitionManager から呼ばれる
+        // （StartUp でも呼ばれるが、再開フラグは使い切っているので 2 回目は何もしない）
+        public void PrepareResumeFromSave()
+        {
+            if (!GameConfig.IsResumeRequested) return;
+            GameConfig.IsResumeRequested = false;
+
+            var data = GameConfig.LoadRun();
+            if (data == null) return;
+
+            // 偶数奇数は準備ストリームの中で Lap から決まる値。再開では通らないので自分で入れる
+            _isEvenMode.Value = data.lap % 2 == 0;
+            RunSaveRestorer.Apply(data);
+
+            // 3,2,1 の間に敵が動いたり、当たり判定が働いたりしないよう止めておく
+            _isEventPaused.Value = true;
+            _resumeData = data;
+
+            // 通常は SetUp で整える見た目（イベントボタンの色など）を、再開用に整えてもらう
+            _onResumed.OnNext(Unit.Default);
+        }
+
+        // Playing になった瞬間。HP を保存した値から減らし始め、敵などを動かす
+        private void FinishResume()
+        {
+            RunSaveRestorer.ImportCounters(_resumeData);
+            HpManager.Instance.DecreaseHpMethod();
+            _isEventPaused.Value = false;
+            _resumeData = null;
+
+            // 遊び始められた時点でセーブを消す（演出中に閉じた場合はセーブを残す）
+            GameConfig.ClearRun();
+        }
+
         // Update is called once per frame
         void Update()
         {
-            
+
         }
         
         private bool _isProcessing = false;
@@ -141,6 +193,15 @@ namespace _Hourglass.Scripts.Core.System
             _eventStatus.Value = EventState.Damaging;
             if (flagManager.FlagItemStockProperty.Value != flagManager.FlagMax)
             {
+                // ハードモードは、時間に間に合わなかったらその場でゲームオーバー（ResultManager がハート0を検知する）
+                if (GameDifficulty.Settings.instantDeathOnTimeout)
+                {
+                    int remainingHealth = Mathf.CeilToInt(healthManager.HealthCountProperty.Value);
+                    healthManager.TryChangeHealthCount(-healthManager.HealthMax);
+                    PlayerDamageCount.Instance.AddHourglassDamageCount(remainingHealth);
+                    AudioManager.Instance.PlayDamageHealthSe();
+                    return;
+                }
                 healthManager.TryChangeHealthCount(-_penaltyHealthDamage);
                 PlayerDamageCount.Instance.AddHourglassDamageCount(_penaltyHealthDamage);
                 AudioManager.Instance.PlayDamageHealthSe();
