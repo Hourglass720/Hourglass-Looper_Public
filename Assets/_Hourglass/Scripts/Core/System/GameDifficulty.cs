@@ -27,6 +27,9 @@ namespace _Hourglass.Scripts.Core.System
         public static void SetDifficulty(DifficultySettings settings) => CurrentSettings = settings;
 
         // 保存キーの後ろに付ける文字。ノーマルは付けない（既存の記録とセーブを引き継ぐ）。ハードだけ別枠にする
-        public static string SaveKeySuffix => Current == Difficulty.Normal ? "" : $"_{Current}";
+        public static string SaveKeySuffix => SaveKeySuffixFor(Current);
+
+        // 難易度を指定して、保存キーの後ろに付ける文字を返す（まだ選んでいない難易度の記録を読むときに使う）
+        public static string SaveKeySuffixFor(Difficulty difficulty) => difficulty == Difficulty.Normal ? "" : $"_{difficulty}";
     }
 }

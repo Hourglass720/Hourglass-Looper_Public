@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Serialization;
 
 namespace _Hourglass.Scripts.Core.System
 {
@@ -9,7 +10,7 @@ namespace _Hourglass.Scripts.Core.System
     }
 
     // 難易度ごとの調整値。Normal / Hard それぞれ別のアセットを作って、インスペクターで調整する
-    // 既定値は従来のノーマルと同じ（アセット未設定でも今までどおり動く）
+    // 既定値は従来のノーマルと同じ
     [CreateAssetMenu(fileName = "DifficultySettings", menuName = "Scriptable Objects/DifficultySettings")]
     // 同じフォルダの SpawnObjectData などと同様に、名前空間 ...Core.System.ScriptableObject と衝突しないよう UnityEngine. を付ける
     public class DifficultySettings : UnityEngine.ScriptableObject
@@ -33,19 +34,24 @@ namespace _Hourglass.Scripts.Core.System
         [Header("■ 砂時計（Hp / 時間切れ）")]
         [Tooltip("砂時計の最大値。Lapの開始ごとにこの値で満タンになる")]
         public float hpMax = 4000f;
-        [Tooltip("砂時計が減る速さ（初期値と、Lapごとの加速）の倍率")]
-        public float dpsRateMultiplier = 1f;
-        [Tooltip("時間切れになったら、その場でゲームオーバーにする（旗を全部取っているときは除く）")]
-        public bool instantDeathOnTimeout = false;
+        [Tooltip("ゲーム開始時の、砂時計が減る速さ（1秒あたり）。最初のLapの制限時間 ≒ 砂時計の最大値 ÷ この値")]
+        public float initialDpsRate = 100f;
+        [Tooltip("Lapが進むごとに、砂時計が減る速さに足される量（1秒あたり）")]
+        public float dpsRateIncreasePerLap = 1f;
+        [Tooltip("砂時計が0になった（時間切れ）とき、ハートが減る量（旗を全部取っているときは除く）。ハートの最大値以上にすると、1回の時間切れでゲームオーバーになる")]
+        public float timeoutHealthPenalty = 400f;
 
         // ─────────────────────────────
-        // ダメージ（敵・トゲに当たったとき）
+        // 敵・ダメージブロックのダメージ（敵やトゲに当たったとき）
+        // 敵ごとのダメージ（Enemy / SpikeBlock の healthReduction・hpDamage）に、この倍率を掛ける
         // ─────────────────────────────
-        [Header("■ ダメージ倍率")]
-        [Tooltip("ハートが減る量の倍率")]
-        public float healthDamageMultiplier = 1f;
-        [Tooltip("砂時計が減る量の倍率")]
-        public float hpDamageMultiplier = 1f;
+        [Header("■ 敵のダメージ（敵・トゲ・溶岩に当たったとき）")]
+        [Tooltip("敵・トゲ・溶岩に当たったときに、ハートが減る量の倍率（敵ごとの値に掛ける）")]
+        [FormerlySerializedAs("healthDamageMultiplier")]
+        public float enemyHealthDamageMultiplier = 1f;
+        [Tooltip("敵・トゲ・溶岩に当たったときに、砂時計が減る量の倍率（敵ごとの hpDamage に掛ける。今は全員 0 なので変えても効果なし）")]
+        [FormerlySerializedAs("hpDamageMultiplier")]
+        public float enemyHpDamageMultiplier = 1f;
 
         // ─────────────────────────────
         // 追加されるオブジェクト数（Lapごとに増える）

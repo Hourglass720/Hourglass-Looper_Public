@@ -53,8 +53,8 @@ namespace _Hourglass.Scripts.Core.System
         [SerializeField] private UIScoreBonusDisplay uiScoreBonusDisplay;
         [SerializeField] private SandClock sandClock;
 
-        private int _penaltyHealthDamage = 400;
-        public int PenaltyHealthDamage => _penaltyHealthDamage;
+        // 時間切れでハートが減る量（ハートのゲージの予告表示にも使う）。値は難易度の設定から
+        public int PenaltyHealthDamage => Mathf.RoundToInt(GameDifficulty.Settings.timeoutHealthPenalty);
         private int _penaltyDamageOnAllFlagsCaptured = 0;
         public int PenaltyDamageOnAllFlagsCaptured => _penaltyDamageOnAllFlagsCaptured;
         private int _lapCount;
@@ -193,17 +193,9 @@ namespace _Hourglass.Scripts.Core.System
             _eventStatus.Value = EventState.Damaging;
             if (flagManager.FlagItemStockProperty.Value != flagManager.FlagMax)
             {
-                // ハードモードは、時間に間に合わなかったらその場でゲームオーバー（ResultManager がハート0を検知する）
-                if (GameDifficulty.Settings.instantDeathOnTimeout)
-                {
-                    int remainingHealth = Mathf.CeilToInt(healthManager.HealthCountProperty.Value);
-                    healthManager.TryChangeHealthCount(-healthManager.HealthMax);
-                    PlayerDamageCount.Instance.AddHourglassDamageCount(remainingHealth);
-                    AudioManager.Instance.PlayDamageHealthSe();
-                    return;
-                }
-                healthManager.TryChangeHealthCount(-_penaltyHealthDamage);
-                PlayerDamageCount.Instance.AddHourglassDamageCount(_penaltyHealthDamage);
+                // ペナルティがハートの最大値以上なら、ここでハートが0になり、ResultManager がゲームオーバーにする
+                healthManager.TryChangeHealthCount(-PenaltyHealthDamage);
+                PlayerDamageCount.Instance.AddHourglassDamageCount(PenaltyHealthDamage);
                 AudioManager.Instance.PlayDamageHealthSe();
             }
             else

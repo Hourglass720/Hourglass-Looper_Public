@@ -1,4 +1,7 @@
+using System;
 using Cysharp.Threading.Tasks;
+using UniRx;
+using UnityEngine.Localization;
 using UnityEngine.Localization.Settings;
 
 namespace _Hourglass.Scripts.Core.System
@@ -24,6 +27,19 @@ namespace _Hourglass.Scripts.Core.System
         public static string GetText(string key, params object[] args)
         {
             return LocalizationSettings.StringDatabase.GetLocalizedString(TableName, key, args);
+        }
+
+        // 言語が切り替わったことを知らせる（引数は新しく選ばれた言語）
+        // Unity Localization のイベントを UniRx に変えて公開する。購読する側は、TakeUntilDisable などで購読を止める
+        public static IObservable<Locale> OnLocaleChanged =>
+            Observable.FromEvent<Locale>(
+                handler => LocalizationSettings.SelectedLocaleChanged += handler,
+                handler => LocalizationSettings.SelectedLocaleChanged -= handler);
+
+        // モード（ノーマル / ハード）の表示名
+        public static string GetModeName(Difficulty difficulty)
+        {
+            return GetText(difficulty == Difficulty.Hard ? "mode_hard" : "mode_normal");
         }
     }
 }

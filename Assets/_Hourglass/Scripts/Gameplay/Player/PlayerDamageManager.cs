@@ -75,10 +75,10 @@ namespace _Hourglass.Scripts.Gameplay.Player
         {
             if (_isInvincible) return; // 無敵中なら何もしない
             
-            // 難易度ごとのダメージ倍率
+            // 難易度ごとの、敵・ダメージブロックのダメージ倍率
             var settings = GameDifficulty.Settings;
-            _hpDamage = Mathf.RoundToInt(hpDamage * settings.hpDamageMultiplier);
-            _healthReduction = Mathf.RoundToInt(healthReduction * settings.healthDamageMultiplier);
+            _hpDamage = Mathf.RoundToInt(hpDamage * settings.enemyHpDamageMultiplier);
+            _healthReduction = Mathf.RoundToInt(healthReduction * settings.enemyHealthDamageMultiplier);
             _coinPenalty = coinPenalty;
             
             hpManager.TryChangeHpCount(-_hpDamage);
