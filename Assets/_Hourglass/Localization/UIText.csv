@@ -5,6 +5,12 @@ title_start_normal,ノーマルモードで始める,START (Normal)
 title_start_hard,ハードモードで始める,START (Hard)
 difficulty_normal,ノーマル,Normal
 difficulty_hard,ハード,Hard
+mode_normal,ノーマルモード,Normal Mode
+mode_hard,ハードモード,Hard Mode
+title_desc_normal,基本のルールで遊べるモードです。はじめての方におすすめです。,Play with the standard rules. Recommended for first-time players.
+title_desc_hard,時間切れで即ゲームオーバー。砂時計の減りが速く、ブロックも多い上級者向けモードです。,Run out of time and it's game over. Faster sand and more blocks for experts.
+title_desc_howto,ゲームのルールと操作方法を確認できます。,Learn the rules and controls.
+title_desc_settings,音量と言語を変更できます。,Change the volume and language.
 title_settings,設定,Settings
 title_how_to_play,遊び方,How To Play
 pause_retry,リトライ,Retry
@@ -43,6 +49,8 @@ result_your_result,リザルト,Your Result
 result_game_over,ゲームオーバー…,Game Over...
 result_score,スコア:,Score:
 result_laps,ラップ:,Laps:
+result_mode,モード:,Mode:
+result_best_score,ベストスコア:,Best Score:
 result_score_details,スコア詳細,Score Details
 result_player_actions,プレイヤーの行動,Player Actions
 result_block_destroyed,破壊したブロック,Block Destroyed

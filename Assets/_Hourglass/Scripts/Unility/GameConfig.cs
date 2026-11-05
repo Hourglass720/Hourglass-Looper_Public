@@ -19,7 +19,11 @@ namespace _Hourglass.Scripts.Unility
         // ベスト記録とセーブは難易度ごとに別枠（キーの後ろに難易度が付く）
         private static string Key(string baseKey) => baseKey + GameDifficulty.SaveKeySuffix;
 
-        public static int BestScore => PlayerPrefs.GetInt(Key(BestScoreKey), 0);
+        public static int BestScore => GetBestScore(GameDifficulty.Current);
+
+        // 難易度を指定して、そのベストスコアを読む（タイトルで、まだ選んでいない難易度の記録を出すときなどに使う）
+        public static int GetBestScore(Difficulty difficulty) =>
+            PlayerPrefs.GetInt(BestScoreKey + GameDifficulty.SaveKeySuffixFor(difficulty), 0);
         public static int BestLap => PlayerPrefs.GetInt(Key(BestLapKey), 0);
 
         static GameConfig()

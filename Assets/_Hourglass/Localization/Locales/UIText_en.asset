@@ -815,6 +815,39 @@ MonoBehaviour:
     m_Localized: Hard
     m_Metadata:
       m_Items: []
+  - m_Id: 6840057460097024
+    m_Localized: Normal Mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6840057552371712
+    m_Localized: Hard Mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6840057552371713
+    m_Localized: Play with the standard rules. Recommended for first-time players.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6840057552371714
+    m_Localized: Run out of time and it's game over. Faster sand and more blocks
+      for experts.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6840057552371715
+    m_Localized: 'Mode:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6840057552371716
+    m_Localized: 'Best Score:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6860889796313088
+    m_Localized: Learn the rules and controls.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6860889796313089
+    m_Localized: Change the volume and language.
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

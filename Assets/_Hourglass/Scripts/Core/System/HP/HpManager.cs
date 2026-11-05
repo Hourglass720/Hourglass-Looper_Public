@@ -21,11 +21,7 @@ namespace _Hourglass.Scripts.Core.System.HP
         // 外部には IReadOnlyReactiveProperty<T> として公開し、購読のみを許可する
         private readonly ReactiveProperty<float> _currentDpsRate = new ReactiveProperty<float>(100f);
          [SerializeField] private float hpMax = 4000;
-         [SerializeField] private float initialDpsRate = 100;
-         [SerializeField] private float hpRate = 1f;
          public float HpMax => hpMax;
-
-         public float InitialDpsRate => initialDpsRate;
 
          private bool _isHpModeOn;
              
@@ -54,11 +50,11 @@ namespace _Hourglass.Scripts.Core.System.HP
             // 難易度ごとの最大値（インスペクターの hpMax は、ここで上書きされる）
             hpMax = GameDifficulty.Settings.hpMax;
             _hpCount.Value = hpMax;
-            _currentDpsRate.Value = initialDpsRate * GameDifficulty.Settings.dpsRateMultiplier;
+            _currentDpsRate.Value = GameDifficulty.Settings.initialDpsRate;
             eventManager.OnGamePreparingObservable.Subscribe(_ =>
             {
                 StopHpMethod();
-                AddCurrentDpsRate(hpRate);
+                AddCurrentDpsRate(GameDifficulty.Settings.dpsRateIncreasePerLap);
             })
                 .AddTo(this);
             eventManager.OnGameEventObservable.Subscribe(_ =>
@@ -99,7 +95,7 @@ namespace _Hourglass.Scripts.Core.System.HP
         {
             if (amount <= 0) return; // マイナスやゼロの値を無効化するロジックを内部に持つ
 
-            _currentDpsRate.Value += amount * GameDifficulty.Settings.dpsRateMultiplier;
+            _currentDpsRate.Value += amount;
 
             // ここに、キル数が増えたときに必要なロジックを集約する
         }
