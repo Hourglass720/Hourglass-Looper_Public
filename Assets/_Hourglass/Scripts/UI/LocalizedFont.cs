@@ -1,8 +1,6 @@
 using _Hourglass.Scripts.Core.System;
 using TMPro;
 using UnityEngine;
-using UnityEngine.Localization;
-using UnityEngine.Localization.Settings;
 
 namespace _Hourglass.Scripts.UI
 {
@@ -19,18 +17,16 @@ namespace _Hourglass.Scripts.UI
 
         private void OnEnable()
         {
-            LocalizationSettings.SelectedLocaleChanged += Apply;
-            var op = LocalizationSettings.SelectedLocaleAsync;
-            if (op.IsDone) Apply(op.Result);
-            else op.Completed += handle => Apply(handle.Result);
+            LanguageManager.LanguageChanged += Apply;
+            Apply(LanguageManager.CurrentLanguage);
         }
 
-        private void OnDisable() => LocalizationSettings.SelectedLocaleChanged -= Apply;
+        private void OnDisable() => LanguageManager.LanguageChanged -= Apply;
 
-        private void Apply(Locale locale)
+        private void Apply(string language)
         {
-            if (locale == null || _text == null) return;
-            var font = locale.Identifier.Code == LanguageManager.Japanese ? japaneseFont : englishFont;
+            if (_text == null) return;
+            var font = language == LanguageManager.Japanese ? japaneseFont : englishFont;
             if (font != null) _text.font = font;
         }
     }

@@ -395,37 +395,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 74200993587254089}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_desert_block__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1687194505205733230}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_desert_block__times
+  target: {fileID: 1687194505205733230}
 --- !u!1 &91314816510152288
 GameObject:
   m_ObjectHideFlags: 0
@@ -685,37 +659,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 125605121605572595}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_speed_up__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2849987961710745247}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_speed_up__times
+  target: {fileID: 2849987961710745247}
 --- !u!1 &154262375050842434
 GameObject:
   m_ObjectHideFlags: 0
@@ -937,37 +885,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 160971171108971307}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_total_enemy_score__times2
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6892257306105924976}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_total_enemy_score__times2
+  target: {fileID: 6892257306105924976}
 --- !u!1 &166552054640695613
 GameObject:
   m_ObjectHideFlags: 0
@@ -1190,37 +1112,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 198304766675110795}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_many_coin__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7646094458536744265}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_many_coin__times
+  target: {fileID: 7646094458536744265}
 --- !u!1 &209852443615837697
 GameObject:
   m_ObjectHideFlags: 0
@@ -1232,7 +1128,6 @@ GameObject:
   - component: {fileID: 3422745940685339600}
   - component: {fileID: 2346359269227682676}
   - component: {fileID: 5379379234111192406}
-  - component: {fileID: 6238901984078815377}
   - component: {fileID: 9111247668873626172}
   m_Layer: 5
   m_Name: TMP_Mode_Value
@@ -1257,7 +1152,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 184, y: 122}
+  m_AnchoredPosition: {x: 184, y: 113}
   m_SizeDelta: {x: 303.3745, y: 78.5367}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2346359269227682676
@@ -1288,7 +1183,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Score:'
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8fa937e858b05ae4fa135bf9a33e3454, type: 2}
   m_sharedMaterial: {fileID: 1170519240535414426, guid: 8fa937e858b05ae4fa135bf9a33e3454, type: 2}
@@ -1315,8 +1210,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 50
-  m_fontSizeBase: 50
+  m_fontSize: 32
+  m_fontSizeBase: 32
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1359,46 +1254,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!114 &6238901984078815377
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 209852443615837697}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 6840057552371715
-      m_Key: 
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5379379234111192406}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
 --- !u!114 &9111247668873626172
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1412,6 +1267,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   modeText: {fileID: 5379379234111192406}
+  useLocalization: 0
 --- !u!1 &234026741458871660
 GameObject:
   m_ObjectHideFlags: 0
@@ -1558,37 +1414,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 234026741458871660}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_many_coin__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 372071835818239515}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_many_coin__times
+  target: {fileID: 372071835818239515}
 --- !u!1 &244165695456363284
 GameObject:
   m_ObjectHideFlags: 0
@@ -1956,37 +1786,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 326279095283459261}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_lucky_block__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1831300251422096556}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_lucky_block__times
+  target: {fileID: 1831300251422096556}
 --- !u!1 &351521001671390799
 GameObject:
   m_ObjectHideFlags: 0
@@ -2345,37 +2149,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 482637305198323614}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: common_back
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1672062417681613643}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: common_back
+  target: {fileID: 1672062417681613643}
 --- !u!1 &492164934424598304
 GameObject:
   m_ObjectHideFlags: 0
@@ -2522,37 +2300,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 492164934424598304}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_swamp_block__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4943487949709785718}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_swamp_block__times
+  target: {fileID: 4943487949709785718}
 --- !u!1 &496859448594155377
 GameObject:
   m_ObjectHideFlags: 0
@@ -2699,37 +2451,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 496859448594155377}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_vulture__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6209629999515078599}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_vulture__times
+  target: {fileID: 6209629999515078599}
 --- !u!1 &497024796028809435
 GameObject:
   m_ObjectHideFlags: 0
@@ -2951,37 +2677,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 503030067926674805}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_swamp_block__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6518191933659730496}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_swamp_block__times
+  target: {fileID: 6518191933659730496}
 --- !u!1 &519974295710948768
 GameObject:
   m_ObjectHideFlags: 0
@@ -3516,37 +3216,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 711244675098726020}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_normal_coin__times2
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3965783147210171875}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_normal_coin__times2
+  target: {fileID: 3965783147210171875}
 --- !u!1 &717298083336276472
 GameObject:
   m_ObjectHideFlags: 0
@@ -3891,7 +3565,6 @@ GameObject:
   - component: {fileID: 967542816834104591}
   - component: {fileID: 8549217129168134684}
   - component: {fileID: 1005373174255190519}
-  - component: {fileID: 586117116138258571}
   m_Layer: 5
   m_Name: TMP_Score_Label
   m_TagString: Untagged
@@ -4017,46 +3690,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!114 &586117116138258571
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 785406782985584152}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_score
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1005373174255190519}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
 --- !u!1 &790529936926877106
 GameObject:
   m_ObjectHideFlags: 0
@@ -4649,37 +4282,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 883169610358981900}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_vulture__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3430820100739754505}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_vulture__times
+  target: {fileID: 3430820100739754505}
 --- !u!1 &892626972120978578
 GameObject:
   m_ObjectHideFlags: 0
@@ -5422,37 +5029,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 911992993936796630}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_total_blocks_destroyed__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1306256227884269201}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_total_blocks_destroyed__times
+  target: {fileID: 1306256227884269201}
 --- !u!1 &932766724946411045
 GameObject:
   m_ObjectHideFlags: 0
@@ -5921,37 +5502,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1101082257523219427}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_vulture__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1128835475666246938}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_vulture__times
+  target: {fileID: 1128835475666246938}
 --- !u!1 &1119214764897722704
 GameObject:
   m_ObjectHideFlags: 0
@@ -6384,37 +5939,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1231572606629413760}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_bomb__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4543921421768835055}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_bomb__times
+  target: {fileID: 4543921421768835055}
 --- !u!1 &1240987504789452200
 GameObject:
   m_ObjectHideFlags: 0
@@ -6636,37 +6165,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1255240899905988735}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_score_bonus__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7211515304363473346}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_score_bonus__times
+  target: {fileID: 7211515304363473346}
 --- !u!1 &1271921696640068426
 GameObject:
   m_ObjectHideFlags: 0
@@ -8886,37 +8389,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1978321652391304095}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: share_on_x
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 466747965944778055}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: share_on_x
+  target: {fileID: 466747965944778055}
 --- !u!1 &2007889948820611103
 GameObject:
   m_ObjectHideFlags: 0
@@ -9535,37 +9012,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 2126269024656148429}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: common_next
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4369276323668585124}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: common_next
+  target: {fileID: 4369276323668585124}
 --- !u!1 &2211852829423138847
 GameObject:
   m_ObjectHideFlags: 0
@@ -10046,37 +9497,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 2372773268006046761}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_total_enemy_collisions__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5327998568971760294}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_total_enemy_collisions__times
+  target: {fileID: 5327998568971760294}
 --- !u!1 &2436572686388452292
 GameObject:
   m_ObjectHideFlags: 0
@@ -10265,37 +9690,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 2474266659871748754}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_vulture__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5201262392528283737}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_vulture__times
+  target: {fileID: 5201262392528283737}
 --- !u!1 &2504046785858648195
 GameObject:
   m_ObjectHideFlags: 0
@@ -10578,37 +9977,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 2509444406600893260}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_total_item_dropped__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5851312737944395072}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_total_item_dropped__times
+  target: {fileID: 5851312737944395072}
 --- !u!1 &2515414335014551057
 GameObject:
   m_ObjectHideFlags: 0
@@ -11027,37 +10400,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 2625910662130815689}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_desert_block__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7757364315348090297}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_desert_block__times
+  target: {fileID: 7757364315348090297}
 --- !u!1 &2632743544018776761
 GameObject:
   m_ObjectHideFlags: 0
@@ -11204,37 +10551,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 2632743544018776761}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_remove_block__times2
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3829000981770780696}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_remove_block__times2
+  target: {fileID: 3829000981770780696}
 --- !u!1 &2645103226037714960
 GameObject:
   m_ObjectHideFlags: 0
@@ -11419,37 +10740,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 2684345416786332994}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_time_bonus__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2836970292422414663}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_time_bonus__times
+  target: {fileID: 2836970292422414663}
 --- !u!1 &2709090373754357820
 GameObject:
   m_ObjectHideFlags: 0
@@ -12209,37 +11504,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 2943476853681838156}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_power_up__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2442754814396168059}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_power_up__times
+  target: {fileID: 2442754814396168059}
 --- !u!1 &2954903190817552253
 GameObject:
   m_ObjectHideFlags: 0
@@ -12401,7 +11670,6 @@ GameObject:
   - component: {fileID: 4754954310358532924}
   - component: {fileID: 982070875867359094}
   - component: {fileID: 171221180654261330}
-  - component: {fileID: 4029900716616412101}
   m_Layer: 5
   m_Name: 'TMP_BestScore_Label '
   m_TagString: Untagged
@@ -12456,7 +11724,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Laps:'
+  m_text: 'Best Score:'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8fa937e858b05ae4fa135bf9a33e3454, type: 2}
   m_sharedMaterial: {fileID: 1170519240535414426, guid: 8fa937e858b05ae4fa135bf9a33e3454, type: 2}
@@ -12527,46 +11795,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!114 &4029900716616412101
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2990537245904051822}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_laps
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 171221180654261330}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
 --- !u!1 &2998550320158935805
 GameObject:
   m_ObjectHideFlags: 0
@@ -12970,37 +12198,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 3098371771262412310}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_damage_block__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8635556593503185131}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_damage_block__times
+  target: {fileID: 8635556593503185131}
 --- !u!1 &3107595778623356935
 GameObject:
   m_ObjectHideFlags: 0
@@ -13321,37 +12523,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 3141469018735518537}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_jumps__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8985600538356332699}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_jumps__times
+  target: {fileID: 8985600538356332699}
 --- !u!1 &3167489259897771769
 GameObject:
   m_ObjectHideFlags: 0
@@ -13634,37 +12810,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 3177718936243972730}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_bomb__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 235651593962574720}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_bomb__times
+  target: {fileID: 235651593962574720}
 --- !u!1 &3187854723255752970
 GameObject:
   m_ObjectHideFlags: 0
@@ -14022,37 +13172,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 3202762651051266107}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_lava_block__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8496629761529096645}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_lava_block__times
+  target: {fileID: 8496629761529096645}
 --- !u!1 &3234704480943756413
 GameObject:
   m_ObjectHideFlags: 0
@@ -14764,37 +13888,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 3379504473563440638}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_speed_up__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4561345980952354668}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_speed_up__times
+  target: {fileID: 4561345980952354668}
 --- !u!1 &3386988389205445767
 GameObject:
   m_ObjectHideFlags: 0
@@ -15152,37 +14250,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 3430997143658301543}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_block_spawned
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5244680715217057863}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_block_spawned
+  target: {fileID: 5244680715217057863}
 --- !u!1 &3455092746100915436
 GameObject:
   m_ObjectHideFlags: 0
@@ -15540,37 +14612,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 3509942549810621112}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_enemy_collisions
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2474883095247572137}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_enemy_collisions
+  target: {fileID: 2474883095247572137}
 --- !u!1 &3519262865757349687
 GameObject:
   m_ObjectHideFlags: 0
@@ -15717,37 +14763,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 3519262865757349687}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_bomb__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4690031756805102195}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_bomb__times
+  target: {fileID: 4690031756805102195}
 --- !u!1 &3526848169546116865
 GameObject:
   m_ObjectHideFlags: 0
@@ -15969,37 +14989,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 3532447254195791124}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_slime__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3107437441828300372}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_slime__times
+  target: {fileID: 3107437441828300372}
 --- !u!1 &3537676100673873869
 GameObject:
   m_ObjectHideFlags: 0
@@ -17391,37 +16385,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 3861066839438960803}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_total_item_dropped__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7629600091740196022}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_total_item_dropped__times
+  target: {fileID: 7629600091740196022}
 --- !u!1 &3862185248799322809
 GameObject:
   m_ObjectHideFlags: 0
@@ -17605,37 +16573,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 3862305607865151122}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: common_title
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 156645754251862775}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: common_title
+  target: {fileID: 156645754251862775}
 --- !u!1 &3879181611811905403
 GameObject:
   m_ObjectHideFlags: 0
@@ -17721,7 +16663,6 @@ GameObject:
   - component: {fileID: 3831498962060535910}
   - component: {fileID: 3324699932875286425}
   - component: {fileID: 1811977889484440866}
-  - component: {fileID: 2185506528000433464}
   m_Layer: 5
   m_Name: TMP_BestScore_Value
   m_TagString: Untagged
@@ -17856,50 +16797,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 3892587273407063062}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f2ffc6bbaf812584b92ab32e9ad0d3fb, type: 3}
+  m_Script: {fileID: 11500000, guid: 47f79e398defe3b45a3b1ebdf4e5f9d5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  modeText: {fileID: 3324699932875286425}
---- !u!114 &2185506528000433464
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3892587273407063062}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 6840057552371716
-      m_Key: 
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3324699932875286425}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  bestScoreText: {fileID: 3324699932875286425}
+  useFixedDifficulty: 0
+  fixedDifficulty: 0
 --- !u!1 &3902227593440824126
 GameObject:
   m_ObjectHideFlags: 0
@@ -18220,37 +17123,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 3929483283850836199}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_item_collected
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5106820910731945283}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_item_collected
+  target: {fileID: 5106820910731945283}
 --- !u!1 &3986801369980915146
 GameObject:
   m_ObjectHideFlags: 0
@@ -18397,37 +17274,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 3986801369980915146}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_enemy_spawned
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6084162306360492068}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_enemy_spawned
+  target: {fileID: 6084162306360492068}
 --- !u!1 &3991028341672877571
 GameObject:
   m_ObjectHideFlags: 0
@@ -18574,37 +17425,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 3991028341672877571}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_your_result
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1122445772471099832}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_your_result
+  target: {fileID: 1122445772471099832}
 --- !u!1 &4002942774864426070
 GameObject:
   m_ObjectHideFlags: 0
@@ -18826,37 +17651,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4050825123107353036}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_coin_bonus__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5293812371297164296}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_coin_bonus__times
+  target: {fileID: 5293812371297164296}
 --- !u!1 &4054749622966520874
 GameObject:
   m_ObjectHideFlags: 0
@@ -19003,37 +17802,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4054749622966520874}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_item_spawned
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5747680550597030159}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_item_spawned
+  target: {fileID: 5747680550597030159}
 --- !u!1 &4067045354143413663
 GameObject:
   m_ObjectHideFlags: 0
@@ -19180,37 +17953,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4067045354143413663}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_desert_block__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3423740154064323634}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_desert_block__times
+  target: {fileID: 3423740154064323634}
 --- !u!1 &4076424980835222463
 GameObject:
   m_ObjectHideFlags: 0
@@ -19470,37 +18217,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4091888538560139114}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_tough_block__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 298760832673157690}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_tough_block__times
+  target: {fileID: 298760832673157690}
 --- !u!1 &4106281456225192714
 GameObject:
   m_ObjectHideFlags: 0
@@ -19647,37 +18368,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4106281456225192714}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: pause_retry
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8742514636530871587}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: pause_retry
+  target: {fileID: 8742514636530871587}
 --- !u!1 &4116399653220026008
 GameObject:
   m_ObjectHideFlags: 0
@@ -19960,37 +18655,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4160097213110742232}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_tough_block__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1871728084150202670}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_tough_block__times
+  target: {fileID: 1871728084150202670}
 --- !u!1 &4165251829049155911
 GameObject:
   m_ObjectHideFlags: 0
@@ -20719,37 +19388,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4353529802049294974}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_slime__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6316923904842780821}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_slime__times
+  target: {fileID: 6316923904842780821}
 --- !u!1 &4393931971944767658
 GameObject:
   m_ObjectHideFlags: 0
@@ -21032,37 +19675,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4415446937174892718}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_abundant_coin__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5835784465994239731}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_abundant_coin__times
+  target: {fileID: 5835784465994239731}
 --- !u!1 &4419766771339392754
 GameObject:
   m_ObjectHideFlags: 0
@@ -21209,37 +19826,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4419766771339392754}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_abundant_coin__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4656405320759989448}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_abundant_coin__times
+  target: {fileID: 4656405320759989448}
 --- !u!1 &4508913847441366947
 GameObject:
   m_ObjectHideFlags: 0
@@ -21649,37 +20240,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4614794875291942986}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_slime__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8685042648975201688}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_slime__times
+  target: {fileID: 8685042648975201688}
 --- !u!1 &4616884645163463216
 GameObject:
   m_ObjectHideFlags: 0
@@ -22120,37 +20685,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4635518703940243620}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_total_damage_taken__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 579550035006424485}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_total_damage_taken__times
+  target: {fileID: 579550035006424485}
 --- !u!1 &4686301909201745680
 GameObject:
   m_ObjectHideFlags: 0
@@ -22584,37 +21123,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4729058331224650075}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_up_punches__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4449327213254043167}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_up_punches__times
+  target: {fileID: 4449327213254043167}
 --- !u!1 &4774265154158189479
 GameObject:
   m_ObjectHideFlags: 0
@@ -22808,37 +21321,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4800657862975238288}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_slime__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7423152227601393285}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_slime__times
+  target: {fileID: 7423152227601393285}
 --- !u!1 &4910311630447558834
 GameObject:
   m_ObjectHideFlags: 0
@@ -22985,37 +21472,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4910311630447558834}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_low_punches__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7406874596132641748}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_low_punches__times
+  target: {fileID: 7406874596132641748}
 --- !u!1 &4913256145768033612
 GameObject:
   m_ObjectHideFlags: 0
@@ -23275,37 +21736,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4975128836421003080}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_health__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5554951593691734580}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_health__times
+  target: {fileID: 5554951593691734580}
 --- !u!1 &4991692031158426124
 GameObject:
   m_ObjectHideFlags: 0
@@ -23874,37 +22309,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 5241954425372211057}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_swamp_block__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7448236409416466863}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_swamp_block__times
+  target: {fileID: 7448236409416466863}
 --- !u!1 &5275839420832804229
 GameObject:
   m_ObjectHideFlags: 0
@@ -24398,37 +22807,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 5357723076173503184}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_total_enemies_spawned__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4344699361105246670}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_total_enemies_spawned__times
+  target: {fileID: 4344699361105246670}
 --- !u!1 &5368662522164320122
 GameObject:
   m_ObjectHideFlags: 0
@@ -24575,37 +22958,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 5368662522164320122}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_remove_block__times2
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6049307401695932952}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_remove_block__times2
+  target: {fileID: 6049307401695932952}
 --- !u!1 &5369687314267058658
 GameObject:
   m_ObjectHideFlags: 0
@@ -24963,37 +23320,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 5457922822735942534}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_score_bonus__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3428612394551759386}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_score_bonus__times
+  target: {fileID: 3428612394551759386}
 --- !u!1 &5483092621008526399
 GameObject:
   m_ObjectHideFlags: 0
@@ -25182,37 +23513,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 5511954453506014037}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_score_details
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6981968719892372547}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_score_details
+  target: {fileID: 6981968719892372547}
 --- !u!1 &5542384025696475841
 GameObject:
   m_ObjectHideFlags: 0
@@ -26020,37 +24325,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 5652248071185097145}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_score_bonus__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5839820237916472107}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_score_bonus__times
+  target: {fileID: 5839820237916472107}
 --- !u!1 &5655874671726681148
 GameObject:
   m_ObjectHideFlags: 0
@@ -26507,37 +24786,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 5751746467781858936}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_total_bonus_score__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1526534087177065689}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_total_bonus_score__times
+  target: {fileID: 1526534087177065689}
 --- !u!1 &5785011368737273781
 GameObject:
   m_ObjectHideFlags: 0
@@ -27084,37 +25337,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 5848482263780435255}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_abundant_coin__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 9197697761543033314}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_abundant_coin__times
+  target: {fileID: 9197697761543033314}
 --- !u!1 &5857283586977095696
 GameObject:
   m_ObjectHideFlags: 0
@@ -27472,37 +25699,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 6010515308032775783}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_damage_block__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1477414598492173067}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_damage_block__times
+  target: {fileID: 1477414598492173067}
 --- !u!1 &6053681541575145678
 GameObject:
   m_ObjectHideFlags: 0
@@ -28156,37 +26357,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 6186340833430154196}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_distance_traveled__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5779784607476922966}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_distance_traveled__times
+  target: {fileID: 5779784607476922966}
 --- !u!1 &6202467054673410994
 GameObject:
   m_ObjectHideFlags: 0
@@ -28569,37 +26744,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 6312196226870887947}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_remove_block__times2
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5119166978939089755}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_remove_block__times2
+  target: {fileID: 5119166978939089755}
 --- !u!1 &6334520496245370185
 GameObject:
   m_ObjectHideFlags: 0
@@ -28922,37 +27071,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 6444710078897203850}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_total_blocks_spawned__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4323491437990735916}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_total_blocks_spawned__times
+  target: {fileID: 4323491437990735916}
 --- !u!1 &6494830991584691552
 GameObject:
   m_ObjectHideFlags: 0
@@ -29099,37 +27222,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 6494830991584691552}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_time_bonus__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8684454498882189869}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_time_bonus__times
+  target: {fileID: 8684454498882189869}
 --- !u!1 &6510349726256347652
 GameObject:
   m_ObjectHideFlags: 0
@@ -29412,37 +27509,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 6516995931587977622}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_many_coin__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2678167416219081755}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_many_coin__times
+  target: {fileID: 2678167416219081755}
 --- !u!1 &6530129468515184934
 GameObject:
   m_ObjectHideFlags: 0
@@ -30244,37 +28315,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 6698480788999468594}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_item_dropped
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7225613062005386121}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_item_dropped
+  target: {fileID: 7225613062005386121}
 --- !u!1 &6774779964013035213
 GameObject:
   m_ObjectHideFlags: 0
@@ -31057,37 +29102,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 7008143651018509127}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_hourglass__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4354159932546776427}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_hourglass__times
+  target: {fileID: 4354159932546776427}
 --- !u!1 &7059564431889877654
 GameObject:
   m_ObjectHideFlags: 0
@@ -31272,37 +29291,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 7063538305698535206}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_lava_block__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3706025792624332101}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_lava_block__times
+  target: {fileID: 3706025792624332101}
 --- !u!1 &7074149939855905620
 GameObject:
   m_ObjectHideFlags: 0
@@ -31449,37 +29442,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 7074149939855905620}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_enemy_kills
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1971828388570985473}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_enemy_kills
+  target: {fileID: 1971828388570985473}
 --- !u!1 &7113501187080638902
 GameObject:
   m_ObjectHideFlags: 0
@@ -31738,37 +29705,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 7160862713659757204}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_vulture__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 204273417351915516}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_vulture__times
+  target: {fileID: 204273417351915516}
 --- !u!1 &7175381365227753200
 GameObject:
   m_ObjectHideFlags: 0
@@ -32065,37 +30006,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 7216556034229165386}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_lucky_block__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8263538217887147117}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_lucky_block__times
+  target: {fileID: 8263538217887147117}
 --- !u!1 &7223684040420603900
 GameObject:
   m_ObjectHideFlags: 0
@@ -32318,37 +30233,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 7326867879056496430}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_total_block_score__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4623264162965238066}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_total_block_score__times
+  target: {fileID: 4623264162965238066}
 --- !u!1 &7383528328305588341
 GameObject:
   m_ObjectHideFlags: 0
@@ -32952,37 +30841,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 7573769853150118647}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_time_bonus__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7318480673620527094}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_time_bonus__times
+  target: {fileID: 7318480673620527094}
 --- !u!1 &7585355666461107935
 GameObject:
   m_ObjectHideFlags: 0
@@ -33302,37 +31165,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 7619924203667307469}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_lava_block__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2267255584974135428}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_lava_block__times
+  target: {fileID: 2267255584974135428}
 --- !u!1 &7644172154671469003
 GameObject:
   m_ObjectHideFlags: 0
@@ -33479,37 +31316,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 7644172154671469003}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_player_actions
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4143774550339057529}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_player_actions
+  target: {fileID: 4143774550339057529}
 --- !u!1 &7651148159725981590
 GameObject:
   m_ObjectHideFlags: 0
@@ -33694,37 +31505,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 7660075940990767600}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_total_item_score__times2
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5702297630976122030}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_total_item_score__times2
+  target: {fileID: 5702297630976122030}
 --- !u!1 &7664558777074376064
 GameObject:
   m_ObjectHideFlags: 0
@@ -33984,37 +31769,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 7730971827758552668}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_normal_coin__times2
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7697760130021198674}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_normal_coin__times2
+  target: {fileID: 7697760130021198674}
 --- !u!1 &7827480475904795554
 GameObject:
   m_ObjectHideFlags: 0
@@ -34161,37 +31920,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 7827480475904795554}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_power_up__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1216204286831490518}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_power_up__times
+  target: {fileID: 1216204286831490518}
 --- !u!1 &7850431492702448477
 GameObject:
   m_ObjectHideFlags: 0
@@ -34317,7 +32050,6 @@ GameObject:
   - component: {fileID: 2727694032826393397}
   - component: {fileID: 5915849535128567511}
   - component: {fileID: 8462124826896784481}
-  - component: {fileID: 4052648682616143511}
   m_Layer: 5
   m_Name: TMP_Mode_Label
   m_TagString: Untagged
@@ -34341,7 +32073,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -18.99997, y: 122}
+  m_AnchoredPosition: {x: -18.99997, y: 113}
   m_SizeDelta: {x: 303.3745, y: 78.5367}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5915849535128567511
@@ -34372,7 +32104,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Score:'
+  m_text: 'Mode:'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8fa937e858b05ae4fa135bf9a33e3454, type: 2}
   m_sharedMaterial: {fileID: 1170519240535414426, guid: 8fa937e858b05ae4fa135bf9a33e3454, type: 2}
@@ -34399,8 +32131,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 50
-  m_fontSizeBase: 50
+  m_fontSize: 32
+  m_fontSizeBase: 32
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -34443,46 +32175,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!114 &4052648682616143511
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7857850690089512143}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_score
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8462124826896784481}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
 --- !u!1 &7938925335791706607
 GameObject:
   m_ObjectHideFlags: 0
@@ -34629,37 +32321,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 7938925335791706607}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_game_over
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6466711871956550402}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_game_over
+  target: {fileID: 6466711871956550402}
 --- !u!1 &7944451351499163995
 GameObject:
   m_ObjectHideFlags: 0
@@ -34979,37 +32645,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 8056157498598185503}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_time_bonus__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5175467901158083527}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_time_bonus__times
+  target: {fileID: 5175467901158083527}
 --- !u!1 &8071568159809433752
 GameObject:
   m_ObjectHideFlags: 0
@@ -35156,37 +32796,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 8071568159809433752}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_normal_coin__times2
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 175063726678873045}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_normal_coin__times2
+  target: {fileID: 175063726678873045}
 --- !u!1 &8089693569556905159
 GameObject:
   m_ObjectHideFlags: 0
@@ -35333,37 +32947,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 8089693569556905159}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_block_destroyed
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5550462470997793053}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_block_destroyed
+  target: {fileID: 5550462470997793053}
 --- !u!1 &8097393973609505443
 GameObject:
   m_ObjectHideFlags: 0
@@ -35623,37 +33211,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 8114263072099446306}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_slime__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2103405696122301198}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_slime__times
+  target: {fileID: 2103405696122301198}
 --- !u!1 &8146346464910311473
 GameObject:
   m_ObjectHideFlags: 0
@@ -35800,37 +33362,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 8146346464910311473}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_total_item_collected__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1614898446364773859}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_total_item_collected__times
+  target: {fileID: 1614898446364773859}
 --- !u!1 &8184858679254212135
 GameObject:
   m_ObjectHideFlags: 0
@@ -35977,37 +33513,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 8184858679254212135}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_health__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4550536476732503717}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_health__times
+  target: {fileID: 4550536476732503717}
 --- !u!1 &8197002627201655834
 GameObject:
   m_ObjectHideFlags: 0
@@ -36192,37 +33702,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 8247612658483751144}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_total_enemy_kills__times2
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8558700612448065511}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_total_enemy_kills__times2
+  target: {fileID: 8558700612448065511}
 --- !u!1 &8280115711141788197
 GameObject:
   m_ObjectHideFlags: 0
@@ -36582,37 +34066,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 8352407579806796747}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_tough_block__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1568746352666044981}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_tough_block__times
+  target: {fileID: 1568746352666044981}
 --- !u!1 &8367134389848123646
 GameObject:
   m_ObjectHideFlags: 0
@@ -37082,37 +34540,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 8490040473431868048}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_total_score__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 44906977646796819}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_total_score__times
+  target: {fileID: 44906977646796819}
 --- !u!1 &8504544273873646301
 GameObject:
   m_ObjectHideFlags: 0
@@ -37447,37 +34879,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 8593624641292341603}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_total_punches__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 742923263464388230}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_total_punches__times
+  target: {fileID: 742923263464388230}
 --- !u!1 &8615292425941456243
 GameObject:
   m_ObjectHideFlags: 0
@@ -37624,37 +35030,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 8615292425941456243}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_damage_taken
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 9190457190027231980}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_damage_taken
+  target: {fileID: 9190457190027231980}
 --- !u!1 &8638869742803645314
 GameObject:
   m_ObjectHideFlags: 0
@@ -37975,37 +35355,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 8697243392356921907}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_score_details
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8792213992183778854}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_score_details
+  target: {fileID: 8792213992183778854}
 --- !u!1 &8713741319919802741
 GameObject:
   m_ObjectHideFlags: 0
@@ -38571,37 +35925,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 8886616650285880565}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_speed_up__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 9094248652680542952}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_speed_up__times
+  target: {fileID: 9094248652680542952}
 --- !u!1 &8900755735324146637
 GameObject:
   m_ObjectHideFlags: 0
@@ -38613,7 +35941,6 @@ GameObject:
   - component: {fileID: 6571601691208125961}
   - component: {fileID: 5490045982065790883}
   - component: {fileID: 8268838880806971441}
-  - component: {fileID: 9043592418388730068}
   m_Layer: 5
   m_Name: TMP_Laps_Label
   m_TagString: Untagged
@@ -38739,46 +36066,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!114 &9043592418388730068
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8900755735324146637}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_laps
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8268838880806971441}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
 --- !u!1 &8928707036863421331
 GameObject:
   m_ObjectHideFlags: 0
@@ -39628,37 +36915,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 9121660195870145581}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: result_normal_punches__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5165756278953462296}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: result_normal_punches__times
+  target: {fileID: 5165756278953462296}
 --- !u!1 &9141355925712594974
 GameObject:
   m_ObjectHideFlags: 0
@@ -39805,37 +37066,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 9141355925712594974}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_health__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 4955111534010527106}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_health__times
+  target: {fileID: 4955111534010527106}
 --- !u!1 &9141531711269114600
 GameObject:
   m_ObjectHideFlags: 0
@@ -39982,37 +37217,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 9141531711269114600}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
+  m_Script: {fileID: 11500000, guid: 7c1e4a9d3b6f4e208a5d91c2f0b47e36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:bf1576d0f0c326f4295d432207234eec
-    m_TableEntryReference:
-      m_KeyId: 0
-      m_Key: name_power_up__times
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6726029452040349551}
-        m_TargetAssemblyTypeName: TMPro.TMP_Text, Unity.TextMeshPro
-        m_MethodName: set_text
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 1
-  references:
-    version: 2
-    RefIds: []
+  key: name_power_up__times
+  target: {fileID: 6726029452040349551}
 --- !u!1 &9144489838546706357
 GameObject:
   m_ObjectHideFlags: 0

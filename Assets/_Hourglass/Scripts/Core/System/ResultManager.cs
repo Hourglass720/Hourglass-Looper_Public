@@ -54,9 +54,14 @@ namespace _Hourglass.Scripts.Core.System
         #if UNITY_WEBGL && !UNITY_EDITOR
             if (Application.absoluteURL.Contains("unityroom.com"))
             {
+                // unityroom のボードは最大2つなので、ボード1 = ノーマルのスコア、ボード2 = ハードのスコア
                 // 第1引数はボード番号、第2は値、第3は更新ルール
-                UnityroomApiClient.Instance.SendScore(1, (float)score, ScoreboardWriteMode.HighScoreDesc);
-                UnityroomApiClient.Instance.SendScore(2, (float)laps, ScoreboardWriteMode.HighScoreDesc);
+                int scoreBoard = GameDifficulty.Current == Difficulty.Hard ? 2 : 1;
+                UnityroomApiClient.Instance.SendScore(scoreBoard, (float)score, ScoreboardWriteMode.HighScoreDesc);
+
+                // ラップのランキングを使うときは、ボード番号を空きボードに変えてコメントを外す
+                // int lapBoard = GameDifficulty.Current == Difficulty.Hard ? 4 : 3;
+                // UnityroomApiClient.Instance.SendScore(lapBoard, (float)laps, ScoreboardWriteMode.HighScoreDesc);
             }
         #endif
         }

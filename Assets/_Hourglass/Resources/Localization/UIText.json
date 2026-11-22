@@ -1,0 +1,1029 @@
+{
+    "entries": [
+        {
+            "key": "title_tap_to_start",
+            "en": "Tap To Start",
+            "ja": "タップしてスタート"
+        },
+        {
+            "key": "title_start",
+            "en": "START",
+            "ja": "スタート"
+        },
+        {
+            "key": "title_start_normal",
+            "en": "START (Normal)",
+            "ja": "ノーマルモードで始める"
+        },
+        {
+            "key": "title_start_hard",
+            "en": "START (Hard)",
+            "ja": "ハードモードで始める"
+        },
+        {
+            "key": "difficulty_normal",
+            "en": "Normal",
+            "ja": "ノーマル"
+        },
+        {
+            "key": "difficulty_hard",
+            "en": "Hard",
+            "ja": "ハード"
+        },
+        {
+            "key": "mode_normal",
+            "en": "Normal Mode",
+            "ja": "ノーマルモード"
+        },
+        {
+            "key": "mode_hard",
+            "en": "Hard Mode",
+            "ja": "ハードモード"
+        },
+        {
+            "key": "title_desc_normal",
+            "en": "Play with the standard rules. Recommended for first-time players.",
+            "ja": "基本のルールで遊べるモードです。はじめての方におすすめです。"
+        },
+        {
+            "key": "title_desc_hard",
+            "en": "Run out of time and it's game over. Faster sand and more blocks for experts.",
+            "ja": "時間切れで即ゲームオーバー。砂時計の減りが速く、ブロックも多い上級者向けモードです。"
+        },
+        {
+            "key": "title_desc_howto",
+            "en": "Learn the rules and controls.",
+            "ja": "ゲームのルールと操作方法を確認できます。"
+        },
+        {
+            "key": "title_desc_settings",
+            "en": "Change the volume and language.",
+            "ja": "音量と言語を変更できます。"
+        },
+        {
+            "key": "title_settings",
+            "en": "Settings",
+            "ja": "設定"
+        },
+        {
+            "key": "title_how_to_play",
+            "en": "How To Play",
+            "ja": "遊び方"
+        },
+        {
+            "key": "pause_retry",
+            "en": "Retry",
+            "ja": "リトライ"
+        },
+        {
+            "key": "pause_quit",
+            "en": "Quit",
+            "ja": "終了"
+        },
+        {
+            "key": "pause_saveQuit",
+            "en": "Save & Quit",
+            "ja": "セーブして終了"
+        },
+        {
+            "key": "pause_return",
+            "en": "Return",
+            "ja": "戻る"
+        },
+        {
+            "key": "settings_volume",
+            "en": "Volume",
+            "ja": "音量"
+        },
+        {
+            "key": "settings_language",
+            "en": "Language",
+            "ja": "言語"
+        },
+        {
+            "key": "language_title",
+            "en": "Change Language",
+            "ja": "言語の変更"
+        },
+        {
+            "key": "volume_bgm",
+            "en": "BGM",
+            "ja": "BGM"
+        },
+        {
+            "key": "volume_se",
+            "en": "SE",
+            "ja": "効果音"
+        },
+        {
+            "key": "common_yes",
+            "en": "Yes",
+            "ja": "はい"
+        },
+        {
+            "key": "common_no",
+            "en": "No",
+            "ja": "いいえ"
+        },
+        {
+            "key": "common_back",
+            "en": "Back",
+            "ja": "戻る"
+        },
+        {
+            "key": "common_next",
+            "en": "Next",
+            "ja": "次へ"
+        },
+        {
+            "key": "common_title",
+            "en": "Title",
+            "ja": "タイトル"
+        },
+        {
+            "key": "common_result",
+            "en": "Result",
+            "ja": "リザルト"
+        },
+        {
+            "key": "confirm_retry",
+            "en": "Retry?",
+            "ja": "リトライしますか？"
+        },
+        {
+            "key": "confirm_view_result",
+            "en": "View results?",
+            "ja": "リザルト画面を表示しますか？"
+        },
+        {
+            "key": "confirm_tutorial",
+            "en": "Go to tutorial?",
+            "ja": "チュートリアルに進みますか？"
+        },
+        {
+            "key": "confirm_save_quit",
+            "en": "Save and quit?",
+            "ja": "セーブして終了しますか？"
+        },
+        {
+            "key": "save_quit_continue",
+            "en": "Continue",
+            "ja": "続ける"
+        },
+        {
+            "key": "resume_found",
+            "en": "Saved data found. Resume from where you left off?",
+            "ja": "セーブデータがあります。続きから再開しますか"
+        },
+        {
+            "key": "resume_new_game_note",
+            "en": "*Choosing New Game will delete your saved data.",
+            "ja": "※始めからを押した場合、セーブデータはなくなります"
+        },
+        {
+            "key": "resume_continue",
+            "en": "Continue",
+            "ja": "続きから"
+        },
+        {
+            "key": "resume_new_game",
+            "en": "New Game",
+            "ja": "始めから"
+        },
+        {
+            "key": "game_score",
+            "en": "Score",
+            "ja": "スコア"
+        },
+        {
+            "key": "game_next",
+            "en": "Next",
+            "ja": "Next"
+        },
+        {
+            "key": "game_hp",
+            "en": "HP:",
+            "ja": "HP:"
+        },
+        {
+            "key": "game_go",
+            "en": "Go!",
+            "ja": "スタート！"
+        },
+        {
+            "key": "game_press_up_space",
+            "en": "Press ↑ + Space Key",
+            "ja": "↑ + Spaceキーを押そう"
+        },
+        {
+            "key": "game_press_down_space",
+            "en": "Press ↓ + Space Key",
+            "ja": "↓ + Spaceキーを押そう"
+        },
+        {
+            "key": "share_on_x",
+            "en": "Share on X →",
+            "ja": "Xでシェア →"
+        },
+        {
+            "key": "share_text",
+            "en": "Reached {0} Laps with a score of {1} in Hourglass Looper!",
+            "ja": "「Hourglass Looper」で {0} ラップし、スコア {1} 点を獲得しました！"
+        },
+        {
+            "key": "result_your_result",
+            "en": "Your Result",
+            "ja": "リザルト"
+        },
+        {
+            "key": "result_game_over",
+            "en": "Game Over...",
+            "ja": "ゲームオーバー…"
+        },
+        {
+            "key": "result_score",
+            "en": "Score:",
+            "ja": "スコア:"
+        },
+        {
+            "key": "result_laps",
+            "en": "Laps:",
+            "ja": "ラップ:"
+        },
+        {
+            "key": "result_mode",
+            "en": "Mode:",
+            "ja": "モード:"
+        },
+        {
+            "key": "result_best_score",
+            "en": "Best Score:",
+            "ja": "ベストスコア:"
+        },
+        {
+            "key": "result_score_details",
+            "en": "Score Details",
+            "ja": "スコア詳細"
+        },
+        {
+            "key": "result_player_actions",
+            "en": "Player Actions",
+            "ja": "プレイヤーの行動"
+        },
+        {
+            "key": "result_block_destroyed",
+            "en": "Block Destroyed",
+            "ja": "破壊したブロック"
+        },
+        {
+            "key": "result_block_spawned",
+            "en": "Block Spawned",
+            "ja": "出現したブロック"
+        },
+        {
+            "key": "result_enemy_spawned",
+            "en": "Enemy Spawned",
+            "ja": "出現した敵"
+        },
+        {
+            "key": "result_enemy_kills",
+            "en": "Enemy Kills",
+            "ja": "倒した敵"
+        },
+        {
+            "key": "result_enemy_collisions",
+            "en": "Enemy Collisions",
+            "ja": "敵との接触"
+        },
+        {
+            "key": "result_damage_taken",
+            "en": "Damage Taken",
+            "ja": "受けたダメージ"
+        },
+        {
+            "key": "result_item_spawned",
+            "en": "Item Spawned",
+            "ja": "出現したアイテム"
+        },
+        {
+            "key": "result_item_dropped",
+            "en": "Item Dropped",
+            "ja": "ドロップしたアイテム"
+        },
+        {
+            "key": "result_item_collected",
+            "en": "Item Collected",
+            "ja": "取得したアイテム"
+        },
+        {
+            "key": "result_total_score",
+            "en": "Total Score",
+            "ja": "合計スコア"
+        },
+        {
+            "key": "result_total_block_score",
+            "en": "Total Block Score",
+            "ja": "ブロックスコア合計"
+        },
+        {
+            "key": "result_total_enemy_score",
+            "en": "Total Enemy Score",
+            "ja": "敵スコア合計"
+        },
+        {
+            "key": "result_total_item_score",
+            "en": "Total Item Score",
+            "ja": "アイテムスコア合計"
+        },
+        {
+            "key": "result_total_bonus_score",
+            "en": "Total Bonus Score",
+            "ja": "ボーナススコア合計"
+        },
+        {
+            "key": "result_total_blocks_destroyed",
+            "en": "Total Blocks Destroyed",
+            "ja": "破壊したブロック合計"
+        },
+        {
+            "key": "result_total_blocks_spawned",
+            "en": "Total Blocks Spawned",
+            "ja": "出現したブロック合計"
+        },
+        {
+            "key": "result_total_enemies_spawned",
+            "en": "Total Enemies Spawned",
+            "ja": "出現した敵合計"
+        },
+        {
+            "key": "result_total_enemy_kills",
+            "en": "Total Enemy Kills",
+            "ja": "倒した敵合計"
+        },
+        {
+            "key": "result_total_enemy_collisions",
+            "en": "Total Enemy Collisions",
+            "ja": "敵との接触合計"
+        },
+        {
+            "key": "result_total_damage_taken",
+            "en": "Total Damage Taken",
+            "ja": "受けたダメージ合計"
+        },
+        {
+            "key": "result_total_item_dropped",
+            "en": "Total Item Dropped",
+            "ja": "ドロップしたアイテム合計"
+        },
+        {
+            "key": "result_total_item_collected",
+            "en": "Total Item Collected",
+            "ja": "取得したアイテム合計"
+        },
+        {
+            "key": "result_total_punches",
+            "en": "Total Punches",
+            "ja": "パンチ合計"
+        },
+        {
+            "key": "result_normal_punches",
+            "en": "Normal Punches",
+            "ja": "通常パンチ"
+        },
+        {
+            "key": "result_up_punches",
+            "en": "Up Punches",
+            "ja": "上パンチ"
+        },
+        {
+            "key": "result_low_punches",
+            "en": "Low Punches",
+            "ja": "下パンチ"
+        },
+        {
+            "key": "result_jumps",
+            "en": "Jumps",
+            "ja": "ジャンプ"
+        },
+        {
+            "key": "result_distance_traveled",
+            "en": "Distance Traveled",
+            "ja": "移動距離"
+        },
+        {
+            "key": "name_desert_block",
+            "en": "Desert Block",
+            "ja": "砂漠ブロック"
+        },
+        {
+            "key": "name_tough_block",
+            "en": "Tough Block",
+            "ja": "硬いブロック"
+        },
+        {
+            "key": "name_swamp_block",
+            "en": "Swamp Block",
+            "ja": "沼ブロック"
+        },
+        {
+            "key": "name_lava_block",
+            "en": "Lava Block",
+            "ja": "溶岩ブロック"
+        },
+        {
+            "key": "name_lucky_block",
+            "en": "Lucky Block",
+            "ja": "ラッキーブロック"
+        },
+        {
+            "key": "name_damage_block",
+            "en": "Damage Block",
+            "ja": "ダメージブロック"
+        },
+        {
+            "key": "name_slime",
+            "en": "Slime",
+            "ja": "スライム"
+        },
+        {
+            "key": "name_vulture",
+            "en": "Vulture",
+            "ja": "ハゲワシ"
+        },
+        {
+            "key": "name_normal_coin",
+            "en": "Normal Coin",
+            "ja": "コイン（小）"
+        },
+        {
+            "key": "name_many_coin",
+            "en": "Many Coin",
+            "ja": "コイン（中）"
+        },
+        {
+            "key": "name_abundant_coin",
+            "en": "Abundant Coin",
+            "ja": "コイン（大）"
+        },
+        {
+            "key": "name_hourglass",
+            "en": "Hourglass",
+            "ja": "砂時計"
+        },
+        {
+            "key": "name_health",
+            "en": "Health",
+            "ja": "体力回復"
+        },
+        {
+            "key": "name_speed_up",
+            "en": "SpeedUp",
+            "ja": "スピードアップ"
+        },
+        {
+            "key": "name_power_up",
+            "en": "PowerUp",
+            "ja": "パワーアップ"
+        },
+        {
+            "key": "name_bomb",
+            "en": "Bomb",
+            "ja": "ボム"
+        },
+        {
+            "key": "name_remove_block",
+            "en": "RemoveBlock",
+            "ja": "出現数ダウン"
+        },
+        {
+            "key": "name_score_bonus",
+            "en": "ScoreBonus",
+            "ja": "スコアボーナス"
+        },
+        {
+            "key": "name_time_bonus",
+            "en": "TimeBonus",
+            "ja": "タイムボーナス"
+        },
+        {
+            "key": "name_coin_bonus",
+            "en": "CoinBonus",
+            "ja": "コインボーナス"
+        },
+        {
+            "key": "howto_rule_lap",
+            "en": "Laps are added by reaching the time limit or by collecting three flags and punching the glowing button.",
+            "ja": "制限時間に到達するか、旗を3つ集めて光るボタンをパンチすることでラップが加算されます。"
+        },
+        {
+            "key": "howto_rule_1",
+            "en": "Taking damage if you fail to collect flags before time runs out.",
+            "ja": "制限時間内に旗を獲得できないとダメージを受けます。"
+        },
+        {
+            "key": "howto_rule_2",
+            "en": "No damage if you collect flags before time runs out.",
+            "ja": "時間までに旗を取れたらダメージはありません。"
+        },
+        {
+            "key": "howto_rule_3",
+            "en": "Collect flags and punch the button before time runs out to add coin and time bonuses to your score!",
+            "ja": "時間までに旗を取ったうえでボタンを押すと、コインボーナスやタイムボーナスがスコアに加算されます。"
+        },
+        {
+            "key": "howto_game_over",
+            "en": "Game over if your health reaches 0. Your final lap and score will be added to the rankings.",
+            "ja": "体力ゲージが0になるとゲームオーバーです。終了時のLapとScoreがランキングに追加されます。"
+        },
+        {
+            "key": "howto_blocks_enemies",
+            "en": "Blocks and enemies in your path can be destroyed with a punch. Breaking them earns you score points.",
+            "ja": "道中のブロックや敵はパンチで破壊できます。壊すとスコアが手に入ります。"
+        },
+        {
+            "key": "howto_desc_desert",
+            "en": "Normal blocks",
+            "ja": "普通のブロックです。"
+        },
+        {
+            "key": "howto_desc_tough",
+            "en": "Can be destroyed with three punches.",
+            "ja": "3回パンチで叩くと破壊できます。"
+        },
+        {
+            "key": "howto_desc_swamp",
+            "en": "Touching this reduces jump power and slows down movement.",
+            "ja": "触れるとジャンプ力が低下し、移動が遅くなります。"
+        },
+        {
+            "key": "howto_desc_lava",
+            "en": "Taking 10 damage upon contact.",
+            "ja": "一度触れると10のダメージを受けます。"
+        },
+        {
+            "key": "howto_desc_lucky",
+            "en": "Destroying this guaranteed an item drop.",
+            "ja": "壊すと必ずアイテムが出現します。"
+        },
+        {
+            "key": "howto_desc_slime",
+            "en": "Walking enemies. Taking 10 damage upon contact.",
+            "ja": "歩いている敵。一度触れると10のダメージを受けます。"
+        },
+        {
+            "key": "howto_desc_vulture",
+            "en": "Flying enemies. Taking 20 damage upon contact.",
+            "ja": "飛んでいる敵。一度触れると20のダメージを受けます。"
+        },
+        {
+            "key": "howto_items",
+            "en": "Usually coins, but helpful items also appear. Some grant powerful effects when collected!",
+            "ja": "通常はコインですが、プレイを助けるアイテムも出現します。取ると強力な効果を発揮するものもあります。"
+        },
+        {
+            "key": "howto_desc_normal_coin",
+            "en": "Collecting this adds 30 coins to your bag. Each coin is worth 10 points.",
+            "ja": "取ると30コイン分が鞄にたまります。コインは1枚あたり10ポイント分です。"
+        },
+        {
+            "key": "howto_desc_many_coin",
+            "en": "Collecting this adds 90 coins to your bag.",
+            "ja": "取ると90コイン分が鞄にたまります。"
+        },
+        {
+            "key": "howto_desc_abundant_coin",
+            "en": "Collecting this adds 180 coins to your bag.",
+            "ja": "取ると180コイン分が鞄にたまります。"
+        },
+        {
+            "key": "howto_desc_remove_block",
+            "en": "Collecting this reduces the number of next spawning objects by one.",
+            "ja": "取ると次に出現するオブジェクトの数が1個減ります。"
+        },
+        {
+            "key": "howto_desc_hourglass",
+            "en": "Collecting this restores your time.",
+            "ja": "取ると時間が回復します。"
+        },
+        {
+            "key": "howto_desc_speed_up",
+            "en": "Collecting this boosts your movement and punch speed. It also increases your jump power.",
+            "ja": "取ると移動やパンチが素早くなり、ジャンプ力も上がります。"
+        },
+        {
+            "key": "howto_desc_power_up",
+            "en": "Collecting this enlarges your punch. You can then destroy Tough blocks in a single hit.",
+            "ja": "取るとパンチが大きくなり、硬いブロックを一発で破壊できます。"
+        },
+        {
+            "key": "howto_desc_bomb",
+            "en": "Collecting this gives you bombs. Throwing them allows for wide-range attacks.",
+            "ja": "取るとボムが手に入ります。投げると広範囲を攻撃できます。"
+        },
+        {
+            "key": "howto_desc_score_bonus",
+            "en": "Collecting this doubles your score and coins.",
+            "ja": "取るとスコアやコインが2倍で手に入ります。"
+        },
+        {
+            "key": "howto_desc_health",
+            "en": "Collecting this slightly restores your health.",
+            "ja": "取ると体力が少し回復します。"
+        },
+        {
+            "key": "howto_overview",
+            "en": "OverView",
+            "ja": "画面の説明"
+        },
+        {
+            "key": "howto_button",
+            "en": "Button",
+            "ja": "ボタン"
+        },
+        {
+            "key": "howto_time",
+            "en": "Time",
+            "ja": "制限時間"
+        },
+        {
+            "key": "howto_flags",
+            "en": "Flags",
+            "ja": "旗"
+        },
+        {
+            "key": "howto_bonus",
+            "en": "Bonus",
+            "ja": "ボーナス"
+        },
+        {
+            "key": "howto_bag",
+            "en": "Contents of bag(Item)",
+            "ja": "鞄の中身(アイテム)"
+        },
+        {
+            "key": "howto_laps",
+            "en": "Laps",
+            "ja": "ラップ"
+        },
+        {
+            "key": "howto_next_spawns",
+            "en": "Next Spawns",
+            "ja": "出現するオブジェクトの数"
+        },
+        {
+            "key": "howto_menu",
+            "en": "Menu",
+            "ja": "メニューボタン"
+        },
+        {
+            "key": "howto_blocks",
+            "en": "Blocks",
+            "ja": "ブロック"
+        },
+        {
+            "key": "howto_player",
+            "en": "Player",
+            "ja": "プレイヤー"
+        },
+        {
+            "key": "howto_lucky_blocks",
+            "en": "Lucky Blocks",
+            "ja": "ラッキーブロック"
+        },
+        {
+            "key": "howto_enemies",
+            "en": "Enemies",
+            "ja": "敵"
+        },
+        {
+            "key": "howto_rules",
+            "en": "Rules",
+            "ja": "ルール"
+        },
+        {
+            "key": "howto_game_over_title",
+            "en": "GameOver",
+            "ja": "ゲームオーバー"
+        },
+        {
+            "key": "howto_blocks_enemies_title",
+            "en": "Blocks & Enemies",
+            "ja": "ブロックと敵"
+        },
+        {
+            "key": "name_desert_block__colon",
+            "en": "Desert Block :",
+            "ja": "砂漠ブロック :"
+        },
+        {
+            "key": "name_tough_block__colon",
+            "en": "Tough Block :",
+            "ja": "硬いブロック :"
+        },
+        {
+            "key": "name_swamp_block__colon",
+            "en": "Swamp Block :",
+            "ja": "沼ブロック :"
+        },
+        {
+            "key": "name_lava_block__colon",
+            "en": "Lava Block :",
+            "ja": "溶岩ブロック :"
+        },
+        {
+            "key": "name_slime__colon",
+            "en": "Slime :",
+            "ja": "スライム :"
+        },
+        {
+            "key": "name_vulture__colon",
+            "en": "Vulture :",
+            "ja": "ハゲワシ :"
+        },
+        {
+            "key": "name_desert_block__times",
+            "en": "Desert Block ×",
+            "ja": "砂漠ブロック ×"
+        },
+        {
+            "key": "name_tough_block__times",
+            "en": "Tough Block ×",
+            "ja": "硬いブロック ×"
+        },
+        {
+            "key": "name_swamp_block__times",
+            "en": "Swamp Block ×",
+            "ja": "沼ブロック ×"
+        },
+        {
+            "key": "name_lava_block__times",
+            "en": "Lava Block ×",
+            "ja": "溶岩ブロック ×"
+        },
+        {
+            "key": "name_lucky_block__times",
+            "en": "Lucky Block ×",
+            "ja": "ラッキーブロック ×"
+        },
+        {
+            "key": "result_total_blocks_spawned__times",
+            "en": "Total Blocks Spawned ×",
+            "ja": "出現したブロック合計 ×"
+        },
+        {
+            "key": "name_slime__times",
+            "en": "Slime ×",
+            "ja": "スライム ×"
+        },
+        {
+            "key": "name_vulture__times",
+            "en": "Vulture ×",
+            "ja": "ハゲワシ ×"
+        },
+        {
+            "key": "result_total_enemies_spawned__times",
+            "en": "Total Enemies Spawned ×",
+            "ja": "出現した敵合計 ×"
+        },
+        {
+            "key": "result_total_blocks_destroyed__times",
+            "en": "Total Blocks Destroyed ×",
+            "ja": "破壊したブロック合計 ×"
+        },
+        {
+            "key": "name_normal_coin__times2",
+            "en": "Normal Coin×",
+            "ja": "コイン（小）×"
+        },
+        {
+            "key": "name_many_coin__times",
+            "en": "Many Coin ×",
+            "ja": "コイン（中） ×"
+        },
+        {
+            "key": "name_abundant_coin__times",
+            "en": "Abundant Coin ×",
+            "ja": "コイン（大） ×"
+        },
+        {
+            "key": "name_remove_block__times2",
+            "en": "RemoveBlock×",
+            "ja": "出現数ダウン×"
+        },
+        {
+            "key": "name_time_bonus__times",
+            "en": "TimeBonus ×",
+            "ja": "タイムボーナス ×"
+        },
+        {
+            "key": "name_speed_up__times",
+            "en": "SpeedUp ×",
+            "ja": "スピードアップ ×"
+        },
+        {
+            "key": "name_power_up__times",
+            "en": "PowerUp ×",
+            "ja": "パワーアップ ×"
+        },
+        {
+            "key": "name_bomb__times",
+            "en": "Bomb ×",
+            "ja": "ボム ×"
+        },
+        {
+            "key": "name_score_bonus__times",
+            "en": "ScoreBonus ×",
+            "ja": "スコアボーナス ×"
+        },
+        {
+            "key": "name_health__times",
+            "en": "Health ×",
+            "ja": "体力回復 ×"
+        },
+        {
+            "key": "result_total_item_dropped__times",
+            "en": "Total Item Dropped ×",
+            "ja": "ドロップしたアイテム合計 ×"
+        },
+        {
+            "key": "result_total_item_collected__times",
+            "en": "Total Item Collected ×",
+            "ja": "取得したアイテム合計 ×"
+        },
+        {
+            "key": "result_distance_traveled__times",
+            "en": "Distance Traveled ×",
+            "ja": "移動距離 ×"
+        },
+        {
+            "key": "result_jumps__times",
+            "en": "Jumps ×",
+            "ja": "ジャンプ ×"
+        },
+        {
+            "key": "result_normal_punches__times",
+            "en": "Normal Punches ×",
+            "ja": "通常パンチ ×"
+        },
+        {
+            "key": "result_up_punches__times",
+            "en": "Up Punches ×",
+            "ja": "上パンチ ×"
+        },
+        {
+            "key": "result_low_punches__times",
+            "en": "Low Punches ×",
+            "ja": "下パンチ ×"
+        },
+        {
+            "key": "result_total_punches__times",
+            "en": "Total Punches ×",
+            "ja": "パンチ合計 ×"
+        },
+        {
+            "key": "result_total_enemy_collisions__times",
+            "en": "Total Enemy Collisions ×",
+            "ja": "敵との接触合計 ×"
+        },
+        {
+            "key": "name_hourglass__times",
+            "en": "Hourglass ×",
+            "ja": "砂時計 ×"
+        },
+        {
+            "key": "result_total_damage_taken__times",
+            "en": "Total Damage Taken ×",
+            "ja": "受けたダメージ合計 ×"
+        },
+        {
+            "key": "result_total_block_score__times",
+            "en": "Total Block Score ×",
+            "ja": "ブロックスコア合計 ×"
+        },
+        {
+            "key": "result_total_enemy_score__times2",
+            "en": "Total Enemy Score×",
+            "ja": "敵スコア合計×"
+        },
+        {
+            "key": "result_total_item_score__times2",
+            "en": "Total Item Score×",
+            "ja": "アイテムスコア合計×"
+        },
+        {
+            "key": "name_coin_bonus__times",
+            "en": "CoinBonus ×",
+            "ja": "コインボーナス ×"
+        },
+        {
+            "key": "result_total_score__times",
+            "en": "Total Score ×",
+            "ja": "合計スコア ×"
+        },
+        {
+            "key": "name_damage_block__times",
+            "en": "DamageBlock ×",
+            "ja": "ダメージブロック ×"
+        },
+        {
+            "key": "result_total_enemy_kills__times2",
+            "en": "Total Enemy kills×",
+            "ja": "倒した敵合計×"
+        },
+        {
+            "key": "result_total_bonus_score__times",
+            "en": "Total BonusScore ×",
+            "ja": "ボーナススコア合計 ×"
+        },
+        {
+            "key": "howto_items_title",
+            "en": "Items",
+            "ja": "アイテム"
+        },
+        {
+            "key": "howto_item_features",
+            "en": "Item Features",
+            "ja": "アイテムの特徴"
+        },
+        {
+            "key": "howto_block_features",
+            "en": "Block Names and Features",
+            "ja": "ブロックの名前と特徴"
+        },
+        {
+            "key": "howto_enemy_features",
+            "en": "Enemy Names and Features",
+            "ja": "敵の名前と特徴"
+        },
+        {
+            "key": "howto_score_per_unit",
+            "en": "Score Per Unit",
+            "ja": "1個あたりのスコア"
+        },
+        {
+            "key": "howto_controls",
+            "en": "Controls",
+            "ja": "操作方法"
+        },
+        {
+            "key": "howto_move",
+            "en": "Move",
+            "ja": "移動"
+        },
+        {
+            "key": "howto_jump",
+            "en": "Jump",
+            "ja": "ジャンプ"
+        },
+        {
+            "key": "howto_normal_punch",
+            "en": "Normal Punch",
+            "ja": "通常パンチ"
+        },
+        {
+            "key": "howto_up_punch",
+            "en": "Up Punch",
+            "ja": "上パンチ"
+        },
+        {
+            "key": "howto_low_punch",
+            "en": "Low Punch",
+            "ja": "下パンチ"
+        },
+        {
+            "key": "howto_move_keys",
+            "en": "                         Key or A D Key",
+            "ja": "                         キー または A D キー"
+        },
+        {
+            "key": "howto_jump_keys",
+            "en": "       Key or W Key",
+            "ja": "       キー または W キー"
+        },
+        {
+            "key": "howto_normal_punch_keys",
+            "en": "Space Key",
+            "ja": "スペースキー"
+        },
+        {
+            "key": "howto_up_punch_keys",
+            "en": "          or W + Space Key",
+            "ja": "          または W + スペースキー"
+        },
+        {
+            "key": "howto_low_punch_keys",
+            "en": "           or S + Space Key",
+            "ja": "           または S + スペースキー"
+        },
+        {
+            "key": "howto_or",
+            "en": "or",
+            "ja": "または"
+        },
+        {
+            "key": "loading_text",
+            "en": "Loading...",
+            "ja": "読み込み中..."
+        }
+    ]
+}

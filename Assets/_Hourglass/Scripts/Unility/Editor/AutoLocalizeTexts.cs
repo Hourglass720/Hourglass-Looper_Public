@@ -1,5 +1,4 @@
 #if UNITY_EDITOR
-using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -7,19 +6,16 @@ using System.Text;
 using System.Text.RegularExpressions;
 using TMPro;
 using UnityEditor;
-using UnityEditor.Events;
 using UnityEditor.Localization;
 using UnityEditor.SceneManagement;
 using UnityEngine;
-using UnityEngine.Events;
-using UnityEngine.Localization;
-using UnityEngine.Localization.Components;
+using _Hourglass.Scripts.UI;
 using UnityEngine.SceneManagement;
 
 namespace _Hourglass.Scripts.Unility.Editor
 {
     // TMP_Text の文言が UIText テーブルの日本語/英語どちらかと完全一致したら、
-    // LocalizeStringEvent を付けてキーを設定し、更新先を TMP_Text.text にする。
+    // LocalizedText を付けてキーと表示先の TMP_Text を設定する。
     // 一致しない/複数キーに一致するものは付けず、Library/AutoLocalizeReport.txt に書き出す。
     public static class AutoLocalizeTexts
     {
@@ -40,7 +36,7 @@ namespace _Hourglass.Scripts.Unility.Editor
         private static void Apply()
         {
             if (!EditorUtility.DisplayDialog("Auto Attach",
-                    "Prefabs / Scenes に LocalizeStringEvent を一括で付けて保存します。\n先にコミットかバックアップを取ってから実行してください。",
+                    "Prefabs / Scenes に LocalizedText を一括で付けて保存します。\n先にコミットかバックアップを取ってから実行してください。",
                     "実行", "キャンセル")) return;
             Run(true);
         }
@@ -137,7 +133,6 @@ namespace _Hourglass.Scripts.Unility.Editor
             StringTableCollection collection, bool apply, Report report)
         {
             var changed = false;
-            var setter = typeof(TMP_Text).GetProperty("text").GetSetMethod();
 
             foreach (var tmp in texts)
             {
@@ -147,7 +142,7 @@ namespace _Hourglass.Scripts.Unility.Editor
                 if (PrefabUtility.IsPartOfPrefabInstance(go)) { report.InInstance++; continue; }
                 if (go.GetComponentInParent<TMP_InputField>() != null) continue;
                 if (CodeDrivenNames.Contains(go.name)) continue;
-                if (go.GetComponent<LocalizeStringEvent>() != null) { report.AlreadyLocalized++; continue; }
+                if (go.GetComponent<LocalizedText>() != null) { report.AlreadyLocalized++; continue; }
 
                 var text = Normalize(tmp.text);
                 if (!Regex.IsMatch(text, @"\p{L}")) { report.NoLetters++; continue; }
@@ -175,14 +170,9 @@ namespace _Hourglass.Scripts.Unility.Editor
                 report.Attached++;
                 if (!apply) continue;
 
-                var evt = ObjectFactory.AddComponent<LocalizeStringEvent>(go);
-                evt.StringReference = new LocalizedString(collection.TableCollectionNameReference, keys[0]);
-                var action = (UnityAction<string>)Delegate.CreateDelegate(typeof(UnityAction<string>), tmp, setter);
-                UnityEventTools.AddPersistentListener(evt.OnUpdateString, action);
-                // 既定の「再生中のみ」だとエディタで言語を切り替えても変わらないので、エディタでも更新する
-                evt.OnUpdateString.SetPersistentListenerState(evt.OnUpdateString.GetPersistentEventCount() - 1,
-                    UnityEventCallState.EditorAndRuntime);
-                EditorUtility.SetDirty(evt);
+                var localized = ObjectFactory.AddComponent<LocalizedText>(go);
+                localized.Setup(keys[0], tmp);
+                EditorUtility.SetDirty(localized);
                 changed = true;
             }
             return changed;
