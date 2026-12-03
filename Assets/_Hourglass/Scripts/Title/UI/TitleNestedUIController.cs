@@ -116,8 +116,8 @@ namespace _Hourglass.Scripts.Title.UI
         private void BindLanguageEvents(LanguageSelectionPanel  language)
         {
             if(language == null) return;
-            language.OnEnglishRequested.Subscribe(_ => LanguageManager.ChangeLanguageAsync(LanguageManager.English).Forget()).AddTo(language);
-            language.OnJapaneseRequested.Subscribe(_ => LanguageManager.ChangeLanguageAsync(LanguageManager.Japanese).Forget()).AddTo(language);
+            language.OnEnglishRequested.Subscribe(_ => LanguageManager.ChangeLanguage(LanguageManager.English)).AddTo(language);
+            language.OnJapaneseRequested.Subscribe(_ => LanguageManager.ChangeLanguage(LanguageManager.Japanese)).AddTo(language);
         }
         
         private void BindVolumeEvents(VolumeSelectionPanel  volume)
