@@ -1412,6 +1412,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   modeText: {fileID: 5379379234111192406}
+  useLocalization: 1
 --- !u!1 &234026741458871660
 GameObject:
   m_ObjectHideFlags: 0
@@ -7236,7 +7237,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f8b32abd03e8f97458e4e7cd9bfdba75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  unityroomPageUrl: https://unityroom.com/games/hourglass-looper
   jpHashTags: unityroom,HourglassLooper
+  itchPageUrl: https://hourglass720.itch.io/hourglass-looper
   enHashTags: indiedev,itchio,HourglassLooper
 --- !u!1 &1516442916203888207
 GameObject:
@@ -17860,6 +17863,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   modeText: {fileID: 3324699932875286425}
+  useLocalization: 1
 --- !u!114 &2185506528000433464
 MonoBehaviour:
   m_ObjectHideFlags: 0

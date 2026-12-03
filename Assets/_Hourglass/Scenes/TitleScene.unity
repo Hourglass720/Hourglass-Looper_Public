@@ -1847,11 +1847,11 @@ MonoBehaviour:
     clickSe: {fileID: 0}
     hoverSe: {fileID: 0}
     playDefaultClickWhenEmpty: 0
-  - targetButton: {fileID: 1740916316}
+  - targetButton: {fileID: 1049789189}
     clickSe: {fileID: 0}
     hoverSe: {fileID: 0}
-    playDefaultClickWhenEmpty: 1
-  - targetButton: {fileID: 0}
+    playDefaultClickWhenEmpty: 0
+  - targetButton: {fileID: 1740916316}
     clickSe: {fileID: 0}
     hoverSe: {fileID: 0}
     playDefaultClickWhenEmpty: 1
