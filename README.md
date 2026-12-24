@@ -1,5 +1,3 @@
-
-https://github.com/user-attachments/assets/3b8854cd-c00f-4487-a252-57fb3b7f5d60
 # Hourglass Looper
 
 砂時計が落ちきる前に旗を集めろ！ブロックや敵をパンチで壊しながら、ラップとスコアを伸ばしていく2Dアクションゲームです！
