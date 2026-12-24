@@ -56,3 +56,10 @@ crashlytics-build.properties
 .idea/
 .vs/
 .vscode/
+
+# Asset Store libraries (not redistributed)
+/[Aa]ssets/[Pp]lugins.meta
+/[Aa]ssets/[Pp]lugins/Demigiant/
+/[Aa]ssets/[Pp]lugins/Demigiant.meta
+/[Aa]ssets/[Pp]lugins/UniRx/
+/[Aa]ssets/[Pp]lugins/UniRx.meta
