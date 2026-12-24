@@ -6,10 +6,11 @@
 - unityroom：https://unityroom.com/games/hourglass-looper
 - itch.io：https://hourglass720.itch.io/hourglass-looper
 
-【ここにサムネイルを貼る：この行を消して、画像をドラッグ＆ドロップ】
+<img width="1288" height="720" alt="HourglassLooper宣伝2" src="https://github.com/user-attachments/assets/6afe9d7e-deed-4e70-93f0-bd7dd7b1b5ae" />
 
 ## 紹介動画
-【ここに動画を貼る：この行を消して、mp4をドラッグ＆ドロップ（10MBまで）】
+
+https://github.com/user-attachments/assets/642767bc-3652-4550-90bd-c039b7e5a45b
 
 ## ルール
 - 制限時間に到達するか、旗を3つ集めて光るボタンをパンチすると、ラップが加算されます
