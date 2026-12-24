@@ -1,3 +1,5 @@
+
+https://github.com/user-attachments/assets/3b8854cd-c00f-4487-a252-57fb3b7f5d60
 # Hourglass Looper
 
 砂時計が落ちきる前に旗を集めろ！ブロックや敵をパンチで壊しながら、ラップとスコアを伸ばしていく2Dアクションゲームです！
@@ -6,11 +8,11 @@
 - unityroom：https://unityroom.com/games/hourglass-looper
 - itch.io：https://hourglass720.itch.io/hourglass-looper
 
-<img width="1288" height="720" alt="HourglassLooper宣伝2" src="https://github.com/user-attachments/assets/6afe9d7e-deed-4e70-93f0-bd7dd7b1b5ae" />
+<img width="1288" height="720" alt="HourglassLooper宣伝2" src="https://github.com/user-attachments/assets/863f743e-06b8-460a-90f0-3ac52353d8b8" />
 
 ## 紹介動画
 
-https://github.com/user-attachments/assets/642767bc-3652-4550-90bd-c039b7e5a45b
+https://github.com/user-attachments/assets/02bc651c-3e37-4a6c-ad04-6b6294e6f377
 
 ## ルール
 - 制限時間に到達するか、旗を3つ集めて光るボタンをパンチすると、ラップが加算されます
